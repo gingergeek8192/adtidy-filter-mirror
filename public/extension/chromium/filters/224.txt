@@ -1,9 +1,9 @@
-! Checksum: 7/mpMPntKB01/wzjldJ7AQ
-! Diff-Path: ../patches/224/224-s-1795929039-3600.patch
+! Checksum: g/jINO5pfNiAyqQZlSh59A
+! Diff-Path: ../patches/224/224-s-1795964985-3600.patch
 ! Title: AdGuard Chinese filter
 ! Description: EasyList China + AdGuard Chinese filter. Filter list that specifically removes ads on websites in Chinese language.
-! Version: 2.1.70.44
-! TimeUpdated: 2026-11-29T05:08:39+00:00
+! Version: 2.1.70.48
+! TimeUpdated: 2026-11-29T15:07:58+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -5169,6 +5169,10 @@ newduba.cn###jq_youxi
 ||permutation63.com^
 ||956uhpwsk.com^
 ||a9i8pbrx1.com^
+||1boicxhlf.com^
+||llc9tfy4r.com^
+||4f1z98lfk.com^
+||zh8h597h9.com^
 ||6pmdcigfjy.com^
 ||probability31.com^
 ||sbvpsl7wxa.com^

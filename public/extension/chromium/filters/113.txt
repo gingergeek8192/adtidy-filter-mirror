@@ -1,15 +1,15 @@
-! Checksum: svX6wJopOoqXlWddSW9KOQ
-! Diff-Path: ../patches/113/113-s-1795927074-14400.patch
+! Checksum: FYA7I5U3vyBcUgQxhS4KCA
+! Diff-Path: ../patches/113/113-s-1795970272-14400.patch
 ! Title: Liste FR
 ! Description: Additional filter list for websites in French. Already included in AdGuard French filter.
-! Version: 2.2.1.97
-! TimeUpdated: 2026-11-29T04:35:02+00:00
+! Version: 2.2.2.0
+! TimeUpdated: 2026-11-29T16:35:08+00:00
 ! Expires: 10 days (update frequency)
 !
-! Checksum: WCuI76DBPPJcW4uMwAL85w
-! OriginalVersion: 202611290422
+! Checksum: CDDQKJiFQyGpltpFPn3HCg
+! OriginalVersion: 202611291622
 ! Title: Liste FR
-! Last modified: 29 Nov 2026 04:22 UTC
+! Last modified: 29 Nov 2026 16:22 UTC
 ! Expires: 1 days (fréquence des mises a jour automatiques)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=91
 !
