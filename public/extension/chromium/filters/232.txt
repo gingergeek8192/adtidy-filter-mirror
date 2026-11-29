@@ -1,15 +1,15 @@
-! Checksum: O4jBRIDBvpMelC6FB4ycCw
-! Diff-Path: ../patches/232/232-s-1795883844-14400.patch
+! Checksum: rnZC24DcuA6cInsF6gridw
+! Diff-Path: ../patches/232/232-s-1795927075-14400.patch
 ! Title: KAD - Anti-Scam
 ! Description: Filter that protects against various types of scams in the Polish network, such as mass text messaging, fake online stores, etc.
-! Version: 2.0.90.45
-! TimeUpdated: 2026-11-28T16:35:31+00:00
+! Version: 2.0.90.47
+! TimeUpdated: 2026-11-29T04:35:39+00:00
 ! Expires: 10 days (update frequency)
 !
 ! Title: 🇵🇱 KAD - STOP Przekrętom
 ! Description: Filtry chroniące przed różnymi zagrożeniami w polskiej sieci, takimi jak wirusy, fałszywe sklepy i subskrypcje SMS. Dodatkowo zawierają one wpisy stworzone przez CERT Polska, legalniewsieci.pl, KNF i inne zespoły.
-! Last modified: Sat, 28 Nov 2026, 17:26 UTC+01:00
-! OriginalVersion: 2026.11.28.2
+! Last modified: Sun, 29 Nov 2026, 01:51 UTC+01:00
+! OriginalVersion: 2026.11.29.0
 ! Expires: 2 days
 ! License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
 ! Creator: azet12
@@ -2512,6 +2512,7 @@
 ||38rx.m2bmjk.qpon^$all
 ||40x6ak.renwenshuyuan.com^$all
 ||42.jg4xvi.top^$all
+||049lfm2s8rezerwacja.top^$all
 ||054b2324.vcsrenting.com^$all
 ||58jb3g.echowarki.pl^$all
 ||59ytu5.sistemaimpresaitalia.com^$all
@@ -2553,13 +2554,16 @@
 ||302lrf9db7gn4rezerwacja.top^$all
 ||302lrf9rezerwacja.top^$all
 ||354.km8fmg.cfd^$all
+||396mlr9rezerwacja.top^$all
 ||404rf9dv7gn4rezerwacja.top^$all
+||408mlwr9rezerwacja.top^$all
 ||411cf07c.dennec-systems.de^$all
 ||550sxo.nexeri.pl^$all
 ||00581.eu.cc^$all
 ||750eb459.dennec-systems.de^$all
 ||868le0.edytorekdomen.pl^$all
 ||898s17.obihiro-mensesthe.com^$all
+||940lwr9rezerwacja.top^$all
 ||967flk-x8ki-letl-twmt.n7.xano.io^$all
 ||1528f231g21.top^$all
 ||2026aldilimited.shop^$all
@@ -2700,7 +2704,6 @@
 ||507261.eu.cc^$all
 ||511374.eu.cc^$all
 ||546053.cfd^$all
-||556852.sbs^$all
 ||564532.cfd^$all
 ||635026.eu.cc^$all
 ||646531.eu.cc^$all
@@ -2708,7 +2711,6 @@
 ||676870.eu.cc^$all
 ||681960.eu.cc^$all
 ||725619.eu.cc^$all
-||752364.sbs^$all
 ||761955.pl^$all
 ||761956.pl^$all
 ||762513.eu.cc^$all
@@ -2726,11 +2728,10 @@
 ||01097978.sbs^$all
 ||1515155.shop^$all
 ||3354964e976f9c51ed528dc3.qualmax.online^$all
+||4041588.cc^$all
 ||4821152.lat^$all
-||5177251.lat^$all
 ||5356468.cfd^$all
 ||5645583.cfd^$all
-||5781852.lat^$all
 ||05819129.sbs^$all
 ||6576843.top^$all
 ||6874235.lat^$all
@@ -2747,11 +2748,9 @@
 ||8786543.lat^$all
 ||8974235.lat^$all
 ||8987645.lat^$all
-||9064328.shop^$all
 ||9358394j3121.shop^$all
 ||9874235.lat^$all
 ||9875462.top^$all
-||18643053.my.id^$all
 ||035849235.sbs^$all
 ||39686502.cfd^$all
 ||45367294.cfd^$all
@@ -2781,7 +2780,6 @@
 ||953611493.site^$all
 ||3859378535.cfd^$all
 ||5674809373.cfd^$all
-||5794620473.cfd^$all
 ||6583994302.cfd^$all
 ||7455436741.cfd^$all
 ||7563959395.cfd^$all
@@ -2789,12 +2787,13 @@
 ||8573757983.cfd^$all
 ||0012565165165.aimeshive.com^$all
 ||047589294903.cfd^$all
+||56399459303.cfd^$all
 ||56748438793.cfd^$all
 ||356458364894.cfd^$all
+||574893734289.cfd^$all
 ||675739059834.cfd^$all
 ||845495763923.cfd^$all
 ||4769375930296.cfd^$all
-||53784563453762.sbs^$all
 ||73265428375733.sbs^$all
 ||723467278234573.sbs^$all
 ||837846348734633.sbs^$all
@@ -2873,7 +2872,6 @@
 ||accrudonage.live^$all
 ||accruenassets.cyou^$all
 ||accruengroup.store^$all
-||accruewell.net^$all
 ||accruewell.org^$all
 ||accruewelldata.space^$all
 ||accrumentor.com^$all
@@ -2897,11 +2895,9 @@
 ||acrisedge.digital^$all
 ||acrisholdings.com^$all
 ||acrislane.com^$all
-||acrisnex.com^$all
 ||acrispart.com^$all
 ||acrispartners.com^$all
 ||acrispeak.digital^$all
-||acrisvault.com^$all
 ||acrisvault.digital^$all
 ||acriswealth.com^$all
 ||acrylicxylo.shop^$all
@@ -2941,7 +2937,6 @@
 ||adevarul-stiri.top^$all
 ||adevvarul-news.top^$all
 ||adevvarul-stiri.top^$all
-||adidas-hr.careers^$all
 ||adipex-ai.shop^$all
 ||adipexai.com^$all
 ||adipexai.pro^$all
@@ -3018,7 +3013,6 @@
 ||agranovasysteme.com^$all
 ||agtegarantning.com^$all
 ||aguilacapitorio.store^$all
-||ahap-ai.net^$all
 ||ahbap.biz^$all
 ||ahoppycirnuc.pro^$all
 ||ahor-ai.com^$all
@@ -3112,10 +3106,13 @@
 ||aldi.avenhtdro.shop^$all
 ||aldi.bakerybasket.shop^$all
 ||aldi.basketbloom.shop^$all
+||aldi.basketryart.shop^$all
 ||aldi.bathjoy.shop^$all
+||aldi.bazaarmall.shop^$all
 ||aldi.beadknitting.shop^$all
 ||aldi.beehivekiln.shop^$all
 ||aldi.belhfvoro.shop^$all
+||aldi.bellmaking.shop^$all
 ||aldi.belovedmart.shop^$all
 ||aldi.benelo.shop^$all
 ||aldi.biotitevera.shop^$all
@@ -3179,6 +3176,10 @@
 ||aldi.chillspark.shop^$all
 ||aldi.chirpingcricket.shop^$all
 ||aldi.chromeplate.shop^$all
+||aldi.cirkela.shop^$all
+||aldi.cirkelstore.shop^$all
+||aldi.cirkelux.shop^$all
+||aldi.cirkelworld.shop^$all
 ||aldi.cityfreshmart.shop^$all
 ||aldi.claycove.cc^$all
 ||aldi.claystudio.shop^$all
@@ -3193,6 +3194,7 @@
 ||aldi.communitybasket.shop^$all
 ||aldi.coolhippo.shop^$all
 ||aldi.coolmeteor.shop^$all
+||aldi.copalincense.shop^$all
 ||aldi.copperflame.shop^$all
 ||aldi.copperhillmart.shop^$all
 ||aldi.copperlightmart.shop^$all
@@ -3203,6 +3205,7 @@
 ||aldi.cosmicemu.shop^$all
 ||aldi.covebaymart.shop^$all
 ||aldi.cozsravani.shop^$all
+||aldi.cozysmall.shop^$all
 ||aldi.craftvillage.site^$all
 ||aldi.creamware.shop^$all
 ||aldi.creepingvine.shop^$all
@@ -3298,6 +3301,9 @@
 ||aldi.fusticjadeite.shop^$all
 ||aldi.gadroonswirl.shop^$all
 ||aldi.galebaymart.shop^$all
+||aldi.gcicamp.shop^$all
+||aldi.gcipioneer.shop^$all
+||aldi.gcisupply.shop^$all
 ||aldi.gemsetter.shop^$all
 ||aldi.gemstoneart.shop^$all
 ||aldi.glenorstore.shop^$all
@@ -3350,6 +3356,7 @@
 ||aldi.honkinggoose.shop^$all
 ||aldi.honormart.shop^$all
 ||aldi.hopeseeker.shop^$all
+||aldi.horngoods.shop^$all
 ||aldi.horsehoeshop.shop^$all
 ||aldi.hotcoal.shop^$all
 ||aldi.humidbreeze.shop^$all
@@ -3404,6 +3411,7 @@
 ||aldi.knittedwire.shop^$all
 ||aldi.knotlessnet.shop^$all
 ||aldi.kornerupinefustic.shop^$all
+||aldi.kuksawood.shop^$all
 ||aldi.kylemart.shop^$all
 ||aldi.lakeflame.shop^$all
 ||aldi.lakemart.shop^$all
@@ -3430,6 +3438,7 @@
 ||aldi.lucindamart.shop^$all
 ||aldi.luckykangaroo.shop^$all
 ||aldi.lumgdtrvero.shop^$all
+||aldi.luminousice.shop^$all
 ||aldi.lunettemedallion.shop^$all
 ||aldi.lusgmessa.shop^$all
 ||aldi.lynasstore.shop^$all
@@ -3444,6 +3453,7 @@
 ||aldi.majolicaart.shop^$all
 ||aldi.marcdiner.shop^$all
 ||aldi.marciamart.shop^$all
+||aldi.marqueelight.shop^$all
 ||aldi.mavdfsero.shop^$all
 ||aldi.megajackal.shop^$all
 ||aldi.megakoala.shop^$all
@@ -3474,6 +3484,7 @@
 ||aldi.mistymart.shop^$all
 ||aldi.moddxfvviva.shop^$all
 ||aldi.modhtmira.shop^$all
+||aldi.moldedcandle.shop^$all
 ||aldi.moneysavermart.shop^$all
 ||aldi.moonflame.shop^$all
 ||aldi.moonseeker.shop^$all
@@ -3487,6 +3498,7 @@
 ||aldi.neatdeal.shop^$all
 ||aldi.neathyena.shop^$all
 ||aldi.needlelace.shop^$all
+||aldi.needohome.shop^$all
 ||aldi.neldmart.shop^$all
 ||aldi.nelnystore.shop^$all
 ||aldi.nelrostore.shop^$all
@@ -3512,6 +3524,7 @@
 ||aldi.nooksfiva.shop^$all
 ||aldi.nookvjyella.shop^$all
 ||aldi.nooszrfklora.shop^$all
+||aldi.novaelites.shop^$all
 ||aldi.nuvefrlla.shop^$all
 ||aldi.nuvhfgello.shop^$all
 ||aldi.nuvidra.shop^$all
@@ -3631,6 +3644,7 @@
 ||aldi.rosealmstore.shop^$all
 ||aldi.roseilstore.shop^$all
 ||aldi.roseixstore.shop^$all
+||aldi.rosemallow.shop^$all
 ||aldi.roseormstore.shop^$all
 ||aldi.roseotstore.shop^$all
 ||aldi.rosetstore.shop^$all
@@ -3666,6 +3680,7 @@
 ||aldi.slitheringsnake.shop^$all
 ||aldi.slumpingglass.shop^$all
 ||aldi.slyweasel.shop^$all
+||aldi.smaltiart.shop^$all
 ||aldi.sneakyfox.shop^$all
 ||aldi.snowflame.shop^$all
 ||aldi.snowspark.shop^$all
@@ -3762,6 +3777,8 @@
 ||aldi.willowmart.shop^$all
 ||aldi.wirewrapped.shop^$all
 ||aldi.wisdommart.shop^$all
+||aldi.wondernedd.shop^$all
+||aldi.wondersdf.shop^$all
 ||aldi.wrigglingworm.shop^$all
 ||aldi.xenongriffin.shop^$all
 ||aldi.xylosmaankeritee.shop^$all
@@ -3870,11 +3887,15 @@
 ||alebilet.3s9374ehdh3747ejdbwu384.sbs^$all
 ||alebilet.6zq29sv30sj6vz12va7.cfd^$all
 ||alebilet.9t882123hh.courses^$all
+||alebilet.049lfm2s8rezerwacja.top^$all
 ||alebilet.73ox9w26ve8be6.click^$all
 ||alebilet.207lrf9rezerwacja.top^$all
 ||alebilet.302lrf9db7gn4rezerwacja.top^$all
 ||alebilet.302lrf9rezerwacja.top^$all
+||alebilet.396mlr9rezerwacja.top^$all
 ||alebilet.404rf9dv7gn4rezerwacja.top^$all
+||alebilet.408mlwr9rezerwacja.top^$all
+||alebilet.940lwr9rezerwacja.top^$all
 ||alebilet.5702dv7gn4rezerwacja.top^$all
 ||alebilet.5702kdv38g4rezerwacja.top^$all
 ||alebilet.5702kdv78gn4rezerwacja.top^$all
@@ -3896,14 +3917,10 @@
 ||alebilet.85734.sbs^$all
 ||alebilet.95835.sbs^$all
 ||alebilet.342512.sbs^$all
-||alebilet.556852.sbs^$all
-||alebilet.752364.sbs^$all
 ||alebilet.761955.pl^$all
 ||alebilet.761956.pl^$all
 ||alebilet.1515155.shop^$all
 ||alebilet.4821152.lat^$all
-||alebilet.5177251.lat^$all
-||alebilet.5781852.lat^$all
 ||alebilet.05819129.sbs^$all
 ||alebilet.6576843.top^$all
 ||alebilet.6874235.lat^$all
@@ -3920,12 +3937,10 @@
 ||alebilet.8786543.lat^$all
 ||alebilet.8974235.lat^$all
 ||alebilet.8987645.lat^$all
-||alebilet.9064328.shop^$all
 ||alebilet.9874235.lat^$all
 ||alebilet.9875462.top^$all
 ||alebilet.68975430.lol^$all
 ||alebilet.94829432.sbs^$all
-||alebilet.53784563453762.sbs^$all
 ||alebilet.73265428375733.sbs^$all
 ||alebilet.723467278234573.sbs^$all
 ||alebilet.837846348734633.sbs^$all
@@ -3989,6 +4004,7 @@
 ||alebilet.dk-fk0160gc.sbs^$all
 ||alebilet.dk-fk0237gc.sbs^$all
 ||alebilet.dk-fk0238gc.sbs^$all
+||alebilet.dk-fk695.sbs^$all
 ||alebilet.dk-fk1839gc.sbs^$all
 ||alebilet.dk-fk1945gc.sbs^$all
 ||alebilet.dk-fk2389gc.sbs^$all
@@ -4013,6 +4029,7 @@
 ||alebilet.dk-fk9341gc.sbs^$all
 ||alebilet.dk-fk60127gc.sbs^$all
 ||alebilet.dk-kurier830163.cyou^$all
+||alebilet.dk-oferta7150.sbs^$all
 ||alebilet.dk-oferta8376.sbs^$all
 ||alebilet.dk-oferta8519.sbs^$all
 ||alebilet.dk-oferta9157.sbs^$all
@@ -4107,6 +4124,8 @@
 ||alebilet.kup-aukcja20482.lol^$all
 ||alebilet.kup-aukcja43267.lol^$all
 ||alebilet.kup-aukcja89263.lol^$all
+||alebilet.kup-aukcje9217.lol^$all
+||alebilet.kup-aukcje9273.lol^$all
 ||alebilet.kup-ofeta37463.lol^$all
 ||alebilet.kup-ofeta39263.lol^$all
 ||alebilet.kup-ofeta724184.lol^$all
@@ -4180,8 +4199,11 @@
 ||alebilet.oferta9318418127378213.sbs^$all
 ||alebilet.oferta5662313123184525421.sbs^$all
 ||alebilet.oferta334451262313123184525421.sbs^$all
+||alebilet.oferta-0283.sbs^$all
 ||alebilet.oferta-2384.sbs^$all
 ||alebilet.oferta-2814.sbs^$all
+||alebilet.oferta-2837.sbs^$all
+||alebilet.oferta-2938.sbs^$all
 ||alebilet.oferta-3192.sbs^$all
 ||alebilet.oferta-3643.sbs^$all
 ||alebilet.oferta-3645.sbs^$all
@@ -4213,6 +4235,8 @@
 ||alebilet.oferta-9511.sbs^$all
 ||alebilet.oferta-9512.sbs^$all
 ||alebilet.oferta-9514.sbs^$all
+||alebilet.oferta-9517.sbs^$all
+||alebilet.oferta-9544.sbs^$all
 ||alebilet.oferta-9835.sbs^$all
 ||alebilet.oferta-271632.sbs^$all
 ||alebilet.oferta-59530174.sbs^$all
@@ -4236,11 +4260,14 @@
 ||alebilet.ogoszenie-83201572.sbs^$all
 ||alebilet.ogoszenie-95176195.sbs^$all
 ||alebilet.ogoszenie-5817602691.sbs^$all
+||alebilet.p-oferta718381923812312.cfd^$all
 ||alebilet.pe-7492104.sbs^$all
 ||alebilet.pi3820cv2c1.shop^$all
 ||alebilet.pi-567152.lat^$all
 ||alebilet.pi-646715.lat^$all
+||alebilet.pi-671257.lat^$all
 ||alebilet.pi-785871.lat^$all
+||alebilet.pi-851898.lat^$all
 ||alebilet.pi-859891.lat^$all
 ||alebilet.pi-4661516.lat^$all
 ||alebilet.pi-5126715.lat^$all
@@ -4264,6 +4291,7 @@
 ||alebilet.pi-ofa856881.lat^$all
 ||alebilet.pi-ofera983459.lol^$all
 ||alebilet.pi-ofera985466.shop^$all
+||alebilet.pi-oferta059301.top^$all
 ||alebilet.pi-oferta87815.lat^$all
 ||alebilet.pi-oferta88421.lat^$all
 ||alebilet.pi-oferta98456.lol^$all
@@ -4274,6 +4302,7 @@
 ||alebilet.pi-oferta877815.lat^$all
 ||alebilet.pi-oferta878421.lat^$all
 ||alebilet.pi-oferta885815.lat^$all
+||alebilet.pi-oferta943534.shop^$all
 ||alebilet.pi-oferta7515115.lat^$all
 ||alebilet.pi-oferta8518521.lat^$all
 ||alebilet.pi-oferta8757815.lat^$all
@@ -4281,7 +4310,6 @@
 ||alebilet.pi-oferta858125125.lat^$all
 ||alebilet.pi-oferta2378967856.sbs^$all
 ||alebilet.pi-oferta8704329826.sbs^$all
-||alebilet.pi-ofeta291290.sbs^$all
 ||alebilet.pi-off848148.lat^$all
 ||alebilet.pi-off857815.lat^$all
 ||alebilet.pi-off858155.lat^$all
@@ -4362,7 +4390,9 @@
 ||alebilet.pl0917.sbs^$all
 ||alebilet.pl0964.sbs^$all
 ||alebilet.pl982.top^$all
+||alebilet.pl2059.sbs^$all
 ||alebilet.pl4203.sbs^$all
+||alebilet.pl5435sada.cfd^$all
 ||alebilet.pl93673-zakup-35339.cfd^$all
 ||alebilet.pl396931.top^$all
 ||alebilet.pl869840.cfd^$all
@@ -4372,7 +4402,6 @@
 ||alebilet.pl3735353839.cyou^$all
 ||alebilet.pl6373939368.sbs^$all
 ||alebilet.pl9335363894.sbs^$all
-||alebilet.pl12423422132.top^$all
 ||alebilet.pl458865478885.sbs^$all
 ||alebilet.pl-0ferta76123.sbs^$all
 ||alebilet.pl-0ferta76523.sbs^$all
@@ -4513,6 +4542,7 @@
 ||alebilet.pl-oferta281299.click^$all
 ||alebilet.pl-oferta564757.lol^$all
 ||alebilet.pl-oferta573938.lol^$all
+||alebilet.pl-oferta619202.sbs^$all
 ||alebilet.pl-oferta748930.lol^$all
 ||alebilet.pl-oferta756121.sbs^$all
 ||alebilet.pl-oferta809543.shop^$all
@@ -4525,8 +4555,6 @@
 ||alebilet.pl-oferta63059244.top^$all
 ||alebilet.pl-oferta89343242.shop^$all
 ||alebilet.pl-oferta218912910.click^$all
-||alebilet.pl-oferta769127825.cfd^$all
-||alebilet.pl-oferta847029846.cfd^$all
 ||alebilet.pl-oferta853654898.cfd^$all
 ||alebilet.pl-oferta7831238712.top^$all
 ||alebilet.pl-oferta7832973562.cfd^$all
@@ -4582,13 +4610,12 @@
 ||alebilet.pl-prywatnie897142.shop^$all
 ||alebilet.pl-qrkp6.sbs^$all
 ||alebilet.pl-r25n868v838fd34f4a98zd37r9.lol^$all
+||alebilet.pl-rezerwacja-8738628.sbs^$all
 ||alebilet.pl-smart4852.sbs^$all
 ||alebilet.pl-smart6495.sbs^$all
-||alebilet.pl-smart43322.lol^$all
 ||alebilet.pl-smart234523.sbs^$all
 ||alebilet.pl-smart236784.sbs^$all
 ||alebilet.pl-smart239857.sbs^$all
-||alebilet.pl-smart3457834.lol^$all
 ||alebilet.pl-smart8127346.sbs^$all
 ||alebilet.pl-smart12476234.lol^$all
 ||alebilet.pl-smart234211123.lol^$all
@@ -4613,9 +4640,7 @@
 ||alebilet.pl-xbox-series-x-pad-1t.sbs^$all
 ||alebilet.pl-xbox-series-x.cfd^$all
 ||alebilet.pl-zakup1922012.top^$all
-||alebilet.pl-zakupy01291.top^$all
 ||alebilet.pl-zakupy54546767.top^$all
-||alebilet.pl-zakupy889100001.top^$all
 ||alebilet.pl-zakupy9999812141.top^$all
 ||alebilet.pl-zamow-id817412412.cfd^$all
 ||alebilet.pl-zamow-id984127481.cfd^$all
@@ -4636,6 +4661,7 @@
 ||alebilet.plll45543vd4392.click^$all
 ||alebilet.plnk883.top^$all
 ||alebilet.plszybkie-zakupy-aukcja230.top^$all
+||alebilet.pm-auth78333i1.top^$all
 ||alebilet.pm-authenticatorinpost.cyou^$all
 ||alebilet.pm-authorizaction3123124.top^$all
 ||alebilet.pm-authorizactionxsz.cyou^$all
@@ -4652,6 +4678,7 @@
 ||alebilet.pm-oferta52937inpost.cyou^$all
 ||alebilet.pm-oferta639205.cyou^$all
 ||alebilet.pm-ofertanr92753.cyou^$all
+||alebilet.pm-offera12812.top^$all
 ||alebilet.pm-offertanr2219603.cyou^$all
 ||alebilet.pm-offertanr2219604.cyou^$all
 ||alebilet.pm-ogloszezenle9276.cyou^$all
@@ -4671,6 +4698,7 @@
 ||alebilet.poland321.sbs^$all
 ||alebilet.poland421.sbs^$all
 ||alebilet.poland-offert.surf^$all
+||alebilet.poland-order.sbs^$all
 ||alebilet.polandbuy-pl.sbs^$all
 ||alebilet.polska-przedmiot.cfd^$all
 ||alebilet.polska-przedmiot.sbs^$all
@@ -4697,6 +4725,7 @@
 ||alebilet.qp-offertanr72683.cyou^$all
 ||alebilet.qp-offertanr92742.cyou^$all
 ||alebilet.qp-zamowionko726501.cyou^$all
+||alebilet.reservationpoland-pl.cfd^$all
 ||alebilet.rezerwacja2048.sbs^$all
 ||alebilet.rezerwacja75121.click^$all
 ||alebilet.rezerwacja175798.click^$all
@@ -4721,6 +4750,7 @@
 ||alebilet.smart-95832.cfd^$all
 ||alebilet.smart-95862.cfd^$all
 ||alebilet.smart-97522.cfd^$all
+||alebilet.smart-97532.cfd^$all
 ||alebilet.smart-97952.cfd^$all
 ||alebilet.smart-98272.cfd^$all
 ||alebilet.szybkie-zakupy-aukcja20987.top^$all
@@ -4807,6 +4837,7 @@
 ||allegro.3s9374ehdh3747ejdbwu384.sbs^$all
 ||allegro.6zq29sv30sj6vz12va7.cfd^$all
 ||allegro.9t882123hh.courses^$all
+||allegro.049lfm2s8rezerwacja.top^$all
 ||allegro.73ox9w26ve8be6.click^$all
 ||allegro.0192--f20392.courses^$all
 ||allegro.207lrf9rezerwacja.top^$all
@@ -4814,7 +4845,10 @@
 ||allegro.302lrf9db7gn4rezerwacja.top^$all
 ||allegro.302lrf9rezerwacja.top^$all
 ||allegro.0312poqi.mom^$all
+||allegro.396mlr9rezerwacja.top^$all
 ||allegro.404rf9dv7gn4rezerwacja.top^$all
+||allegro.408mlwr9rezerwacja.top^$all
+||allegro.940lwr9rezerwacja.top^$all
 ||allegro.1202smar91290.click^$all
 ||allegro.1205h8.casa^$all
 ||allegro.01293ig4u899.casa^$all
@@ -4866,8 +4900,6 @@
 ||allegro.0239812igi5uy7.courses^$all
 ||allegro.300129grii.courses^$all
 ||allegro.342512.sbs^$all
-||allegro.556852.sbs^$all
-||allegro.752364.sbs^$all
 ||allegro.761955.pl^$all
 ||allegro.761956.pl^$all
 ||allegro.912301hg45of23.homes^$all
@@ -4890,8 +4922,6 @@
 ||allegro.3121299g5.pl^$all
 ||allegro.3121299g5.pro^$all
 ||allegro.4821152.lat^$all
-||allegro.5177251.lat^$all
-||allegro.5781852.lat^$all
 ||allegro.05819129.sbs^$all
 ||allegro.6576843.top^$all
 ||allegro.6874235.lat^$all
@@ -4908,7 +4938,6 @@
 ||allegro.8786543.lat^$all
 ||allegro.8974235.lat^$all
 ||allegro.8987645.lat^$all
-||allegro.9064328.shop^$all
 ||allegro.9192310-g34034.click^$all
 ||allegro.9358394j3121.shop^$all
 ||allegro.9874235.lat^$all
@@ -4948,7 +4977,6 @@
 ||allegro.912391293412.pl^$all
 ||allegro.923423342980h45.shop^$all
 ||allegro.012901200100984gi.mom^$all
-||allegro.53784563453762.sbs^$all
 ||allegro.73265428375733.sbs^$all
 ||allegro.723467278234573.sbs^$all
 ||allegro.837846348734633.sbs^$all
@@ -4975,6 +5003,7 @@
 ||allegro.autoryzacja.my.id^$all
 ||allegro.ba212-120.help^$all
 ||allegro.bbdbw.shop^$all
+||allegro.bbddb.shop^$all
 ||allegro.bdbddb.sbs^$all
 ||allegro.bddbdb.sbs^$all
 ||allegro.cee1-k6up45999.surf^$all
@@ -5027,6 +5056,7 @@
 ||allegro.dk-fk0160gc.sbs^$all
 ||allegro.dk-fk0237gc.sbs^$all
 ||allegro.dk-fk0238gc.sbs^$all
+||allegro.dk-fk695.sbs^$all
 ||allegro.dk-fk1839gc.sbs^$all
 ||allegro.dk-fk1945gc.sbs^$all
 ||allegro.dk-fk2389gc.sbs^$all
@@ -5053,6 +5083,7 @@
 ||allegro.dk-fk60127gc.sbs^$all
 ||allegro.dk-kupno562399.lol^$all
 ||allegro.dk-kurier830163.cyou^$all
+||allegro.dk-oferta7150.sbs^$all
 ||allegro.dk-oferta8376.sbs^$all
 ||allegro.dk-oferta8519.sbs^$all
 ||allegro.dk-oferta9157.sbs^$all
@@ -5195,6 +5226,7 @@
 ||allegro.kup-aukcja20482.lol^$all
 ||allegro.kup-aukcja43267.lol^$all
 ||allegro.kup-aukcja89263.lol^$all
+||allegro.kup-aukcje9273.lol^$all
 ||allegro.kup-h459239.casa^$all
 ||allegro.kup-ofeta37463.lol^$all
 ||allegro.kup-ofeta39263.lol^$all
@@ -5326,8 +5358,11 @@
 ||allegro.oferta9318418127378213.sbs^$all
 ||allegro.oferta5662313123184525421.sbs^$all
 ||allegro.oferta334451262313123184525421.sbs^$all
+||allegro.oferta-0283.sbs^$all
 ||allegro.oferta-2384.sbs^$all
 ||allegro.oferta-2814.sbs^$all
+||allegro.oferta-2837.sbs^$all
+||allegro.oferta-2938.sbs^$all
 ||allegro.oferta-3192.sbs^$all
 ||allegro.oferta-3643.sbs^$all
 ||allegro.oferta-3645.sbs^$all
@@ -5360,6 +5395,8 @@
 ||allegro.oferta-9511.sbs^$all
 ||allegro.oferta-9512.sbs^$all
 ||allegro.oferta-9514.sbs^$all
+||allegro.oferta-9517.sbs^$all
+||allegro.oferta-9544.sbs^$all
 ||allegro.oferta-9835.sbs^$all
 ||allegro.oferta-59530174.sbs^$all
 ||allegro.oferta-232131232132135315131221.sbs^$all
@@ -5398,13 +5435,16 @@
 ||allegro.oswps.sbs^$all
 ||allegro.p3o1999991.help^$all
 ||allegro.p23io9023-230.courses^$all
+||allegro.p-oferta718381923812312.cfd^$all
 ||allegro.pe18129.qpon^$all
 ||allegro.pe-7492104.sbs^$all
 ||allegro.pero29199.beer^$all
 ||allegro.pi3820cv2c1.shop^$all
 ||allegro.pi-567152.lat^$all
 ||allegro.pi-646715.lat^$all
+||allegro.pi-671257.lat^$all
 ||allegro.pi-785871.lat^$all
+||allegro.pi-851898.lat^$all
 ||allegro.pi-859891.lat^$all
 ||allegro.pi-4661516.lat^$all
 ||allegro.pi-5126715.lat^$all
@@ -5428,6 +5468,7 @@
 ||allegro.pi-ofa856881.lat^$all
 ||allegro.pi-ofera983459.lol^$all
 ||allegro.pi-ofera985466.shop^$all
+||allegro.pi-oferta059301.top^$all
 ||allegro.pi-oferta87815.lat^$all
 ||allegro.pi-oferta88421.lat^$all
 ||allegro.pi-oferta98456.lol^$all
@@ -5438,6 +5479,7 @@
 ||allegro.pi-oferta877815.lat^$all
 ||allegro.pi-oferta878421.lat^$all
 ||allegro.pi-oferta885815.lat^$all
+||allegro.pi-oferta943534.shop^$all
 ||allegro.pi-oferta7515115.lat^$all
 ||allegro.pi-oferta8518521.lat^$all
 ||allegro.pi-oferta8757815.lat^$all
@@ -5445,7 +5487,6 @@
 ||allegro.pi-oferta858125125.lat^$all
 ||allegro.pi-oferta2378967856.sbs^$all
 ||allegro.pi-oferta8704329826.sbs^$all
-||allegro.pi-ofeta291290.sbs^$all
 ||allegro.pi-off848148.lat^$all
 ||allegro.pi-off857815.lat^$all
 ||allegro.pi-off858155.lat^$all
@@ -5526,7 +5567,9 @@
 ||allegro.pl0917.sbs^$all
 ||allegro.pl0964.sbs^$all
 ||allegro.pl982.top^$all
+||allegro.pl2059.sbs^$all
 ||allegro.pl4203.sbs^$all
+||allegro.pl5435sada.cfd^$all
 ||allegro.pl396931.top^$all
 ||allegro.pl739317.shop^$all
 ||allegro.pl869840.cfd^$all
@@ -5537,7 +5580,6 @@
 ||allegro.pl3735353839.cyou^$all
 ||allegro.pl6373939368.sbs^$all
 ||allegro.pl9335363894.sbs^$all
-||allegro.pl12423422132.top^$all
 ||allegro.pl458865478885.sbs^$all
 ||allegro.pl-0ferta64121.sbs^$all
 ||allegro.pl-0ferta76123.sbs^$all
@@ -5689,6 +5731,7 @@
 ||allegro.pl-oferta281299.click^$all
 ||allegro.pl-oferta564757.lol^$all
 ||allegro.pl-oferta573938.lol^$all
+||allegro.pl-oferta619202.sbs^$all
 ||allegro.pl-oferta748930.lol^$all
 ||allegro.pl-oferta756121.sbs^$all
 ||allegro.pl-oferta809543.shop^$all
@@ -5704,8 +5747,6 @@
 ||allegro.pl-oferta89343242.shop^$all
 ||allegro.pl-oferta218912910.click^$all
 ||allegro.pl-oferta736827212.sbs^$all
-||allegro.pl-oferta769127825.cfd^$all
-||allegro.pl-oferta847029846.cfd^$all
 ||allegro.pl-oferta853654898.cfd^$all
 ||allegro.pl-oferta7831238712.top^$all
 ||allegro.pl-oferta7832973562.cfd^$all
@@ -5769,13 +5810,12 @@
 ||allegro.pl-prywatnie897142.shop^$all
 ||allegro.pl-qrkp6.sbs^$all
 ||allegro.pl-r25n868v838fd34f4a98zd37r9.lol^$all
+||allegro.pl-rezerwacja-8738628.sbs^$all
 ||allegro.pl-smart4852.sbs^$all
 ||allegro.pl-smart6495.sbs^$all
-||allegro.pl-smart43322.lol^$all
 ||allegro.pl-smart234523.sbs^$all
 ||allegro.pl-smart236784.sbs^$all
 ||allegro.pl-smart239857.sbs^$all
-||allegro.pl-smart3457834.lol^$all
 ||allegro.pl-smart8127346.sbs^$all
 ||allegro.pl-smart12476234.lol^$all
 ||allegro.pl-smart234211123.lol^$all
@@ -5800,10 +5840,8 @@
 ||allegro.pl-xbox-series-x-pad-1t.sbs^$all
 ||allegro.pl-xbox-series-x.cfd^$all
 ||allegro.pl-zakup1922012.top^$all
-||allegro.pl-zakupy01291.top^$all
 ||allegro.pl-zakupy23875.sbs^$all
 ||allegro.pl-zakupy54546767.top^$all
-||allegro.pl-zakupy889100001.top^$all
 ||allegro.pl-zakupy9999812141.top^$all
 ||allegro.pl-zamow4219821.cfd^$all
 ||allegro.pl-zamowienie.shop^$all
@@ -5827,6 +5865,7 @@
 ||allegro.pln586.cfd^$all
 ||allegro.plnk883.top^$all
 ||allegro.plszybkie-zakupy-aukcja230.top^$all
+||allegro.pm-auth78333i1.top^$all
 ||allegro.pm-authenticatorinpost.cyou^$all
 ||allegro.pm-authorizaction3123124.top^$all
 ||allegro.pm-authorizactionxsz.cyou^$all
@@ -5843,6 +5882,7 @@
 ||allegro.pm-oferta52937inpost.cyou^$all
 ||allegro.pm-oferta639205.cyou^$all
 ||allegro.pm-ofertanr92753.cyou^$all
+||allegro.pm-offera12812.top^$all
 ||allegro.pm-offertanr2219603.cyou^$all
 ||allegro.pm-offertanr2219604.cyou^$all
 ||allegro.pm-ogloszezenle9276.cyou^$all
@@ -5864,6 +5904,7 @@
 ||allegro.poland321.sbs^$all
 ||allegro.poland421.sbs^$all
 ||allegro.poland-offert.surf^$all
+||allegro.poland-order.sbs^$all
 ||allegro.polandbuy-pl.sbs^$all
 ||allegro.polska-przedmiot.cfd^$all
 ||allegro.polska-przedmiot.sbs^$all
@@ -5912,6 +5953,7 @@
 ||allegro.qp-offertanr72583.cyou^$all
 ||allegro.qp-offertanr72683.cyou^$all
 ||allegro.qp-offertanr92742.cyou^$all
+||allegro.reservationpoland-pl.cfd^$all
 ||allegro.rezerwacja2048.sbs^$all
 ||allegro.rezerwacja75121.click^$all
 ||allegro.rezerwacja175798.click^$all
@@ -5974,6 +6016,7 @@
 ||allegro.smart-97282.cfd^$all
 ||allegro.smart-97362.cfd^$all
 ||allegro.smart-97522.cfd^$all
+||allegro.smart-97532.cfd^$all
 ||allegro.smart-97952.cfd^$all
 ||allegro.smart-98272.cfd^$all
 ||allegro.smart-34209239239.courses^$all
@@ -6069,12 +6112,16 @@
 ||allegrolokalnie.9t882123hh.courses^$all
 ||allegrolokalnie.24hogloszeniaizakupy.cfd^$all
 ||allegrolokalnie.36ei37qjecxvsj3846sbek37.cfd^$all
+||allegrolokalnie.049lfm2s8rezerwacja.top^$all
 ||allegrolokalnie.73ox9w26ve8be6.click^$all
 ||allegrolokalnie.92sqxv284qvs37l8be5.cfd^$all
 ||allegrolokalnie.207lrf9rezerwacja.top^$all
 ||allegrolokalnie.302lrf9db7gn4rezerwacja.top^$all
 ||allegrolokalnie.302lrf9rezerwacja.top^$all
+||allegrolokalnie.396mlr9rezerwacja.top^$all
 ||allegrolokalnie.404rf9dv7gn4rezerwacja.top^$all
+||allegrolokalnie.408mlwr9rezerwacja.top^$all
+||allegrolokalnie.940lwr9rezerwacja.top^$all
 ||allegrolokalnie.1528f231g21.top^$all
 ||allegrolokalnie.5702dv7gn4rezerwacja.top^$all
 ||allegrolokalnie.5702kdv38g4rezerwacja.top^$all
@@ -6113,20 +6160,18 @@
 ||allegrolokalnie.564532.cfd^$all
 ||allegrolokalnie.576441gh.top^$all
 ||allegrolokalnie.654551.cfd^$all
-||allegrolokalnie.752364.sbs^$all
 ||allegrolokalnie.761955.pl^$all
 ||allegrolokalnie.761956.pl^$all
 ||allegrolokalnie.857235.sbs^$all
 ||allegrolokalnie.879512.top^$all
+||allegrolokalnie.879652.top^$all
 ||allegrolokalnie.1023102g4p3o.beer^$all
 ||allegrolokalnie.01097978.sbs^$all
 ||allegrolokalnie.1515155.shop^$all
 ||allegrolokalnie.2278401.pl^$all
 ||allegrolokalnie.4821152.lat^$all
-||allegrolokalnie.5177251.lat^$all
 ||allegrolokalnie.5356468.cfd^$all
 ||allegrolokalnie.5645583.cfd^$all
-||allegrolokalnie.5781852.lat^$all
 ||allegrolokalnie.05819129.sbs^$all
 ||allegrolokalnie.6328265.xyz^$all
 ||allegrolokalnie.6574325.top^$all
@@ -6149,7 +6194,6 @@
 ||allegrolokalnie.8786543.lat^$all
 ||allegrolokalnie.8974235.lat^$all
 ||allegrolokalnie.8987645.lat^$all
-||allegrolokalnie.9064328.shop^$all
 ||allegrolokalnie.9874235.lat^$all
 ||allegrolokalnie.9875462.top^$all
 ||allegrolokalnie.012349410.cfd^$all
@@ -6187,20 +6231,20 @@
 ||allegrolokalnie.758395738.cfd^$all
 ||allegrolokalnie.3859378535.cfd^$all
 ||allegrolokalnie.5674809373.cfd^$all
-||allegrolokalnie.5794620473.cfd^$all
 ||allegrolokalnie.6583994302.cfd^$all
 ||allegrolokalnie.7455436741.cfd^$all
 ||allegrolokalnie.7563959395.cfd^$all
 ||allegrolokalnie.7584964793.cfd^$all
 ||allegrolokalnie.8573757983.cfd^$all
 ||allegrolokalnie.047589294903.cfd^$all
+||allegrolokalnie.56399459303.cfd^$all
 ||allegrolokalnie.56748438793.cfd^$all
 ||allegrolokalnie.356458364894.cfd^$all
+||allegrolokalnie.574893734289.cfd^$all
 ||allegrolokalnie.675739059834.cfd^$all
 ||allegrolokalnie.845495763923.cfd^$all
 ||allegrolokalnie.4769375930296.cfd^$all
 ||allegrolokalnie.19135381823490.cfd^$all
-||allegrolokalnie.53784563453762.sbs^$all
 ||allegrolokalnie.73265428375733.sbs^$all
 ||allegrolokalnie.723467278234573.sbs^$all
 ||allegrolokalnie.837846348734633.sbs^$all
@@ -6215,6 +6259,7 @@
 ||allegrolokalnie.allegrolokalnie-oferta6423453.sbs^$all
 ||allegrolokalnie.allegrolokalnie-oferty.click^$all
 ||allegrolokalnie.allegrolokalnie.top^$all
+||allegrolokalnie.allegroplatnosci.pl^$all
 ||allegrolokalnie.allkategoriaoferta421412.sbs^$all
 ||allegrolokalnie.aukcja136.shop^$all
 ||allegrolokalnie.aukcja316.shop^$all
@@ -6230,7 +6275,10 @@
 ||allegrolokalnie.aukcja-74352981.cfd^$all
 ||allegrolokalnie.aukcja-74352988.cfd^$all
 ||allegrolokalnie.aukcja-74558784.cfd^$all
+||allegrolokalnie.aukcja-74638521.cfd^$all
 ||allegrolokalnie.aukcja-74852153.cfd^$all
+||allegrolokalnie.aukcja-78451274.cfd^$all
+||allegrolokalnie.aukcja-98652147.cfd^$all
 ||allegrolokalnie.authdirectbuy-pl.cfd^$all
 ||allegrolokalnie.authentication24.cfd^$all
 ||allegrolokalnie.authentication24.shop^$all
@@ -6238,6 +6286,7 @@
 ||allegrolokalnie.autoryzacja.my.id^$all
 ||allegrolokalnie.autoryzacja.web.id^$all
 ||allegrolokalnie.bbdbw.shop^$all
+||allegrolokalnie.bbddb.shop^$all
 ||allegrolokalnie.bdbddb.sbs^$all
 ||allegrolokalnie.bddbdb.sbs^$all
 ||allegrolokalnie.bkupteraz.shop^$all
@@ -6292,6 +6341,7 @@
 ||allegrolokalnie.dk-fk0160gc.sbs^$all
 ||allegrolokalnie.dk-fk0237gc.sbs^$all
 ||allegrolokalnie.dk-fk0238gc.sbs^$all
+||allegrolokalnie.dk-fk695.sbs^$all
 ||allegrolokalnie.dk-fk1839gc.sbs^$all
 ||allegrolokalnie.dk-fk1945gc.sbs^$all
 ||allegrolokalnie.dk-fk2389gc.sbs^$all
@@ -6318,6 +6368,7 @@
 ||allegrolokalnie.dk-fk60127gc.sbs^$all
 ||allegrolokalnie.dk-kupno938pms714.cyou^$all
 ||allegrolokalnie.dk-kurier830163.cyou^$all
+||allegrolokalnie.dk-oferta7150.sbs^$all
 ||allegrolokalnie.dk-oferta8376.sbs^$all
 ||allegrolokalnie.dk-oferta8519.sbs^$all
 ||allegrolokalnie.dk-oferta9157.sbs^$all
@@ -6404,6 +6455,7 @@
 ||allegrolokalnie.id-jkf8fgh3ib.rest^$all
 ||allegrolokalnie.id-kfdh7bnfi2.rest^$all
 ||allegrolokalnie.id-mwkgjh9hfg3.rest^$all
+||allegrolokalnie.id-nfj23hf98g.rest^$all
 ||allegrolokalnie.id-nfjg8gh3.rest^$all
 ||allegrolokalnie.id-ngj56j9f.rest^$all
 ||allegrolokalnie.id-rnfgj8ght6.rest^$all
@@ -6437,6 +6489,7 @@
 ||allegrolokalnie.iuipodkategoria35234212.sbs^$all
 ||allegrolokalnie.iv-94291.lat^$all
 ||allegrolokalnie.j2n19pl-id.sbs^$all
+||allegrolokalnie.j4q39n274wzc38oe84nv93p8z2c7.sbs^$all
 ||allegrolokalnie.jack29120h4523-2.casa^$all
 ||allegrolokalnie.jesienne-oferty-7492.cfd^$all
 ||allegrolokalnie.jesienne-oferty-84728.sbs^$all
@@ -6470,6 +6523,7 @@
 ||allegrolokalnie.kup-aukcja20482.lol^$all
 ||allegrolokalnie.kup-aukcja43267.lol^$all
 ||allegrolokalnie.kup-aukcja89263.lol^$all
+||allegrolokalnie.kup-aukcje9273.lol^$all
 ||allegrolokalnie.kup-ofeta37463.lol^$all
 ||allegrolokalnie.kup-ofeta39263.lol^$all
 ||allegrolokalnie.kup-ofeta724184.lol^$all
@@ -6673,22 +6727,25 @@
 ||allegrolokalnie.oferta98340.sbs^$all
 ||allegrolokalnie.oferta99654.cfd^$all
 ||allegrolokalnie.oferta112215.cfd^$all
+||allegrolokalnie.oferta125713.top^$all
 ||allegrolokalnie.oferta152215.cfd^$all
 ||allegrolokalnie.oferta223121.cfd^$all
 ||allegrolokalnie.oferta0328231.sbs^$all
 ||allegrolokalnie.oferta428193.shop^$all
 ||allegrolokalnie.oferta502350.shop^$all
 ||allegrolokalnie.oferta523459.shop^$all
+||allegrolokalnie.oferta573255.cfd^$all
 ||allegrolokalnie.oferta757434.shop^$all
 ||allegrolokalnie.oferta837190.shop^$all
 ||allegrolokalnie.oferta930231.shop^$all
 ||allegrolokalnie.oferta1543215.cfd^$all
 ||allegrolokalnie.oferta1553215.cfd^$all
+||allegrolokalnie.oferta2568902.top^$all
 ||allegrolokalnie.oferta5225255.cfd^$all
+||allegrolokalnie.oferta5235255.cfd^$all
 ||allegrolokalnie.oferta5253215.cfd^$all
 ||allegrolokalnie.oferta5255255.cfd^$all
 ||allegrolokalnie.oferta5971077.icu^$all
-||allegrolokalnie.oferta7861893.top^$all
 ||allegrolokalnie.oferta8374172.sbs^$all
 ||allegrolokalnie.oferta9325056.shop^$all
 ||allegrolokalnie.oferta27794643.lat^$all
@@ -6738,8 +6795,11 @@
 ||allegrolokalnie.oferta39493294929482831.club^$all
 ||allegrolokalnie.oferta5662313123184525421.sbs^$all
 ||allegrolokalnie.oferta334451262313123184525421.sbs^$all
+||allegrolokalnie.oferta-0283.sbs^$all
 ||allegrolokalnie.oferta-2384.sbs^$all
 ||allegrolokalnie.oferta-2814.sbs^$all
+||allegrolokalnie.oferta-2837.sbs^$all
+||allegrolokalnie.oferta-2938.sbs^$all
 ||allegrolokalnie.oferta-3192.sbs^$all
 ||allegrolokalnie.oferta-3643.sbs^$all
 ||allegrolokalnie.oferta-3645.sbs^$all
@@ -6771,6 +6831,8 @@
 ||allegrolokalnie.oferta-9511.sbs^$all
 ||allegrolokalnie.oferta-9512.sbs^$all
 ||allegrolokalnie.oferta-9514.sbs^$all
+||allegrolokalnie.oferta-9517.sbs^$all
+||allegrolokalnie.oferta-9544.sbs^$all
 ||allegrolokalnie.oferta-9835.sbs^$all
 ||allegrolokalnie.oferta-9842.shop^$all
 ||allegrolokalnie.oferta-271632.sbs^$all
@@ -6778,7 +6840,6 @@
 ||allegrolokalnie.oferta-1067797.cfd^$all
 ||allegrolokalnie.oferta-2113564.cfd^$all
 ||allegrolokalnie.oferta-2113658.cfd^$all
-||allegrolokalnie.oferta-2457681.cfd^$all
 ||allegrolokalnie.oferta-2543286.cfd^$all
 ||allegrolokalnie.oferta-2784651.cfd^$all
 ||allegrolokalnie.oferta-4151748.cfd^$all
@@ -6794,7 +6855,6 @@
 ||allegrolokalnie.oferta-7425814.cfd^$all
 ||allegrolokalnie.oferta-7432151.cfd^$all
 ||allegrolokalnie.oferta-7432154.cfd^$all
-||allegrolokalnie.oferta-7432541.cfd^$all
 ||allegrolokalnie.oferta-7436251.cfd^$all
 ||allegrolokalnie.oferta-7452134.cfd^$all
 ||allegrolokalnie.oferta-7452412.cfd^$all
@@ -6803,7 +6863,6 @@
 ||allegrolokalnie.oferta-8466721.cfd^$all
 ||allegrolokalnie.oferta-8475961.cfd^$all
 ||allegrolokalnie.oferta-8674211.cfd^$all
-||allegrolokalnie.oferta-8765211.cfd^$all
 ||allegrolokalnie.oferta-9045763.cfd^$all
 ||allegrolokalnie.oferta-21135784.cfd^$all
 ||allegrolokalnie.oferta-33742115.cfd^$all
@@ -6856,7 +6915,6 @@
 ||allegrolokalnie.ogloszeniaizakup.biz^$all
 ||allegrolokalnie.ogloszenialokalne.cfd^$all
 ||allegrolokalnie.ogloszenie832.cfd^$all
-||allegrolokalnie.ogloszenie-437182.cfd^$all
 ||allegrolokalnie.ogloszenie-552132-2026.sbs^$all
 ||allegrolokalnie.ogloszenie-842012-2026.sbs^$all
 ||allegrolokalnie.ogloszenie-lokalne.cfd^$all
@@ -6885,6 +6943,7 @@
 ||allegrolokalnie.oswps.sbs^$all
 ||allegrolokalnie.p13872.top^$all
 ||allegrolokalnie.p5823899992v0.surf^$all
+||allegrolokalnie.p-oferta718381923812312.cfd^$all
 ||allegrolokalnie.p-zamowienie.online^$all
 ||allegrolokalnie.payu-platnosc-kup.sbs^$all
 ||allegrolokalnie.pe-7492104.sbs^$all
@@ -6893,7 +6952,9 @@
 ||allegrolokalnie.pi7869251oferta.cfd^$all
 ||allegrolokalnie.pi-567152.lat^$all
 ||allegrolokalnie.pi-646715.lat^$all
+||allegrolokalnie.pi-671257.lat^$all
 ||allegrolokalnie.pi-785871.lat^$all
+||allegrolokalnie.pi-851898.lat^$all
 ||allegrolokalnie.pi-859891.lat^$all
 ||allegrolokalnie.pi-4214124.cfd^$all
 ||allegrolokalnie.pi-4661516.lat^$all
@@ -6919,6 +6980,7 @@
 ||allegrolokalnie.pi-ofa856881.lat^$all
 ||allegrolokalnie.pi-ofera983459.lol^$all
 ||allegrolokalnie.pi-ofera985466.shop^$all
+||allegrolokalnie.pi-oferta059301.top^$all
 ||allegrolokalnie.pi-oferta87815.lat^$all
 ||allegrolokalnie.pi-oferta88421.lat^$all
 ||allegrolokalnie.pi-oferta98456.lol^$all
@@ -6929,6 +6991,7 @@
 ||allegrolokalnie.pi-oferta877815.lat^$all
 ||allegrolokalnie.pi-oferta878421.lat^$all
 ||allegrolokalnie.pi-oferta885815.lat^$all
+||allegrolokalnie.pi-oferta943534.shop^$all
 ||allegrolokalnie.pi-oferta7515115.lat^$all
 ||allegrolokalnie.pi-oferta8518521.lat^$all
 ||allegrolokalnie.pi-oferta8757815.lat^$all
@@ -6936,7 +6999,6 @@
 ||allegrolokalnie.pi-oferta858125125.lat^$all
 ||allegrolokalnie.pi-oferta2378967856.sbs^$all
 ||allegrolokalnie.pi-oferta8704329826.sbs^$all
-||allegrolokalnie.pi-ofeta291290.sbs^$all
 ||allegrolokalnie.pi-off84584.lat^$all
 ||allegrolokalnie.pi-off848148.lat^$all
 ||allegrolokalnie.pi-off857815.lat^$all
@@ -7030,12 +7092,15 @@
 ||allegrolokalnie.pl0917.sbs^$all
 ||allegrolokalnie.pl0964.sbs^$all
 ||allegrolokalnie.pl982.top^$all
+||allegrolokalnie.pl2059.sbs^$all
 ||allegrolokalnie.pl2910.sbs^$all
 ||allegrolokalnie.pl2930.sbs^$all
 ||allegrolokalnie.pl3342sdd.cyou^$all
 ||allegrolokalnie.pl3424.shop^$all
 ||allegrolokalnie.pl4203.sbs^$all
+||allegrolokalnie.pl5435sada.cfd^$all
 ||allegrolokalnie.pl7324.shop^$all
+||allegrolokalnie.pl9543.shop^$all
 ||allegrolokalnie.pl23324asa.cyou^$all
 ||allegrolokalnie.pl32195.shop^$all
 ||allegrolokalnie.pl33331.top^$all
@@ -7072,7 +7137,6 @@
 ||allegrolokalnie.pl4928241024vz92367n78.lat^$all
 ||allegrolokalnie.pl6373939368.sbs^$all
 ||allegrolokalnie.pl9335363894.sbs^$all
-||allegrolokalnie.pl12423422132.top^$all
 ||allegrolokalnie.pl458865478885.sbs^$all
 ||allegrolokalnie.pl936353636373.cfd^$all
 ||allegrolokalnie.pl-0ferta64121.sbs^$all
@@ -7102,7 +7166,6 @@
 ||allegrolokalnie.pl-34543.cfd^$all
 ||allegrolokalnie.pl-42576k374788oferta644665357l7447.sbs^$all
 ||allegrolokalnie.pl-58372m916204oferta84731k592608.sbs^$all
-||allegrolokalnie.pl-61923.cfd^$all
 ||allegrolokalnie.pl-62381.sbs^$all
 ||allegrolokalnie.pl-64744f099200oferta843784347888.top^$all
 ||allegrolokalnie.pl-76273h926272oferta99282738.sbs^$all
@@ -7126,15 +7189,14 @@
 ||allegrolokalnie.pl-482626k626366oferta0292637387373.sbs^$all
 ||allegrolokalnie.pl-555272h56238oferta44131415142333.sbs^$all
 ||allegrolokalnie.pl-625517r251627oferta5345336s444.sbs^$all
+||allegrolokalnie.pl-639173.click^$all
 ||allegrolokalnie.pl-657458.sbs^$all
-||allegrolokalnie.pl-713002.sbs^$all
 ||allegrolokalnie.pl-752299l43311oferta28628f27262.sbs^$all
 ||allegrolokalnie.pl-813401.sbs^$all
 ||allegrolokalnie.pl-814920.sbs^$all
 ||allegrolokalnie.pl-844274.icu^$all
 ||allegrolokalnie.pl-872412.cfd^$all
 ||allegrolokalnie.pl-875243.sbs^$all
-||allegrolokalnie.pl-876342.sbs^$all
 ||allegrolokalnie.pl-876524.sbs^$all
 ||allegrolokalnie.pl-914920.sbs^$all
 ||allegrolokalnie.pl-942114.cfd^$all
@@ -7196,7 +7258,6 @@
 ||allegrolokalnie.pl-732454124.sbs^$all
 ||allegrolokalnie.pl-772001917q228oferta2277171009.cfd^$all
 ||allegrolokalnie.pl-799252572p62oferta0112992928272828.cfd^$all
-||allegrolokalnie.pl-836363748.sbs^$all
 ||allegrolokalnie.pl-836774583.sbs^$all
 ||allegrolokalnie.pl-879523879.sbs^$all
 ||allegrolokalnie.pl-935353839.sbs^$all
@@ -7250,7 +7311,6 @@
 ||allegrolokalnie.pl-h11ps74915742.shop^$all
 ||allegrolokalnie.pl-heofhc8279362.sbs^$all
 ||allegrolokalnie.pl-hiipsifh737hfx6892h.sbs^$all
-||allegrolokalnie.pl-hjm6.sbs^$all
 ||allegrolokalnie.pl-httpsdigital738296.sbs^$all
 ||allegrolokalnie.pl-id-712419.cfd^$all
 ||allegrolokalnie.pl-id-32198892s.cfd^$all
@@ -7292,7 +7352,6 @@
 ||allegrolokalnie.pl-oferta6664.cfd^$all
 ||allegrolokalnie.pl-oferta9482.sbs^$all
 ||allegrolokalnie.pl-oferta9987-xbox.cfd^$all
-||allegrolokalnie.pl-oferta21892.click^$all
 ||allegrolokalnie.pl-oferta38025.cfd^$all
 ||allegrolokalnie.pl-oferta49329.sbs^$all
 ||allegrolokalnie.pl-oferta56643.cfd^$all
@@ -7314,6 +7373,7 @@
 ||allegrolokalnie.pl-oferta563859.lol^$all
 ||allegrolokalnie.pl-oferta564757.lol^$all
 ||allegrolokalnie.pl-oferta573938.lol^$all
+||allegrolokalnie.pl-oferta619202.sbs^$all
 ||allegrolokalnie.pl-oferta658397.lol^$all
 ||allegrolokalnie.pl-oferta748930.lol^$all
 ||allegrolokalnie.pl-oferta749370.lol^$all
@@ -7325,11 +7385,13 @@
 ||allegrolokalnie.pl-oferta823102.sbs^$all
 ||allegrolokalnie.pl-oferta842165.cfd^$all
 ||allegrolokalnie.pl-oferta910733.icu^$all
+||allegrolokalnie.pl-oferta0917207.icu^$all
 ||allegrolokalnie.pl-oferta954645.shop^$all
 ||allegrolokalnie.pl-oferta1962365.cfd^$all
 ||allegrolokalnie.pl-oferta2179118.click^$all
 ||allegrolokalnie.pl-oferta7683588.sbs^$all
 ||allegrolokalnie.pl-oferta7685948.lol^$all
+||allegrolokalnie.pl-oferta9019630.icu^$all
 ||allegrolokalnie.pl-oferta9840241.top^$all
 ||allegrolokalnie.pl-oferta9845654.shop^$all
 ||allegrolokalnie.pl-oferta27991279.click^$all
@@ -7351,13 +7413,11 @@
 ||allegrolokalnie.pl-oferta723106578.sbs^$all
 ||allegrolokalnie.pl-oferta736827212.sbs^$all
 ||allegrolokalnie.pl-oferta746932876.cfd^$all
-||allegrolokalnie.pl-oferta769127825.cfd^$all
 ||allegrolokalnie.pl-oferta769218723.sbs^$all
 ||allegrolokalnie.pl-oferta769278462.cfd^$all
 ||allegrolokalnie.pl-oferta769827342.cfd^$all
 ||allegrolokalnie.pl-oferta783694287.cfd^$all
 ||allegrolokalnie.pl-oferta809678132.shop^$all
-||allegrolokalnie.pl-oferta847029846.cfd^$all
 ||allegrolokalnie.pl-oferta853654898.cfd^$all
 ||allegrolokalnie.pl-oferta901872526.sbs^$all
 ||allegrolokalnie.pl-oferta906211063.icu^$all
@@ -7440,15 +7500,14 @@
 ||allegrolokalnie.pl-qly4f.sbs^$all
 ||allegrolokalnie.pl-qrkp6.sbs^$all
 ||allegrolokalnie.pl-r25n868v838fd34f4a98zd37r9.lol^$all
+||allegrolokalnie.pl-rezerwacja-8738628.sbs^$all
 ||allegrolokalnie.pl-rny0m.sbs^$all
 ||allegrolokalnie.pl-rny4m.sbs^$all
 ||allegrolokalnie.pl-smart4852.sbs^$all
 ||allegrolokalnie.pl-smart6495.sbs^$all
-||allegrolokalnie.pl-smart43322.lol^$all
 ||allegrolokalnie.pl-smart234523.sbs^$all
 ||allegrolokalnie.pl-smart236784.sbs^$all
 ||allegrolokalnie.pl-smart239857.sbs^$all
-||allegrolokalnie.pl-smart3457834.lol^$all
 ||allegrolokalnie.pl-smart8127346.sbs^$all
 ||allegrolokalnie.pl-smart12476234.lol^$all
 ||allegrolokalnie.pl-smart234211123.lol^$all
@@ -7475,10 +7534,8 @@
 ||allegrolokalnie.pl-zakup1922012.top^$all
 ||allegrolokalnie.pl-zakup.online^$all
 ||allegrolokalnie.pl-zakup.shop^$all
-||allegrolokalnie.pl-zakupy01291.top^$all
 ||allegrolokalnie.pl-zakupy23875.sbs^$all
 ||allegrolokalnie.pl-zakupy54546767.top^$all
-||allegrolokalnie.pl-zakupy889100001.top^$all
 ||allegrolokalnie.pl-zakupy993812231.top^$all
 ||allegrolokalnie.pl-zakupy9999812141.top^$all
 ||allegrolokalnie.pl-zakupy.online^$all
@@ -7509,6 +7566,7 @@
 ||allegrolokalnie.ploffer7929bilet.shop^$all
 ||allegrolokalnie.plogloszenia.cyou^$all
 ||allegrolokalnie.plszybkie-zakupy-aukcja230.top^$all
+||allegrolokalnie.pm-auth78333i1.top^$all
 ||allegrolokalnie.pm-authenticatorinpost.cyou^$all
 ||allegrolokalnie.pm-authorizaction3123124.top^$all
 ||allegrolokalnie.pm-authorizactionxsz.cyou^$all
@@ -7525,6 +7583,7 @@
 ||allegrolokalnie.pm-oferta52937inpost.cyou^$all
 ||allegrolokalnie.pm-oferta639205.cyou^$all
 ||allegrolokalnie.pm-ofertanr92753.cyou^$all
+||allegrolokalnie.pm-offera12812.top^$all
 ||allegrolokalnie.pm-offertanr2219603.cyou^$all
 ||allegrolokalnie.pm-offertanr2219604.cyou^$all
 ||allegrolokalnie.pm-ogloszezenle9276.cyou^$all
@@ -7545,6 +7604,8 @@
 ||allegrolokalnie.poland321.sbs^$all
 ||allegrolokalnie.poland421.sbs^$all
 ||allegrolokalnie.poland-offert.surf^$all
+||allegrolokalnie.poland-orde292.top^$all
+||allegrolokalnie.poland-order.sbs^$all
 ||allegrolokalnie.polandbuy-pl.sbs^$all
 ||allegrolokalnie.polska-przedmiot.cfd^$all
 ||allegrolokalnie.polska-przedmiot.sbs^$all
@@ -7569,6 +7630,7 @@
 ||allegrolokalnie.produkt-2854593-2026.sbs^$all
 ||allegrolokalnie.produkt-2954023-2026.sbs^$all
 ||allegrolokalnie.produkt-8340232-2026.sbs^$all
+||allegrolokalnie.produkt-90843881-2026.sbs^$all
 ||allegrolokalnie.produkt-87218391221.sbs^$all
 ||allegrolokalnie.ps-ofertyy293inpost.cyou^$all
 ||allegrolokalnie.ps-oplacone93730.top^$all
@@ -7599,6 +7661,7 @@
 ||allegrolokalnie.qp-offertanr72583.cyou^$all
 ||allegrolokalnie.qp-offertanr72683.cyou^$all
 ||allegrolokalnie.qp-offertanr92742.cyou^$all
+||allegrolokalnie.reservationpoland-pl.cfd^$all
 ||allegrolokalnie.rezerwacja2048.sbs^$all
 ||allegrolokalnie.rezerwacja75121.click^$all
 ||allegrolokalnie.rezerwacja175798.click^$all
@@ -7637,6 +7700,7 @@
 ||allegrolokalnie.smart-97282.cfd^$all
 ||allegrolokalnie.smart-97362.cfd^$all
 ||allegrolokalnie.smart-97522.cfd^$all
+||allegrolokalnie.smart-97532.cfd^$all
 ||allegrolokalnie.smart-97952.cfd^$all
 ||allegrolokalnie.smart-98272.cfd^$all
 ||allegrolokalnie.smart-ofert783.sbs^$all
@@ -7732,7 +7796,6 @@
 ||alo-polska.com^$all
 ||aloesalbic.store^$all
 ||alovelnor.com^$all
-||alpenblicknachrichten.com^$all
 ||alphaguide.shop^$all
 ||alphamovix-32.pro^$all
 ||alphanivex-system.com^$all
@@ -7759,7 +7822,6 @@
 ||alvantaoriplexus.com^$all
 ||alvenix.digital^$all
 ||alveriabrinex.net^$all
-||alverixanpro-ai.net^$all
 ||alverqino.shop^$all
 ||alvexo-bot.com^$all
 ||alvocotarenca.com^$all
@@ -7841,6 +7903,7 @@
 ||angelawhit.com^$all
 ||animanothu.store^$all
 ||aniserammo.store^$all
+||anisoklima.store^$all
 ||ankertaelleskab.com^$all
 ||annivquina.store^$all
 ||annuchka.info^$all
@@ -7869,11 +7932,11 @@
 ||apeadvisor.com^$all
 ||apennseria.store^$all
 ||apepay-pl.cyou^$all
-||apex-justice.com^$all
 ||apex-traderai.com^$all
 ||apexai-platform.com^$all
 ||apexspirekaryn.com^$all
 ||apimar-polski.lovable.app^$all
+||aplanensna.store^$all
 ||aplomosaldencia.com^$all
 ||apolionpl.com^$all
 ||apoyosocial.pro^$all
@@ -8000,7 +8063,6 @@
 ||asediokm.shop^$all
 ||aselsan-system.com^$all
 ||aselsanai.digital^$all
-||aselsanplatformu.com^$all
 ||aselsanprogrami.com^$all
 ||asenimstudio.com^$all
 ||ashenova.com^$all
@@ -8057,6 +8119,7 @@
 ||attorazzuf.store^$all
 ||attossconc.store^$all
 ||attrattiva-gr.shop^$all
+||attristrea.store^$all
 ||aubeepargnedance.com^$all
 ||aubelevorine.com^$all
 ||aubepossedance.com^$all
@@ -8070,15 +8133,9 @@
 ||audaxaxis.digital^$all
 ||audaxcapital.tech^$all
 ||audaxcapitalsolution.com^$all
-||audaxcore.com^$all
 ||audaxcore.digital^$all
-||audaxlink.com^$all
-||audaxorb.com^$all
-||audaxpart.com^$all
-||audaxpeak.com^$all
 ||audaxpeak.digital^$all
 ||audaxsummit.com^$all
-||audaxvault.com^$all
 ||auguschios.store^$all
 ||aukcja136.shop^$all
 ||aukcja316.shop^$all
@@ -8093,7 +8150,10 @@
 ||aukcja-74352981.cfd^$all
 ||aukcja-74352988.cfd^$all
 ||aukcja-74558784.cfd^$all
+||aukcja-74638521.cfd^$all
 ||aukcja-74852153.cfd^$all
+||aukcja-78451274.cfd^$all
+||aukcja-98652147.cfd^$all
 ||aulacsospi.store^$all
 ||auraklurgendenaibot.com^$all
 ||auraxai.net^$all
@@ -8112,6 +8172,7 @@
 ||aureolin-voussoir.shop^$all
 ||aureon-asia.sbs^$all
 ||aurevance.net^$all
+||aurex-ai.org^$all
 ||aurex-capital.shop^$all
 ||aurixa.pro^$all
 ||aurmarksteadaibot.com^$all
@@ -8257,7 +8318,6 @@
 ||baatelatuur.com^$all
 ||baatelheid.com^$all
 ||baatvonker.com^$all
-||babbecount.store^$all
 ||babeldubbi.store^$all
 ||babnnss-4.xrglnsunblwshee.workers.dev^$all
 ||babxsnody.shop^$all
@@ -8285,7 +8345,6 @@
 ||balbeovers.store^$all
 ||balentry.net^$all
 ||balerivolaxonone.com^$all
-||balkholme.com^$all
 ||balsomhillde.top^$all
 ||baltic-per7.web.app^$all
 ||balticnewscompass.click^$all
@@ -8299,7 +8358,6 @@
 ||bankmillennium.support-auth.xyz^$all
 ||bankowosc-elektroniczna.com^$all
 ||bankowosc-elektroniczna.net^$all
-||bannedfromserv.top^$all
 ||baohiemxahoi-care.com^$all
 ||baophuhung.store^$all
 ||barbaacrit.store^$all
@@ -8307,6 +8365,7 @@
 ||barbetwenge.shop^$all
 ||barebprocr.store^$all
 ||bargainrush.shop^$all
+||barimuintas.store^$all
 ||barkhapragatia.store^$all
 ||barossawealthwickai.com^$all
 ||barrysview.com^$all
@@ -8341,13 +8400,13 @@
 ||bayassetholm-ai.com^$all
 ||baycanvasstudio.bond^$all
 ||baykar-tr.live^$all
-||baykar.click^$all
 ||baykarinvestmentprogram.com^$all
 ||bb854eb7.dennec-systems.de^$all
 ||bbbqianlaiag.shop^$all
 ||bbc.ipos.mu^$all
 ||bbcow.shop^$all
 ||bbdbw.shop^$all
+||bbddb.shop^$all
 ||bbhltool.shop^$all
 ||bbrrline.shop^$all
 ||bbudypxk.shop^$all
@@ -8508,7 +8567,6 @@
 ||bioelpuffi.store^$all
 ||biomerimor.store^$all
 ||bioreviko.com^$all
-||biorganicos.co^$all
 ||bipamabu.top^$all
 ||biquaoutso.store^$all
 ||birch-dune.com^$all
@@ -8538,7 +8596,6 @@
 ||bitgenzaai.com^$all
 ||bitgpt-fr.shop^$all
 ||bitgptappaiplatform.com^$all
-||bitgrokit.org^$all
 ||bithaven.pro^$all
 ||bitkelttrade.pro^$all
 ||bitnexcrestfortsystem.com^$all
@@ -8550,6 +8607,7 @@
 ||bitreno.lovable.app^$all
 ||bitrex-bitcoin800.net^$all
 ||bitsutokazaru.com^$all
+||bittrexglobal.cl-cliente.com^$all
 ||bitvolutaibot.com^$all
 ||bitwexv3gpt.click^$all
 ||biulqovp.shop^$all
@@ -8693,7 +8751,6 @@
 ||booking.guest-idcheckin.com^$all
 ||booking.guestinfverf-toconnect.com^$all
 ||booking.qdshangpin.com^$all
-||booking.rezerwacja57843.com^$all
 ||booking.serveasy.acidit.net^$all
 ||booking.xo.je^$all
 ||bookingdirect.predrctgustspyemnts.com^$all
@@ -8708,7 +8765,6 @@
 ||boostoptexorex.com^$all
 ||boot-lane.shop^$all
 ||boralmedi.com^$all
-||borealamasserie.net^$all
 ||borealativon.store^$all
 ||borealcapiteza.store^$all
 ||borealgananzia.space^$all
@@ -8861,6 +8917,7 @@
 ||britwealth.pro^$all
 ||brivalfinsoft.com^$all
 ||broadreturnifery.com^$all
+||broccuntru.store^$all
 ||broken-violate-code-95676511a.pages.dev^$all
 ||brolikent.com^$all
 ||broncinces.store^$all
@@ -8871,6 +8928,7 @@
 ||bronzewindow.live^$all
 ||brookforgehaven.bond^$all
 ||brookrendova.store^$all
+||brookwovenco.com^$all
 ||brother-manage-center-7549235423.pages.dev^$all
 ||browsegardenstudio.xyz^$all
 ||brstzk.cyou^$all
@@ -8895,10 +8953,10 @@
 ||brzezinskim.cyou^$all
 ||brzobyte-software.com^$all
 ||bsfxvouc.shop^$all
+||bslm.net^$all
 ||bstzvk.icu^$all
 ||bszyma.platformydisplushdtv.pl^$all
 ||btc7-3novellon.com^$all
-||btc365xtbsoft.shop^$all
 ||btc500luroth.cyou^$all
 ||btc720-neriva.pro^$all
 ||btc800lurotix-ai.com^$all
@@ -8951,7 +9009,6 @@
 ||burgosedim.store^$all
 ||burgwertung.com^$all
 ||burinilex-si.com^$all
-||burnhaven.net^$all
 ||burselle.net^$all
 ||bursevont.live^$all
 ||burton-polska.pl^$all
@@ -8985,6 +9042,8 @@
 ||byttedomme-ai.net^$all
 ||byttedomme.com^$all
 ||byttelseri.com^$all
+||byzantium-fascia.shop^$all
+||byzantium-quoin.shop^$all
 ||byzanvende.store^$all
 ||byzireasiy.store^$all
 ||bzqp1t.naim-sounds.com^$all
@@ -9013,6 +9072,7 @@
 ||cahebopu.digital^$all
 ||cairnfundholm-ai.com^$all
 ||cajocebi.top^$all
+||calabvent-pro.pages.dev^$all
 ||calarixtrader1-8.com^$all
 ||calcuinalv.store^$all
 ||calderive-ai.com^$all
@@ -9080,6 +9140,7 @@
 ||capitalflowsolution.digital^$all
 ||capitalheritage-fr.com^$all
 ||capitfans.app^$all
+||capithavengpt.com^$all
 ||capivrimur.store^$all
 ||cappro.digital^$all
 ||capteincat.store^$all
@@ -9154,6 +9215,7 @@
 ||cavlor.shop^$all
 ||cavmelor.shop^$all
 ||cavomexir.shop^$all
+||cavorqueno.org^$all
 ||cavqeli.shop^$all
 ||cavzomelix.shop^$all
 ||cavzunelix.shop^$all
@@ -9278,9 +9340,7 @@
 ||chainlotemax-pro.pro^$all
 ||challenge.spitex.ba^$all
 ||chamberac.top^$all
-||chancery-royalty.com^$all
 ||chanel01.t-dom.net^$all
-||channelsolidsignal.bond^$all
 ||chanszitti.store^$all
 ||chardonrandif.store^$all
 ||charming-ager.base44.app^$all
@@ -9339,9 +9399,11 @@
 ||choicevalorao.store^$all
 ||choicevaultis.store^$all
 ||choiceyielode.store^$all
+||cholloexclusivo.com^$all
 ||chollooferta.com^$all
 ||chopify-billing-app.mgmdiseno.es^$all
 ||chrimavoai.net^$all
+||christmascandyprize.com^$all
 ||christmasfruits4me.com^$all
 ||chromaflask.shop^$all
 ||chronsieonline.autos^$all
@@ -9398,7 +9460,6 @@
 ||cktrv-vtrqz.best^$all
 ||cku821fke.click^$all
 ||ckur8q.renwenshuyuan.com^$all
-||claimfree-data.com^$all
 ||clairamasse.com^$all
 ||claire-partavoir.net^$all
 ||clairepartavoir.com^$all
@@ -9423,17 +9484,14 @@
 ||claropatrimaje.store^$all
 ||clarusaxis.com^$all
 ||clarusnex.com^$all
-||claruzeno.net^$all
 ||classic-sole.shop^$all
 ||classic.oyisho.com^$all
 ||clausripot.store^$all
 ||clear-stowment.top^$all
 ||clearancemint.shop^$all
 ||clearancesale-eu.shop^$all
-||clearanchorarchive.bond^$all
 ||clearexirum.biz^$all
 ||clearexirum.com^$all
-||clearledgeroment.net^$all
 ||clearmaturendic.com^$all
 ||clearmintdom.store^$all
 ||clearnce.solgomma.com^$all
@@ -9505,11 +9563,13 @@
 ||coaststore.shop^$all
 ||cobaltmoor-13.pages.dev^$all
 ||cobaltyielode-ai.com^$all
+||cobblewillowshelf.shop^$all
 ||cobitoy.com^$all
 ||cobnutelem.store^$all
 ||cobraipe.shop^$all
 ||cobrakapitvale.store^$all
 ||cocchchill.store^$all
+||coccodrillo-sale.com^$all
 ||coccodrillo.top^$all
 ||cocms.techbuilderz.com^$all
 ||code.accu-print.biz^$all
@@ -9537,7 +9597,6 @@
 ||collalaeot.store^$all
 ||colline-bondoux.net^$all
 ||collinebondoux.com^$all
-||collineplacange-digital.pages.dev^$all
 ||collispare.store^$all
 ||com-0ferta73618.sbs^$all
 ||com-noclegi.cfd^$all
@@ -9572,7 +9631,6 @@
 ||commudigui.store^$all
 ||complammin.store^$all
 ||compliancepolicyresource.onrender.com^$all
-||complimentaryd-ata.com^$all
 ||compoundharborway.top^$all
 ||comprvotan.store^$all
 ||comptallary.com^$all
@@ -9643,6 +9701,8 @@
 ||coosgutears.store^$all
 ||coponix.store^$all
 ||copper-alisa-12.tiiny.site^$all
+||copperhearthmarket.shop^$all
+||copperhearthmart.shop^$all
 ||coppernotestable.bond^$all
 ||copperquoin.digital^$all
 ||copredsaqwe.lovable.app^$all
@@ -9672,7 +9732,6 @@
 ||cormaveli.shop^$all
 ||cormontis.com^$all
 ||cornerfuzzypulse.bond^$all
-||cornergoldensignal.bond^$all
 ||cornuarros.store^$all
 ||coroa-rendoria.online^$all
 ||coroafondivel.store^$all
@@ -9838,7 +9897,6 @@
 ||cs0s2y.modaoversizeaguilar.com^$all
 ||csamonline.taxitime24.de^$all
 ||ct145209.tw1.ru^$all
-||ctbncper1790920666677.0480074.misitiohostgator.com^$all
 ||ctlodindshxlunadirhlanwb.165-154-255-76.cpanel.site^$all
 ||ctsrvnf.bond^$all
 ||ctsrvnl.bond^$all
@@ -9989,7 +10047,6 @@
 ||darizavonexolentomiratari.com^$all
 ||dark-wave-8059.martinelenny7425tm2.workers.dev^$all
 ||darlowo.homeinsuranc.com^$all
-||darlton.net^$all
 ||darrefund.digital^$all
 ||darznegustiune.com^$all
 ||dascentereccountpanel.es^$all
@@ -10027,6 +10084,7 @@
 ||db350ce8.pinme.dev^$all
 ||dbbdw.shop^$all
 ||dbdbw.shop^$all
+||dc27rzd.ru^$all
 ||dc-shoe.pl^$all
 ||dcdlbhktpq.northplaynz.com^$all
 ||dcgdbi.vampagram.com^$all
@@ -10121,9 +10179,9 @@
 ||delqura.shop^$all
 ||deltacoinly.store^$all
 ||deltacoregpt.pro^$all
-||deltanzio-pro-760.com^$all
 ||deltanzio.shop^$all
 ||delugedanddesigned.com^$all
+||deluxe-blini-afdb3f.netlify.app^$all
 ||delveoreventures.store^$all
 ||delvoremetrics.com^$all
 ||demandafaro.com^$all
@@ -10200,7 +10258,6 @@
 ||dfynepoland.com^$all
 ||dg3gm2.lat^$all
 ||dg473zg7jced7.cheapbazaar.shop^$all
-||dgduozove.shop^$all
 ||dgehd.r4ey3t.cyou^$all
 ||dgem8v.malatyadogduhaliyikama.com^$all
 ||dgfce.com^$all
@@ -10288,6 +10345,7 @@
 ||dinc-verimdenim.com^$all
 ||dincverimdenim-tr.com^$all
 ||dincverimdenim.com^$all
+||dinegmacro.store^$all
 ||dionitria.pro^$all
 ||dipelzoolo.store^$all
 ||diphtubria.store^$all
@@ -10337,6 +10395,7 @@
 ||disjoincar.store^$all
 ||dismumazzi.store^$all
 ||disney-ver.store^$all
+||disneyplus.mtairybusiness.com^$all
 ||disobwryne.store^$all
 ||disolnnya.store^$all
 ||disontheba.store^$all
@@ -10404,6 +10463,7 @@
 ||dk-fk0160gc.sbs^$all
 ||dk-fk0237gc.sbs^$all
 ||dk-fk0238gc.sbs^$all
+||dk-fk695.sbs^$all
 ||dk-fk1839gc.sbs^$all
 ||dk-fk1945gc.sbs^$all
 ||dk-fk2389gc.sbs^$all
@@ -10429,6 +10489,7 @@
 ||dk-fk9412gc.sbs^$all
 ||dk-fk60127gc.sbs^$all
 ||dk-kurier830163.cyou^$all
+||dk-oferta7150.sbs^$all
 ||dk-oferta8376.sbs^$all
 ||dk-oferta8519.sbs^$all
 ||dk-oferta9157.sbs^$all
@@ -10461,7 +10522,6 @@
 ||dkkqqof.lovable.app^$all
 ||dkupteraz.shop^$all
 ||dkyteknik.com^$all
-||dkzob.com^$all
 ||dl-dostarczone73853.cyou^$all
 ||dl-paczuszka70623.cyou^$all
 ||dl-tranzport8375inpost.cyou^$all
@@ -10498,6 +10558,7 @@
 ||dnlastr.cfd^$all
 ||dnlastr.cyou^$all
 ||dnlastr.skin^$all
+||dnlastv.autos^$all
 ||dnlastv.cyou^$all
 ||dnlastw.cyou^$all
 ||dnlastx.bond^$all
@@ -10569,6 +10630,7 @@
 ||dnlpixs.eu.cc^$all
 ||dnlpixx.eu.cc^$all
 ||dnlpixz.eu.cc^$all
+||dnlvisd.cyou^$all
 ||dnlvisf.bond^$all
 ||dnlvisg.icu^$all
 ||dnlvish.bond^$all
@@ -10589,14 +10651,12 @@
 ||dnrlvsy.cfd^$all
 ||dobels.barisodneccad.click^$all
 ||dobraaktywolnia.net^$all
-||docamenal.com^$all
 ||docs.idealcornbi.com^$all
 ||docs.ipos.mu^$all
 ||docsend.file.document.slmondrury.com^$all
 ||documentation-handbook-4c50.5204163.workers.dev^$all
 ||docusigns.kesug.com^$all
 ||doda-bilet.top^$all
-||doiindexero.net^$all
 ||dojimiho.top^$all
 ||dokusend.de^$all
 ||dolicsfitt.store^$all
@@ -10629,7 +10689,6 @@
 ||domovoutlet.shop^$all
 ||dompl24pl.eu.cc^$all
 ||dompodreka.pl^$all
-||domrelvona.shop^$all
 ||domrivel.com^$all
 ||domservisadg.lovable.app^$all
 ||domveloria.shop^$all
@@ -10659,6 +10718,7 @@
 ||dortalonix-tech.com^$all
 ||doruxaevarlu.com^$all
 ||dorvanekaibot.com^$all
+||doryphore.wildernes.info^$all
 ||dorzavemulio.shop^$all
 ||dorzavik.shop^$all
 ||dospijosta.com^$all
@@ -10770,6 +10830,7 @@
 ||ducisgrid.com^$all
 ||ducislink.com^$all
 ||dul5e7.pickclassicexamplebeautiful.com^$all
+||dunebarrowshelf.shop^$all
 ||dunebridgestudio.bond^$all
 ||dunelavundyr.pro^$all
 ||duneskeel.com^$all
@@ -10949,6 +11010,7 @@
 ||elegant-frock.shop^$all
 ||elektroniczna-bankowosc.com^$all
 ||elektroniczna-bankowosc.net^$all
+||elektroraj.com^$all
 ||elemeincie.store^$all
 ||elementfinds.com^$all
 ||elencrumin.store^$all
@@ -11009,6 +11071,8 @@
 ||embaerwren.com^$all
 ||embelombri.store^$all
 ||embercanopy.com^$all
+||emberthicketmart.shop^$all
+||emberthicketpantry.shop^$all
 ||embertrailhome.life^$all
 ||embrispazi.store^$all
 ||embrymiscr.store^$all
@@ -11032,7 +11096,6 @@
 ||encepsbran.store^$all
 ||enchaameo.store^$all
 ||enchantedpasta.com^$all
-||encirimpar.store^$all
 ||endofaumen.store^$all
 ||endopsulfa.store^$all
 ||endowmance.com^$all
@@ -11040,7 +11103,6 @@
 ||endpoints-trustwallet.com^$all
 ||energieberatung-litz.de^$all
 ||energyfixgroup.com^$all
-||energylandia-polska.com^$all
 ||enfravezze.store^$all
 ||engage-riksleads.com^$all
 ||enginepressworks.top^$all
@@ -11187,6 +11249,7 @@
 ||eu-west-1.signin.aws.aws-signln.online^$all
 ||eu.lowaseurope.com^$all
 ||eu.oyisho.com^$all
+||eu.rvrcstore.com^$all
 ||euaspark.autos^$all
 ||euaspark.sbs^$all
 ||euavpark.autos^$all
@@ -11226,10 +11289,10 @@
 ||eveningcompasssphere.bond^$all
 ||eveningvalleyflow.bond^$all
 ||evenmonvexispro.com^$all
-||eventdatum.net^$all
 ||evenvestimenture.com^$all
 ||evenworthavelle.com^$all
 ||evenyieldantry.com^$all
+||everhearthcorner.shop^$all
 ||everiwarni.store^$all
 ||everoccupy.space^$all
 ||everstonecounsel.com^$all
@@ -11272,6 +11335,7 @@
 ||exolventra-system.com^$all
 ||exoticworld-ai.com^$all
 ||expedfavol.store^$all
+||expertczesci.com^$all
 ||expertedge.vu^$all
 ||explatform.org^$all
 ||exploepigi.store^$all
@@ -11506,6 +11570,7 @@
 ||fgghjk.online^$all
 ||fgghjk.store^$all
 ||fghyu.cfd^$all
+||fgnbij.sbs^$all
 ||fgvjir.cfd^$all
 ||fgyfdr.top^$all
 ||fiancoriaholdings.store^$all
@@ -11545,6 +11610,7 @@
 ||filkaspoil24pl.shop^$all
 ||filloryn.com^$all
 ||filmmatchmakers.com^$all
+||filojeloaabfl.com^$all
 ||filopglso24pl.shop^$all
 ||fimorald.com^$all
 ||fin73-linex11.live^$all
@@ -11598,6 +11664,7 @@
 ||fintest111template.best^$all
 ||finthorplatformai.com^$all
 ||fintoval.net^$all
+||fintrix-ai.net^$all
 ||finviora.shop^$all
 ||finvoq.shop^$all
 ||finxorgptapp-ai.click^$all
@@ -11616,21 +11683,17 @@
 ||finzy1-ipsa67.sbs^$all
 ||finzy1-modi95.sbs^$all
 ||finzy1-omnis22.sbs^$all
-||finzy1-quaerat37.sbs^$all
 ||finzy1-rem37.sbs^$all
 ||finzy1-sequi25.sbs^$all
 ||finzy1-veritatis48.sbs^$all
-||finzy1-voluptatem66.sbs^$all
 ||finzy2-aut69.sbs^$all
 ||finzy2-corrupti7.sbs^$all
-||finzy2-dolor53.sbs^$all
 ||finzy2-est72.sbs^$all
 ||finzy2-impedit96.sbs^$all
 ||finzy2-ipsa87.sbs^$all
 ||finzy2-magni79.sbs^$all
 ||finzy2-maiores41.sbs^$all
 ||finzy2-nesciunt15.sbs^$all
-||finzy2-nulla21.sbs^$all
 ||finzy2-possimus27.sbs^$all
 ||finzy2-quibusdam19.sbs^$all
 ||finzy2-voluptatum4.sbs^$all
@@ -11638,16 +11701,13 @@
 ||finzy3-consequatur49.sbs^$all
 ||finzy3-dolor49.sbs^$all
 ||finzy3-et52.sbs^$all
-||finzy3-excepturi74.sbs^$all
 ||finzy3-laboriosam47.sbs^$all
 ||finzy3-mollitia1.sbs^$all
-||finzy3-nobis63.sbs^$all
 ||finzy3-repellendus25.sbs^$all
 ||finzy3-sed95.sbs^$all
 ||finzy3-voluptatem3.sbs^$all
 ||finzy3-voluptatibus8.sbs^$all
 ||finzy4-architecto82.sbs^$all
-||finzy4-nihil55.sbs^$all
 ||finzy4-voluptatem24.sbs^$all
 ||finzy5-est27.sbs^$all
 ||finzy5-mollitia43.sbs^$all
@@ -11657,24 +11717,18 @@
 ||finzy6-ab71.sbs^$all
 ||finzy6-aut53.sbs^$all
 ||finzy6-corrupti44.sbs^$all
-||finzy6-delectus63.sbs^$all
 ||finzy6-doloribus60.sbs^$all
 ||finzy6-esse4.sbs^$all
 ||finzy6-et93.sbs^$all
 ||finzy6-explicabo25.sbs^$all
 ||finzy6-itaque75.sbs^$all
-||finzy6-non57.sbs^$all
 ||finzy6-non80.sbs^$all
-||finzy6-praesentium2.sbs^$all
 ||finzy6-repellendus57.sbs^$all
-||finzy6-sint69.sbs^$all
 ||finzy6-tenetur77.sbs^$all
-||finzy6-voluptas39.sbs^$all
 ||finzy7-atque66.sbs^$all
 ||finzy7-eius81.sbs^$all
 ||finzy7-et80.sbs^$all
 ||finzy7-nisi75.sbs^$all
-||finzy7-omnis56.sbs^$all
 ||finzy7-rerum4.sbs^$all
 ||finzy7-ullam23.sbs^$all
 ||finzy7-ut83.sbs^$all
@@ -11690,7 +11744,6 @@
 ||finzy8-voluptas14.sbs^$all
 ||finzy8-voluptas90.sbs^$all
 ||finzy9-ad37.sbs^$all
-||finzy9-dignissimos41.sbs^$all
 ||finzy9-dolores15.sbs^$all
 ||finzy9-nihil5.sbs^$all
 ||finzz3-anio11.live^$all
@@ -11768,6 +11821,8 @@
 ||flickerkoa.shop^$all
 ||flintavo.com^$all
 ||flintcottage.live^$all
+||flintfieldcorner.shop^$all
+||flintfielddepot.shop^$all
 ||flintfundthornai.uk^$all
 ||flinthorizon.digital^$all
 ||flintlattice.com^$all
@@ -11947,7 +12002,6 @@
 ||fraskon.com^$all
 ||fraskyl.com^$all
 ||fravuneko.shop^$all
-||freedata-offer.com^$all
 ||frelmox.rest^$all
 ||frene-patrimat.com^$all
 ||frenepatrimat.com^$all
@@ -12010,7 +12064,6 @@
 ||fuenterentivo.store^$all
 ||fuerovalia-es.pro^$all
 ||fuerovalia.com^$all
-||fuerovaliaanalisis.com^$all
 ||fuertanainversura.net^$all
 ||fuertemedranza.space^$all
 ||fuertininversama.store^$all
@@ -12078,6 +12131,7 @@
 ||futuristicwertium.store^$all
 ||futuristicwinstex.store^$all
 ||futurix-bitport.digital^$all
+||futuro-seguro-es.com^$all
 ||futurodexlinksystem.com^$all
 ||fuwi14iwoz.shop^$all
 ||fuzz1-pulse99.live^$all
@@ -12174,7 +12228,6 @@
 ||gardenpathika.pro^$all
 ||gardensunderthehorizon.click^$all
 ||garganolanterna.top^$all
-||garmony-ai.com^$all
 ||garnel.shop^$all
 ||garnettksonline.com^$all
 ||garnkishop.com^$all
@@ -12218,6 +12271,7 @@
 ||gelogaspro.com^$all
 ||gemwealth-holm.com^$all
 ||gemwealthholm-au.com^$all
+||genbauerder-schnappschuss.com^$all
 ||general-app-shop.pages.dev^$all
 ||generosite.info^$all
 ||genesismonlux-tech.com^$all
@@ -12232,7 +12286,6 @@
 ||genway.tranemidamerica.com^$all
 ||geopwdauth.github.io^$all
 ||gerauplopu.lovable.app^$all
-||germataustu.store^$all
 ||gerval.shop^$all
 ||gervan.shop^$all
 ||ges.wesrki2bil.info^$all
@@ -12376,7 +12429,6 @@
 ||goffrarchi.store^$all
 ||gokazar.shop^$all
 ||goldbasedwealth.com^$all
-||goldencentersphere.bond^$all
 ||goldqueen.net^$all
 ||goldspire-nexor-soft.com^$all
 ||goldspirenexor-bot.com^$all
@@ -12390,6 +12442,7 @@
 ||goniocoute.store^$all
 ||goodlivedays.com^$all
 ||goodpricecart.shop^$all
+||goodtk.shop^$all
 ||google-webinaries-rosy.vercel.app^$all
 ||googleurlnew.vercel.app^$all
 ||googlozoni.store^$all
@@ -12433,7 +12486,6 @@
 ||gptcoinorapulses-tech.com^$all
 ||gpteurax20ai.com^$all
 ||gptora-fi.com^$all
-||gpttradeai.com^$all
 ||gqmegx.bostransportservice.com^$all
 ||grabfull.store^$all
 ||grackleafromosia.shop^$all
@@ -12508,7 +12560,6 @@
 ||grovekapten.store^$all
 ||grovers.fit^$all
 ||growfuturetech.buzz^$all
-||growindiaup.net^$all
 ||growout.top^$all
 ||growthenventures.store^$all
 ||growthtrading.click^$all
@@ -12573,7 +12624,6 @@
 ||guwniczi.you2.pl^$all
 ||guxqaro.shop^$all
 ||guyafidexpro.pro^$all
-||gv4.37e.mytemp.website^$all
 ||gve4.h2q8m4x.pics^$all
 ||gvmbtvdg.shop^$all
 ||gvplatform.pro^$all
@@ -12739,7 +12789,6 @@
 ||heraldwire.co^$all
 ||herani.shop^$all
 ||herbaosmop.store^$all
-||herbonix.net^$all
 ||herculespadauk.shop^$all
 ||herencia-bitapp.com^$all
 ||herenciacapital.net^$all
@@ -12777,6 +12826,7 @@
 ||hilikoa.com^$all
 ||hilikoa.lovable.app^$all
 ||hill900.serv00.net^$all
+||hippederat.store^$all
 ||hipyqey.lovable.app^$all
 ||hiqalityqa.org^$all
 ||hiro.tranemidamerica.com^$all
@@ -12785,7 +12835,6 @@
 ||hitykay.com^$all
 ||hivaro.shop^$all
 ||hivestorm-ai.com^$all
-||hiwo2jeqop.eu.cc^$all
 ||hj4vfo.topodlewki.pl^$all
 ||hj65yjrd4.lovable.app^$all
 ||hjv7n1.malachistewartsimplestore.com^$all
@@ -12853,7 +12902,6 @@
 ||homladoms.shop^$all
 ||homlakielce.shop^$all
 ||homlaofertas.shop^$all
-||homlaofficial.com^$all
 ||homlaokazjes.shop^$all
 ||homlaonlines.shop^$all
 ||homlaopole.shop^$all
@@ -13029,6 +13077,7 @@
 ||imbalpurna.com^$all
 ||imbamdismo.store^$all
 ||imberstatu.store^$all
+||imbisripio.store^$all
 ||imbiudigro.store^$all
 ||imbluecollars.developerwork.in^$all
 ||imbozallev.store^$all
@@ -13113,7 +13162,6 @@
 ||inccon.top^$all
 ||inchiestakukruc4ndleeth.com^$all
 ||inciccurle.store^$all
-||incipparen.store^$all
 ||incivcianf.store^$all
 ||incoevanit.store^$all
 ||incomewave.net^$all
@@ -13180,6 +13228,7 @@
 ||ingraramma.store^$all
 ||ingresoar.net^$all
 ||ingrilymph.store^$all
+||ingroassap.store^$all
 ||ingruvolat.store^$all
 ||inguadesos.store^$all
 ||inguasatin.store^$all
@@ -13201,6 +13250,7 @@
 ||inposstt.shop^$all
 ||inpost-capital-platform.com^$all
 ||inpost-capital.org^$all
+||inpost-paczke.pl^$all
 ||inpost-pl.shop^$all
 ||inpost.9852920.shop^$all
 ||inpost.68950159.shop^$all
@@ -13211,11 +13261,11 @@
 ||inpost.cloudpay-pl.biz.id^$all
 ||inpost.confirm895280.shop^$all
 ||inpost.confirm985290.shop^$all
+||inpost.confirm8259901.shop^$all
 ||inpost.confirm8925801.shop^$all
 ||inpost.confirm-order-poland357.xyz^$all
 ||inpost.confirmations-order5320131.xyz^$all
 ||inpost.delivery-poland.shop^$all
-||inpost.fast-payflow-poland.eu.cc^$all
 ||inpost.geldontvangst.com^$all
 ||inpost.offer763812.shop^$all
 ||inpost.offer0958892.shop^$all
@@ -13338,6 +13388,7 @@
 ||intercapitalhr.com^$all
 ||intercurat.store^$all
 ||interdivam.store^$all
+||interhoutga.store^$all
 ||interia9pl.byethost5.com^$all
 ||interiaplzerostore.edgeone.dev^$all
 ||interlarda.store^$all
@@ -13356,6 +13407,7 @@
 ||intorfrate.store^$all
 ||intradisco.store^$all
 ||intrafosfi.store^$all
+||intrarimpr.store^$all
 ||intrausele.store^$all
 ||invelmonog.store^$all
 ||inventbak.digital^$all
@@ -13389,7 +13441,6 @@
 ||io8912312.lol^$all
 ||ioseens.shop^$all
 ||iosqiill24pl.eu.cc^$all
-||ipecapitanca.com^$all
 ||ipk-loka.com^$all
 ||ipko-bizness.llcapp.dev^$all
 ||ipko-bp.biznes.com.do^$all
@@ -13600,6 +13651,7 @@
 ||jiaduoneng.com^$all
 ||jiaoyang677.sbs^$all
 ||jiiidhyye.lovable.app^$all
+||jindesde.pics^$all
 ||jiqjz.com^$all
 ||jj6wpv.thelowendtheoryfilm.com^$all
 ||jkrimlock.com^$all
@@ -13631,7 +13683,6 @@
 ||jormezavik.shop^$all
 ||jorneva.digital^$all
 ||jorqemavi.shop^$all
-||jorquen.digital^$all
 ||jorvek.shop^$all
 ||jorvexumali.shop^$all
 ||jorvik.shop^$all
@@ -13840,7 +13891,6 @@
 ||kelqorix.com^$all
 ||kelthoryxsignal.net^$all
 ||kelvanecapital.store^$all
-||kelvarixglobal.net^$all
 ||kelvetorpe.net^$all
 ||kelvinmarkets.com^$all
 ||kelvionar.com^$all
@@ -13852,12 +13902,10 @@
 ||kenspeckle-thack.shop^$all
 ||kenunonarotazaxome.life^$all
 ||kerkerpa24pl.eu.cc^$all
-||kernelbrightstudio.bond^$all
 ||kernelnodepark.top^$all
 ||kernvestprime.store^$all
 ||kernvexo-software.com^$all
 ||keropilander.xyz^$all
-||kervion.net^$all
 ||kervomali.shop^$all
 ||kesnokravutrade.com^$all
 ||kessendijkai.net^$all
@@ -13952,7 +14000,6 @@
 ||km8fmg.cfd^$all
 ||kmg3.b4p9n2v.pics^$all
 ||kmgymqueen.net^$all
-||kmliph.bellerecettes.com^$all
 ||kmwbl.com^$all
 ||kmznapmr.shop^$all
 ||kn8zyo.elidaemauricio.com^$all
@@ -14063,7 +14110,6 @@
 ||ku332wr.pics^$all
 ||kuagchbean.shop^$all
 ||kufototorixe.life^$all
-||kuhnreifetragat.net^$all
 ||kuhnvermogburganz.com^$all
 ||kukusek.com^$all
 ||kulifopo.world^$all
@@ -14085,6 +14131,8 @@
 ||kup-aukcja20482.lol^$all
 ||kup-aukcja43267.lol^$all
 ||kup-aukcja89263.lol^$all
+||kup-aukcje9217.lol^$all
+||kup-aukcje9273.lol^$all
 ||kup-ofeta37463.lol^$all
 ||kup-ofeta39263.lol^$all
 ||kup-ofeta724184.lol^$all
@@ -14145,10 +14193,10 @@
 ||labirynt.xyz^$all
 ||lablesence.shop^$all
 ||lacciimpor.store^$all
+||lacosee-fr.shop^$all
 ||lacrecencia-es.org^$all
 ||lacrecencia.com^$all
 ||lacunalleg.store^$all
-||ladingrendewoud-shop.pages.dev^$all
 ||lagixec.com^$all
 ||lahofeo.info^$all
 ||lahudef.digital^$all
@@ -14488,7 +14536,6 @@
 ||ll6inn.sbs^$all
 ||llli1jxdgg.top^$all
 ||lludll.uk^$all
-||llwynypia.com^$all
 ||lm0hr7.polandvending.pl^$all
 ||lmnvizo.shop^$all
 ||lms.egyptyo.com^$all
@@ -14496,6 +14543,7 @@
 ||lnpoct.b7gjeq.top^$all
 ||lnpoct.c6tujf.qpon^$all
 ||lnpoct.dv7ajn.sbs^$all
+||lnpoct.f3lclj.sbs^$all
 ||lnpoct.j2wsid.icu^$all
 ||lnpoct.jh5odc.top^$all
 ||lnpoct.le2gyt.top^$all
@@ -14553,7 +14601,6 @@
 ||loginhtmlt.nohotimetoholems.info^$all
 ||loginmsftcheck.com^$all
 ||logotyresa.lovable.app^$all
-||logowanie-szybkie.shop^$all
 ||logowanie.alathletics.net^$all
 ||logowanie.gratiotesa.com^$all
 ||logowanieipko.michaelumzugsservice.com^$all
@@ -14685,7 +14732,6 @@
 ||lunarorbitaxis.bond^$all
 ||lunavalorencia.store^$all
 ||luncero.digital^$all
-||luneciora.net^$all
 ||lunedimbau.store^$all
 ||lunefi.shop^$all
 ||lunettemedallion.shop^$all
@@ -14921,7 +14967,6 @@
 ||meadowsofhome.com^$all
 ||mealfable.cloud^$all
 ||mealvorokitchen.com^$all
-||meblakento.shop^$all
 ||mebleibudowa.com^$all
 ||meblewqdom.shop^$all
 ||mebloventi.shop^$all
@@ -14945,6 +14990,7 @@
 ||meijerloot.com^$all
 ||meja-buganiuk.lovable.app^$all
 ||melangeart.pl^$all
+||melanrabbo.store^$all
 ||meliaz.com^$all
 ||meliazwarszawa.com^$all
 ||membership-spotify-premium.me^$all
@@ -14998,6 +15044,7 @@
 ||mes4.q6c1r9b.pics^$all
 ||mesapatrimorio.space^$all
 ||mesodraser.store^$all
+||mesotgesti.store^$all
 ||messirival.store^$all
 ||mesurapujanuria.com^$all
 ||metabdisba.store^$all
@@ -15029,6 +15076,9 @@
 ||mieniownia.com^$all
 ||mietowaczyz.lovable.app^$all
 ||mifalaa.com^$all
+||mikacacaodelight.com^$all
+||mikagiftboxchoco.com^$all
+||miko-sklep.pl^$all
 ||milejkakrakow.com^$all
 ||militaria-faithpl.shop^$all
 ||militaria-militaryunif.shop^$all
@@ -15036,7 +15086,6 @@
 ||militaria.fan-saldi.com^$all
 ||militaria.hrsale.shop^$all
 ||militaria.outlets-eu.top^$all
-||militaria.sportreality-mk.shop^$all
 ||militariapl.shop^$all
 ||militcordo.store^$all
 ||millennium.login-in.my^$all
@@ -15375,7 +15424,6 @@
 ||neonkapiterix.online^$all
 ||neonmajetek.store^$all
 ||neorenditeki.org^$all
-||neostone-ai.com^$all
 ||neotestrag.store^$all
 ||neovalorai.uk^$all
 ||neptundeepinvesttrade.com^$all
@@ -15416,7 +15464,6 @@
 ||neuroview-ai.digital^$all
 ||neurprofitai.net^$all
 ||neuve-markvere.live^$all
-||neuvemarkvere-tech-digital.pages.dev^$all
 ||neverenoughactive.shop^$all
 ||neverslive-ai-solution.com^$all
 ||nevrako.digital^$all
@@ -15629,6 +15676,7 @@
 ||nexoria-wealth.net^$all
 ||nexoriawealth.live^$all
 ||nexoriva-gpt.org^$all
+||nexorivagpt.org^$all
 ||nexqorali.shop^$all
 ||nextgen4devtech.buzz^$all
 ||nextgenalgo.pro^$all
@@ -15686,6 +15734,7 @@
 ||nimwold.net^$all
 ||ninnopalmo.store^$all
 ||nioeposer.lovable.app^$all
+||nirevantaai.net^$all
 ||nirevantis-gpt.live^$all
 ||nirvoramullaton.space^$all
 ||niternute.lovable.app^$all
@@ -15761,6 +15810,7 @@
 ||nonfudivid.store^$all
 ||nonimlymph.store^$all
 ||noninclori.store^$all
+||nonopusufr.store^$all
 ||nonrefuste.store^$all
 ||nonsydilly.store^$all
 ||norazena.org^$all
@@ -15823,7 +15873,6 @@
 ||novafuturetechdev.buzz^$all
 ||novalith.digital^$all
 ||novantrixpro-v10.digital^$all
-||novaprimehaven.com^$all
 ||novaraven.top^$all
 ||novatechinstitute.com^$all
 ||novavelorsolution.com^$all
@@ -15972,7 +16021,6 @@
 ||oakvellehome.com^$all
 ||oakverstore.shop^$all
 ||oazvnadp.shop^$all
-||obbedipofa.store^$all
 ||obihiro-mensesthe.com^$all
 ||obreplatano.store^$all
 ||obsidian-edge.net^$all
@@ -16001,6 +16049,7 @@
 ||ochnik.velvanta.top^$all
 ||ochnik.zenvelli.top^$all
 ||ochnikoutlets.top^$all
+||ochniktorebki.com^$all
 ||ochre-fascia.shop^$all
 ||ochre-frieze.shop^$all
 ||ochre-mullion.shop^$all
@@ -16062,10 +16111,8 @@
 ||oferta98340.sbs^$all
 ||oferta99654.cfd^$all
 ||oferta0328231.sbs^$all
-||oferta474925.top^$all
 ||oferta930231.shop^$all
 ||oferta5971077.icu^$all
-||oferta7861893.top^$all
 ||oferta65823057.cfd^$all
 ||oferta93062206.icu^$all
 ||oferta518475211.cfd^$all
@@ -16078,8 +16125,11 @@
 ||oferta9318418127378213.sbs^$all
 ||oferta5662313123184525421.sbs^$all
 ||oferta334451262313123184525421.sbs^$all
+||oferta-0283.sbs^$all
 ||oferta-2384.sbs^$all
 ||oferta-2814.sbs^$all
+||oferta-2837.sbs^$all
+||oferta-2938.sbs^$all
 ||oferta-3192.sbs^$all
 ||oferta-3645.sbs^$all
 ||oferta-3725.sbs^$all
@@ -16111,12 +16161,13 @@
 ||oferta-9511.sbs^$all
 ||oferta-9512.sbs^$all
 ||oferta-9514.sbs^$all
+||oferta-9517.sbs^$all
+||oferta-9544.sbs^$all
 ||oferta-9835.sbs^$all
 ||oferta-271632.sbs^$all
 ||oferta-1067797.cfd^$all
 ||oferta-2113564.cfd^$all
 ||oferta-2113658.cfd^$all
-||oferta-2457681.cfd^$all
 ||oferta-2543286.cfd^$all
 ||oferta-2784651.cfd^$all
 ||oferta-4151748.cfd^$all
@@ -16132,7 +16183,6 @@
 ||oferta-7425814.cfd^$all
 ||oferta-7432151.cfd^$all
 ||oferta-7432154.cfd^$all
-||oferta-7432541.cfd^$all
 ||oferta-7436251.cfd^$all
 ||oferta-7452134.cfd^$all
 ||oferta-7452412.cfd^$all
@@ -16141,7 +16191,6 @@
 ||oferta-8466721.cfd^$all
 ||oferta-8475961.cfd^$all
 ||oferta-8674211.cfd^$all
-||oferta-8765211.cfd^$all
 ||oferta-9045763.cfd^$all
 ||oferta-21135784.cfd^$all
 ||oferta-33742115.cfd^$all
@@ -16255,11 +16304,15 @@
 ||olx.3s9374ehdh3747ejdbwu384.sbs^$all
 ||olx.6zq29sv30sj6vz12va7.cfd^$all
 ||olx.9t882123hh.courses^$all
+||olx.049lfm2s8rezerwacja.top^$all
 ||olx.73ox9w26ve8be6.click^$all
 ||olx.207lrf9rezerwacja.top^$all
 ||olx.302lrf9db7gn4rezerwacja.top^$all
 ||olx.302lrf9rezerwacja.top^$all
+||olx.396mlr9rezerwacja.top^$all
 ||olx.404rf9dv7gn4rezerwacja.top^$all
+||olx.408mlwr9rezerwacja.top^$all
+||olx.940lwr9rezerwacja.top^$all
 ||olx.1528f231g21.top^$all
 ||olx.5702dv7gn4rezerwacja.top^$all
 ||olx.5702kdv38g4rezerwacja.top^$all
@@ -16284,14 +16337,10 @@
 ||olx.85734.sbs^$all
 ||olx.95835.sbs^$all
 ||olx.342512.sbs^$all
-||olx.556852.sbs^$all
-||olx.752364.sbs^$all
 ||olx.761955.pl^$all
 ||olx.761956.pl^$all
 ||olx.1515155.shop^$all
 ||olx.4821152.lat^$all
-||olx.5177251.lat^$all
-||olx.5781852.lat^$all
 ||olx.05819129.sbs^$all
 ||olx.6874235.lat^$all
 ||olx.7346572.top^$all
@@ -16307,13 +16356,11 @@
 ||olx.8786543.lat^$all
 ||olx.8974235.lat^$all
 ||olx.8987645.lat^$all
-||olx.9064328.shop^$all
 ||olx.9874235.lat^$all
 ||olx.9875462.top^$all
 ||olx.68975430.lol^$all
 ||olx.94829432.sbs^$all
 ||olx.203203023.sbs^$all
-||olx.53784563453762.sbs^$all
 ||olx.73265428375733.sbs^$all
 ||olx.723467278234573.sbs^$all
 ||olx.837846348734633.sbs^$all
@@ -16342,6 +16389,7 @@
 ||olx.authenticpoland-pl.cfd^$all
 ||olx.autoryzacja.my.id^$all
 ||olx.bbdbw.shop^$all
+||olx.bbddb.shop^$all
 ||olx.bdbddb.sbs^$all
 ||olx.bddbdb.sbs^$all
 ||olx.click-aukcja1832.lol^$all
@@ -16373,6 +16421,7 @@
 ||olx.com-oferta3491293912.sbs^$all
 ||olx.com-oferta8129391391.sbs^$all
 ||olx.com-oferta81312939123.sbs^$all
+||olx.confirm8259901.shop^$all
 ||olx.d38oene37wx8ewn738s.cfd^$all
 ||olx.dbbdw.shop^$all
 ||olx.dbdbw.shop^$all
@@ -16392,6 +16441,7 @@
 ||olx.dk-fk0160gc.sbs^$all
 ||olx.dk-fk0237gc.sbs^$all
 ||olx.dk-fk0238gc.sbs^$all
+||olx.dk-fk695.sbs^$all
 ||olx.dk-fk1839gc.sbs^$all
 ||olx.dk-fk1945gc.sbs^$all
 ||olx.dk-fk2389gc.sbs^$all
@@ -16417,6 +16467,7 @@
 ||olx.dk-fk9412gc.sbs^$all
 ||olx.dk-fk60127gc.sbs^$all
 ||olx.dk-kurier830163.cyou^$all
+||olx.dk-oferta7150.sbs^$all
 ||olx.dk-oferta8376.sbs^$all
 ||olx.dk-oferta8519.sbs^$all
 ||olx.dk-oferta9157.sbs^$all
@@ -16473,7 +16524,6 @@
 ||olx.flioreh.online^$all
 ||olx.gardamedialine.com^$all
 ||olx.gfsdhgsfhe.eu.cc^$all
-||olx.gsdhsdfher.eu.cc^$all
 ||olx.hnfjkg6fjkg9.rest^$all
 ||olx.htiprzedmiot213242332.sbs^$all
 ||olx.httpsofficial-pl.sbs^$all
@@ -16536,6 +16586,8 @@
 ||olx.kup-aukcja20482.lol^$all
 ||olx.kup-aukcja43267.lol^$all
 ||olx.kup-aukcja89263.lol^$all
+||olx.kup-aukcje9217.lol^$all
+||olx.kup-aukcje9273.lol^$all
 ||olx.kup-ofeta37463.lol^$all
 ||olx.kup-ofeta39263.lol^$all
 ||olx.kup-ofeta724184.lol^$all
@@ -16662,8 +16714,11 @@
 ||olx.oferta9318418127378213.sbs^$all
 ||olx.oferta5662313123184525421.sbs^$all
 ||olx.oferta334451262313123184525421.sbs^$all
+||olx.oferta-0283.sbs^$all
 ||olx.oferta-2384.sbs^$all
 ||olx.oferta-2814.sbs^$all
+||olx.oferta-2837.sbs^$all
+||olx.oferta-2938.sbs^$all
 ||olx.oferta-3192.sbs^$all
 ||olx.oferta-3643.sbs^$all
 ||olx.oferta-3645.sbs^$all
@@ -16696,6 +16751,8 @@
 ||olx.oferta-9511.sbs^$all
 ||olx.oferta-9512.sbs^$all
 ||olx.oferta-9514.sbs^$all
+||olx.oferta-9517.sbs^$all
+||olx.oferta-9544.sbs^$all
 ||olx.oferta-271632.sbs^$all
 ||olx.oferta-59530174.sbs^$all
 ||olx.oferta-232131232132135315131221.sbs^$all
@@ -16729,6 +16786,7 @@
 ||olx.oplata9120378523.sbs^$all
 ||olx.ospwpw.sbs^$all
 ||olx.oswps.sbs^$all
+||olx.p-oferta718381923812312.cfd^$all
 ||olx.paczzka5812388.shop^$all
 ||olx.paycore-my1.shop^$all
 ||olx.payflow-poland2.my.id^$all
@@ -16751,7 +16809,9 @@
 ||olx.pi3820cv2c1.shop^$all
 ||olx.pi-567152.lat^$all
 ||olx.pi-646715.lat^$all
+||olx.pi-671257.lat^$all
 ||olx.pi-785871.lat^$all
+||olx.pi-851898.lat^$all
 ||olx.pi-859891.lat^$all
 ||olx.pi-4661516.lat^$all
 ||olx.pi-5126715.lat^$all
@@ -16775,6 +16835,7 @@
 ||olx.pi-ofa856881.lat^$all
 ||olx.pi-ofera983459.lol^$all
 ||olx.pi-ofera985466.shop^$all
+||olx.pi-oferta059301.top^$all
 ||olx.pi-oferta87815.lat^$all
 ||olx.pi-oferta88421.lat^$all
 ||olx.pi-oferta98456.lol^$all
@@ -16785,6 +16846,7 @@
 ||olx.pi-oferta877815.lat^$all
 ||olx.pi-oferta878421.lat^$all
 ||olx.pi-oferta885815.lat^$all
+||olx.pi-oferta943534.shop^$all
 ||olx.pi-oferta7515115.lat^$all
 ||olx.pi-oferta8518521.lat^$all
 ||olx.pi-oferta8757815.lat^$all
@@ -16792,7 +16854,6 @@
 ||olx.pi-oferta858125125.lat^$all
 ||olx.pi-oferta2378967856.sbs^$all
 ||olx.pi-oferta8704329826.sbs^$all
-||olx.pi-ofeta291290.sbs^$all
 ||olx.pi-off848148.lat^$all
 ||olx.pi-off857815.lat^$all
 ||olx.pi-off858155.lat^$all
@@ -16871,7 +16932,9 @@
 ||olx.pl0917.sbs^$all
 ||olx.pl0964.sbs^$all
 ||olx.pl982.top^$all
+||olx.pl2059.sbs^$all
 ||olx.pl4203.sbs^$all
+||olx.pl5435sada.cfd^$all
 ||olx.pl72149.top^$all
 ||olx.pl396931.top^$all
 ||olx.pl739317.shop^$all
@@ -16883,7 +16946,6 @@
 ||olx.pl3735353839.cyou^$all
 ||olx.pl6373939368.sbs^$all
 ||olx.pl9335363894.sbs^$all
-||olx.pl12423422132.top^$all
 ||olx.pl458865478885.sbs^$all
 ||olx.pl-0ferta76123.sbs^$all
 ||olx.pl-0ferta76523.sbs^$all
@@ -17038,6 +17100,7 @@
 ||olx.pl-oferta281299.click^$all
 ||olx.pl-oferta564757.lol^$all
 ||olx.pl-oferta573938.lol^$all
+||olx.pl-oferta619202.sbs^$all
 ||olx.pl-oferta748930.lol^$all
 ||olx.pl-oferta756121.sbs^$all
 ||olx.pl-oferta809543.shop^$all
@@ -17054,8 +17117,6 @@
 ||olx.pl-oferta89343242.shop^$all
 ||olx.pl-oferta218912910.click^$all
 ||olx.pl-oferta736827212.sbs^$all
-||olx.pl-oferta769127825.cfd^$all
-||olx.pl-oferta847029846.cfd^$all
 ||olx.pl-oferta853654898.cfd^$all
 ||olx.pl-oferta7831238712.top^$all
 ||olx.pl-oferta7832973562.cfd^$all
@@ -17131,13 +17192,12 @@
 ||olx.pl-prywatnie897142.shop^$all
 ||olx.pl-qrkp6.sbs^$all
 ||olx.pl-r25n868v838fd34f4a98zd37r9.lol^$all
+||olx.pl-rezerwacja-8738628.sbs^$all
 ||olx.pl-smart4852.sbs^$all
 ||olx.pl-smart6495.sbs^$all
-||olx.pl-smart43322.lol^$all
 ||olx.pl-smart234523.sbs^$all
 ||olx.pl-smart236784.sbs^$all
 ||olx.pl-smart239857.sbs^$all
-||olx.pl-smart3457834.lol^$all
 ||olx.pl-smart8127346.sbs^$all
 ||olx.pl-smart12476234.lol^$all
 ||olx.pl-smart234211123.lol^$all
@@ -17162,10 +17222,8 @@
 ||olx.pl-xbox-series-x-pad-1t.sbs^$all
 ||olx.pl-xbox-series-x.cfd^$all
 ||olx.pl-zakup1922012.top^$all
-||olx.pl-zakupy01291.top^$all
 ||olx.pl-zakupy23875.sbs^$all
 ||olx.pl-zakupy54546767.top^$all
-||olx.pl-zakupy889100001.top^$all
 ||olx.pl-zakupy9999812141.top^$all
 ||olx.pl-zamow4219821.cfd^$all
 ||olx.pl-zamowienie.shop^$all
@@ -17189,6 +17247,7 @@
 ||olx.pln586.cfd^$all
 ||olx.plnk883.top^$all
 ||olx.plszybkie-zakupy-aukcja230.top^$all
+||olx.pm-auth78333i1.top^$all
 ||olx.pm-authenticatorinpost.cyou^$all
 ||olx.pm-authorizaction3123124.top^$all
 ||olx.pm-authorizactionxsz.cyou^$all
@@ -17205,6 +17264,7 @@
 ||olx.pm-oferta52937inpost.cyou^$all
 ||olx.pm-oferta639205.cyou^$all
 ||olx.pm-ofertanr92753.cyou^$all
+||olx.pm-offera12812.top^$all
 ||olx.pm-offertanr2219603.cyou^$all
 ||olx.pm-offertanr2219604.cyou^$all
 ||olx.pm-ogloszezenle9276.cyou^$all
@@ -17223,6 +17283,7 @@
 ||olx.poland321.sbs^$all
 ||olx.poland421.sbs^$all
 ||olx.poland-offert.surf^$all
+||olx.poland-order.sbs^$all
 ||olx.poland-paybridge.eu.cc^$all
 ||olx.polandbuy-pl.sbs^$all
 ||olx.polandcore-payu.biz.id^$all
@@ -17254,6 +17315,7 @@
 ||olx.qp-offertanr72583.cyou^$all
 ||olx.qp-offertanr72683.cyou^$all
 ||olx.qp-offertanr92742.cyou^$all
+||olx.reservationpoland-pl.cfd^$all
 ||olx.rezerwacja2048.sbs^$all
 ||olx.rezerwacja75121.click^$all
 ||olx.rezerwacja175798.click^$all
@@ -17288,6 +17350,7 @@
 ||olx.smart-97282.cfd^$all
 ||olx.smart-97362.cfd^$all
 ||olx.smart-97522.cfd^$all
+||olx.smart-97532.cfd^$all
 ||olx.smart-97952.cfd^$all
 ||olx.smart-98272.cfd^$all
 ||olx.smart-ofert783.sbs^$all
@@ -17446,6 +17509,7 @@
 ||orenthiovector.digital^$all
 ||orgreave.com^$all
 ||orhcb.com^$all
+||orianaiovera.com^$all
 ||orieressons.co.ke^$all
 ||originalyolo.lovable.app^$all
 ||originsbyalpinede.com^$all
@@ -17507,6 +17571,7 @@
 ||orvnwft.cyou^$all
 ||orvnzts.cyou^$all
 ||orvuensari.com^$all
+||orvzstx.icu^$all
 ||oryndraxa-fr.online^$all
 ||oryndraxa-gr.net^$all
 ||oryntrass-tech.com^$all
@@ -17574,14 +17639,12 @@
 ||ovrstz.bond^$all
 ||ovx9l8.naim-sounds.com^$all
 ||ovx9l8.nativebreastfeedingwi.com^$all
-||owexe.com^$all
 ||owndraholdings.store^$all
 ||owokoar.shop^$all
 ||oxelvian-app.net^$all
 ||oxelvian-official.net^$all
 ||oxlipambo.store^$all
 ||oxlyrai.digital^$all
-||oxvurilzsoftware-pro.pages.dev^$all
 ||oyisho.com^$all
 ||oylumex.live^$all
 ||ozarixtrade5pro.com^$all
@@ -17599,6 +17662,7 @@
 ||p-g-e-ebok.ellectrical.com^$all
 ||p-g-e.greenstreetinvestments.co.za^$all
 ||p-g-e.printexh.honlapom.eu^$all
+||p-oferta718381923812312.cfd^$all
 ||p-w-coutlets.shop^$all
 ||pace-footwear.shop^$all
 ||pace-ist.shop^$all
@@ -17606,7 +17670,6 @@
 ||packagehub-center.info^$all
 ||packagepathfinder.com^$all
 ||paczka.toprmie.shop^$all
-||paczzka738186.eu.cc^$all
 ||paczzka5797834.qpon^$all
 ||paczzka7321466.eu.cc^$all
 ||padanralla.store^$all
@@ -17689,7 +17752,6 @@
 ||particumbre.com^$all
 ||partlance.click^$all
 ||parvello.digital^$all
-||paskapol24pl.eu.cc^$all
 ||pasqucongr.store^$all
 ||passarhodo.store^$all
 ||passequies.store^$all
@@ -17733,7 +17795,6 @@
 ||paypay-pl2.biz.id^$all
 ||paypay-pl2.web.id^$all
 ||paypay-pl3.my.id^$all
-||paypaycake.com^$all
 ||paypayecho.com^$all
 ||paypayprizec.com^$all
 ||paypl-pay1.eu.cc^$all
@@ -17880,7 +17941,9 @@
 ||pi3820cv2c1.shop^$all
 ||pi-567152.lat^$all
 ||pi-646715.lat^$all
+||pi-671257.lat^$all
 ||pi-785871.lat^$all
+||pi-851898.lat^$all
 ||pi-859891.lat^$all
 ||pi-4661516.lat^$all
 ||pi-5126715.lat^$all
@@ -17904,6 +17967,7 @@
 ||pi-ofa856881.lat^$all
 ||pi-ofera983459.lol^$all
 ||pi-ofera985466.shop^$all
+||pi-oferta059301.top^$all
 ||pi-oferta87815.lat^$all
 ||pi-oferta88421.lat^$all
 ||pi-oferta98456.lol^$all
@@ -17914,6 +17978,7 @@
 ||pi-oferta877815.lat^$all
 ||pi-oferta878421.lat^$all
 ||pi-oferta885815.lat^$all
+||pi-oferta943534.shop^$all
 ||pi-oferta7515115.lat^$all
 ||pi-oferta8518521.lat^$all
 ||pi-oferta8757815.lat^$all
@@ -17921,7 +17986,6 @@
 ||pi-oferta858125125.lat^$all
 ||pi-oferta2378967856.sbs^$all
 ||pi-oferta8704329826.sbs^$all
-||pi-ofeta291290.sbs^$all
 ||pi-off848148.lat^$all
 ||pi-off857815.lat^$all
 ||pi-off858155.lat^$all
@@ -18085,8 +18149,9 @@
 ||pl0917.sbs^$all
 ||pl0964.sbs^$all
 ||pl982.top^$all
+||pl2059.sbs^$all
 ||pl4203.sbs^$all
-||pl00121615.polopsicodinamiche.com^$all
+||pl5435sada.cfd^$all
 ||pl396931.top^$all
 ||pl869840.cfd^$all
 ||pl6036784.pl^$all
@@ -18096,7 +18161,6 @@
 ||pl3735353839.cyou^$all
 ||pl6373939368.sbs^$all
 ||pl9335363894.sbs^$all
-||pl12423422132.top^$all
 ||pl458865478885.sbs^$all
 ||pl-0a5y-pkobiznes.bankowosc-elektroniczna.net^$all
 ||pl-0b4c-pkobiznes.bankowosc-elektroniczna.net^$all
@@ -18390,7 +18454,6 @@
 ||pl-912831737123664272111111.sbs^$all
 ||pl-aukcja910626.icu^$all
 ||pl-aukcja1234781821.shop^$all
-||pl-bu-n2k-2810-3.vercel.app^$all
 ||pl-d-offer22231.sbs^$all
 ||pl-d-ogloszenie-offer499229.cyou^$all
 ||pl-directship.sbs^$all
@@ -18441,6 +18504,7 @@
 ||pl-oferta281299.click^$all
 ||pl-oferta564757.lol^$all
 ||pl-oferta573938.lol^$all
+||pl-oferta619202.sbs^$all
 ||pl-oferta748930.lol^$all
 ||pl-oferta756121.sbs^$all
 ||pl-oferta809543.shop^$all
@@ -18448,10 +18512,12 @@
 ||pl-oferta823102.sbs^$all
 ||pl-oferta842165.cfd^$all
 ||pl-oferta910733.icu^$all
+||pl-oferta0917207.icu^$all
 ||pl-oferta954645.shop^$all
 ||pl-oferta1962365.cfd^$all
 ||pl-oferta2179118.click^$all
 ||pl-oferta7685948.lol^$all
+||pl-oferta9019630.icu^$all
 ||pl-oferta9845654.shop^$all
 ||pl-oferta60792670.icu^$all
 ||pl-oferta63059244.top^$all
@@ -18459,8 +18525,6 @@
 ||pl-oferta091678002.icu^$all
 ||pl-oferta91967732.cfd^$all
 ||pl-oferta218912910.click^$all
-||pl-oferta769127825.cfd^$all
-||pl-oferta847029846.cfd^$all
 ||pl-oferta853654898.cfd^$all
 ||pl-oferta906211063.icu^$all
 ||pl-oferta7831238712.top^$all
@@ -18537,13 +18601,12 @@
 ||pl-qrkp6.sbs^$all
 ||pl-qstrz-xfasx-4253.sbs^$all
 ||pl-r25n868v838fd34f4a98zd37r9.lol^$all
+||pl-rezerwacja-8738628.sbs^$all
 ||pl-smart4852.sbs^$all
 ||pl-smart6495.sbs^$all
-||pl-smart43322.lol^$all
 ||pl-smart234523.sbs^$all
 ||pl-smart236784.sbs^$all
 ||pl-smart239857.sbs^$all
-||pl-smart3457834.lol^$all
 ||pl-smart8127346.sbs^$all
 ||pl-smart12476234.lol^$all
 ||pl-smart234211123.lol^$all
@@ -18568,10 +18631,8 @@
 ||pl-xbox-series-x-pad-1t.sbs^$all
 ||pl-xbox-series-x.cfd^$all
 ||pl-zakup1922012.top^$all
-||pl-zakupy01291.top^$all
 ||pl-zakupy23875.sbs^$all
 ||pl-zakupy54546767.top^$all
-||pl-zakupy889100001.top^$all
 ||pl-zakupy9999812141.top^$all
 ||pl-zamow4219821.cfd^$all
 ||pl-zamowienie.shop^$all
@@ -18629,7 +18690,6 @@
 ||plnk883.top^$all
 ||plociniak-bodziu.lovable.app^$all
 ||plonatrix.org^$all
-||plonvir.net^$all
 ||plovantrix.site^$all
 ||ploverebony.shop^$all
 ||plovixra.com^$all
@@ -18650,6 +18710,7 @@
 ||plutoortom.store^$all
 ||plwejscie.com^$all
 ||pm8j0g.prosocialadvisor.com^$all
+||pm-auth78333i1.top^$all
 ||pm-authenticatorinpost.cyou^$all
 ||pm-authorizaction3123124.top^$all
 ||pm-authorizactionxsz.cyou^$all
@@ -18666,6 +18727,7 @@
 ||pm-oferta52937inpost.cyou^$all
 ||pm-oferta639205.cyou^$all
 ||pm-ofertanr92753.cyou^$all
+||pm-offera12812.top^$all
 ||pm-offertanr2219603.cyou^$all
 ||pm-offertanr2219604.cyou^$all
 ||pm-ogloszezenle9276.cyou^$all
@@ -18685,7 +18747,6 @@
 ||pndif.live^$all
 ||pnplatform.net^$all
 ||pnuvelbar.net^$all
-||pobierz-kwote-bonusu.shop^$all
 ||pobimacu.top^$all
 ||pochegloss.store^$all
 ||pockelune.com^$all
@@ -18742,6 +18803,7 @@
 ||poland421.sbs^$all
 ||poland-capital.online^$all
 ||poland-offert.surf^$all
+||poland-order.sbs^$all
 ||polandbuy-pl.sbs^$all
 ||polandvasr.lovable.app^$all
 ||polandvending.pl^$all
@@ -18755,7 +18817,6 @@
 ||polarview.cyou^$all
 ||polavexpro-pl.pro^$all
 ||polbytexbot.com^$all
-||poldom24pla.eu.cc^$all
 ||polentorix.net^$all
 ||poligdirot.store^$all
 ||polished-bird-4fa3.kariannedonato542ymm2-ece.workers.dev^$all
@@ -19156,6 +19217,7 @@
 ||qintaromelvidex.com^$all
 ||qiretykulo.lovable.app^$all
 ||qistyparoduh.top^$all
+||qj6kft.casa^$all
 ||qk-ogloszezenle91642.cyou^$all
 ||qkupteraz.shop^$all
 ||qkzooghk.shop^$all
@@ -19199,6 +19261,7 @@
 ||quantarucho.com^$all
 ||quantexbelgica.pro^$all
 ||quantexfinrevo.pro^$all
+||quantezuzco.com^$all
 ||quantia-ai.digital^$all
 ||quantioxeo.pro^$all
 ||quantiulemica.tech^$all
@@ -19338,11 +19401,9 @@
 ||ramegamara.store^$all
 ||rammatelec.store^$all
 ||rammodinto.store^$all
-||randamira.net^$all
 ||randamira.org^$all
 ||randocorru.store^$all
 ||random.em4skzile.shop^$all
-||rangphuvuong.com^$all
 ||rapedophentores.digital^$all
 ||rapid-bird-900a.maymon398mot5.workers.dev^$all
 ||rapidofincoura-software.com^$all
@@ -19408,7 +19469,6 @@
 ||rebatetwo.top^$all
 ||rebienaria.net^$all
 ||rebunaccan.store^$all
-||receivefree-data.com^$all
 ||recepscrut.store^$all
 ||recetasdecookies.com^$all
 ||rechicalde.store^$all
@@ -19502,7 +19562,6 @@
 ||rendimorio.com^$all
 ||rendistoholdings.space^$all
 ||renditanzia.com^$all
-||renditella-ai.com^$all
 ||renditella.net^$all
 ||rendivane-fr.online^$all
 ||rendivane.pro^$all
@@ -19574,7 +19633,6 @@
 ||rentaison.com^$all
 ||rentandel.com^$all
 ||rentariscapital.com^$all
-||rentaurel.net^$all
 ||rentaurel.online^$all
 ||renteloradvisors.com^$all
 ||rentesine.com^$all
@@ -19599,6 +19657,7 @@
 ||reserix.space^$all
 ||reservanzia.com^$all
 ||reservation-lookup.bdjhbd.com^$all
+||reservationpoland-pl.cfd^$all
 ||reserve-safegrove.digital^$all
 ||reservedpl.shop^$all
 ||reservonce.com^$all
@@ -19647,7 +19706,6 @@
 ||rezerwacja785221.click^$all
 ||rezymey.com^$all
 ||rfinzy0-non46.sbs^$all
-||rfinzy1-culpa1.sbs^$all
 ||rfinzy9-ut68.sbs^$all
 ||rfp-proposal-requirements.netlify.app^$all
 ||rguwioiet.lovable.app^$all
@@ -19709,7 +19767,6 @@
 ||rigochnik-pl.sbs^$all
 ||rigolsfred.store^$all
 ||rigonscend.store^$all
-||riguavestr.store^$all
 ||rijpaatie.com^$all
 ||rijpelheid-be.com^$all
 ||rijpelheid.com^$all
@@ -19746,7 +19803,6 @@
 ||riof94.lat^$all
 ||rioffrinte.store^$all
 ||riorgmilzb.store^$all
-||ripiauncon.store^$all
 ||rippleforesthome.life^$all
 ||riquecelaspain.live^$all
 ||riqueziumfinspiresystem.com^$all
@@ -19773,6 +19829,7 @@
 ||ritualsstoreeu.shop^$all
 ||ritualsup.com^$all
 ||ritualsvip-euonline.shop^$all
+||riuscstric.store^$all
 ||rivagepatrimif.store^$all
 ||rivalconfl.store^$all
 ||rivapatrimenza.store^$all
@@ -19825,7 +19882,6 @@
 ||rodmareni.com^$all
 ||rodsattal.store^$all
 ||rofuperutozezuvuxexa.life^$all
-||roicaudalange-digital.pages.dev^$all
 ||roiutrew.weebly.com^$all
 ||rokamiwas.net^$all
 ||rolizio.shop^$all
@@ -20005,6 +20061,7 @@
 ||sagemeritinsights.space^$all
 ||sagepatrimene.com^$all
 ||saglampayandir.com^$all
+||sagomdiffi.store^$all
 ||saldaconiatura.store^$all
 ||saldascortanza.store^$all
 ||saldonario.com^$all
@@ -20042,6 +20099,7 @@
 ||sarchrican.store^$all
 ||sariduniya.b-cdn.net^$all
 ||sarnelvirex.com^$all
+||sarnixpeak.net^$all
 ||sarvenfundholmie.com^$all
 ||sarvexid.co.uk^$all
 ||satelipo24pl.shop^$all
@@ -20056,6 +20114,7 @@
 ||savingscanbuy.com^$all
 ||savingsgrove.shop^$all
 ||savmessbb.click^$all
+||savorelanto.net^$all
 ||savourpec.com^$all
 ||savrenmelor.com^$all
 ||savux.shop^$all
@@ -20132,7 +20191,6 @@
 ||scommfelin.store^$all
 ||scompgreen.store^$all
 ||sconcimbor.store^$all
-||sconsrimpi.store^$all
 ||scontderub.store^$all
 ||scordunple.store^$all
 ||scorpions-pl.shop^$all
@@ -20143,7 +20201,6 @@
 ||scrap6test1.store^$all
 ||scrap6test.store^$all
 ||scrivigio.store^$all
-||scrollgardencreek.xyz^$all
 ||scrosorgan.store^$all
 ||scrossuppe.store^$all
 ||scucisitimu.store^$all
@@ -20236,7 +20293,6 @@
 ||sensor-inomax-xp.com^$all
 ||sensor-inomax-xp.live^$all
 ||sensorplus500chenix.com^$all
-||sentaiquy.com^$all
 ||sentaiquy.store^$all
 ||sentejugsf.store^$all
 ||sentemerevonce.com^$all
@@ -20293,7 +20349,6 @@
 ||sevcukolina.com^$all
 ||sevcukolina.live^$all
 ||sevcukolina.net^$all
-||sevelune-finance.com^$all
 ||sevelune-finance.online^$all
 ||sevelune.info^$all
 ||sevelune.live^$all
@@ -20424,7 +20479,6 @@
 ||silverkapitane.cyou^$all
 ||silverkapithaven.store^$all
 ||silverkryptek.store^$all
-||silverlabco.com^$all
 ||silverrendholm.cyou^$all
 ||silverrendmere.com^$all
 ||silverupmotion.com^$all
@@ -20432,6 +20486,7 @@
 ||silveryielode.store^$all
 ||silverzinshaven.store^$all
 ||simbiosa.shop^$all
+||simbostiat.store^$all
 ||simbotende.store^$all
 ||simmonequip.com^$all
 ||simple-space.shop^$all
@@ -20580,6 +20635,7 @@
 ||smart-95862.cfd^$all
 ||smart-97362.cfd^$all
 ||smart-97522.cfd^$all
+||smart-97532.cfd^$all
 ||smart-97952.cfd^$all
 ||smart-98272.cfd^$all
 ||smart-city-project.com^$all
@@ -20642,7 +20698,6 @@
 ||soft-pine-b955.nelly-33d.workers.dev^$all
 ||soft-toddler.shop^$all
 ||softlmusic.com^$all
-||softmeadowbreeze.xyz^$all
 ||sogghovert.store^$all
 ||sokolkapitrostai.com^$all
 ||solaceonyx.digital^$all
@@ -20757,6 +20812,7 @@
 ||sovereignyielode.cyou^$all
 ||sovraneobl.store^$all
 ||sovrichiar.store^$all
+||sovveaggel.store^$all
 ||sovvescree.store^$all
 ||sowakapitrel.store^$all
 ||sp4ct-galtrix-biz8-furem-dazok.pages.dev^$all
@@ -20770,6 +20826,7 @@
 ||spanceuros.store^$all
 ||spandbarba.store^$all
 ||spappserpe.store^$all
+||sparedecur.store^$all
 ||sparelsik-se.com^$all
 ||sparelsik.com^$all
 ||sparelsik.pro^$all
@@ -20777,7 +20834,6 @@
 ||sparingsdom.com^$all
 ||spark-capital.net^$all
 ||sparkbase.shop^$all
-||sparkgroveharbor.top^$all
 ||sparkling-block-2944.nelly-33d.workers.dev^$all
 ||sparkling-morning-1027.forestlisa947z7p1.workers.dev^$all
 ||sparkling-thunder-26c9.kyleada762nag4.workers.dev^$all
@@ -20975,6 +21031,7 @@
 ||stonecredholm-click.pages.dev^$all
 ||stoneganvale-ai.com^$all
 ||storagearchive.pages.dev^$all
+||storebuybuybuy.shop^$all
 ||storecheap.site^$all
 ||storefrontier.shop^$all
 ||storiesandcontext.live^$all
@@ -21059,6 +21116,7 @@
 ||stzkvnd.bond^$all
 ||stzkvnr.bond^$all
 ||stzkvny.bond^$all
+||stzkvwr.cyou^$all
 ||suaritmasatis.com^$all
 ||sub.datareleaseupdate2026.xyz^$all
 ||sub.datareleaseupdate.xyz^$all
@@ -21148,6 +21206,7 @@
 ||svampchamo.store^$all
 ||svensknexflow-shop.pages.dev^$all
 ||svensknexflow.shop^$all
+||svermtradi.store^$all
 ||svetlarokovaza.com^$all
 ||svetly-kapitek.pro^$all
 ||svetlykapitek-cz.com^$all
@@ -21219,7 +21278,6 @@
 ||sxrxd.com^$all
 ||sy99.net^$all
 ||sybahyu.com^$all
-||syderstone.com^$all
 ||sygydeu.com^$all
 ||sylakaro.com^$all
 ||sylbrik.com^$all
@@ -21276,6 +21334,7 @@
 ||ta7uq8.craybze.pl^$all
 ||ta8yl1.renatodenoronha.com^$all
 ||ta9gne.casa^$all
+||tabzkcao24.one^$all
 ||tacogeg.space^$all
 ||taglichekisignale.com^$all
 ||tahhmn.shop^$all
@@ -21320,11 +21379,9 @@
 ||tambope.com^$all
 ||tampaslope.store^$all
 ||tamtai.store^$all
-||tanasd.shop^$all
 ||tanasda.shop^$all
 ||tanasdg.shop^$all
 ||tanasdi.shop^$all
-||tanasf.shop^$all
 ||tanglplato.store^$all
 ||taoisonire.store^$all
 ||tappevessi.store^$all
@@ -21385,7 +21442,6 @@
 ||tedesprion.store^$all
 ||tedieravve.store^$all
 ||teerniimpor.store^$all
-||teethigros.store^$all
 ||tegh.2rwr4rw.pics^$all
 ||teglstesnen.asia^$all
 ||tegqpyta.club^$all
@@ -21425,7 +21481,6 @@
 ||telefoxxof.help^$all
 ||telehprovc.click^$all
 ||telehtproa.beer^$all
-||telehtproa.icu^$all
 ||telehtproa.luxe^$all
 ||telehtyout.luxe^$all
 ||telehtyout.yoga^$all
@@ -21449,7 +21504,6 @@
 ||telelioseb.luxe^$all
 ||telemagine.beer^$all
 ||telenitepr.cyou^$all
-||telenitepr.help^$all
 ||telenitepr.icu^$all
 ||telenitepr.yoga^$all
 ||telenkupxx.love^$all
@@ -21496,7 +21550,6 @@
 ||teleroomid.help^$all
 ||telerosfre.club^$all
 ||teleroxxsl.club^$all
-||teleson.net^$all
 ||telestream.help^$all
 ||telestream.icu^$all
 ||telestream.luxe^$all
@@ -21664,7 +21717,6 @@
 ||theseusquebracho.shop^$all
 ||thestoryjar.com^$all
 ||thetalvora.shop^$all
-||thetoscanosignalai.org^$all
 ||thevittorioedgeai.com^$all
 ||thewarmoak.com^$all
 ||thhoy.com^$all
@@ -21709,7 +21761,6 @@
 ||tienhiang.click^$all
 ||tiesto-wawa.shop^$all
 ||tight-block-f2c7.phuti5783pv5-b74.workers.dev^$all
-||tikepll-pl.cyou^$all
 ||tikprofit-software.com^$all
 ||tilmerkun.com^$all
 ||timbercrestliving.com^$all
@@ -21773,10 +21824,10 @@
 ||tomtocpolska.com^$all
 ||tonegratif.store^$all
 ||tonemeadowvivid.bond^$all
+||toolhaven-online.shop^$all
 ||toolsonline-eu.shop^$all
 ||toonworks.surf^$all
 ||top-info24h.eu^$all
-||topaziocapitalix.com^$all
 ||topfavorite.tarios.africa^$all
 ||topgate.shop^$all
 ||topolazyskienta.net^$all
@@ -21796,7 +21847,6 @@
 ||torllexiuma.net^$all
 ||tormiincie.store^$all
 ||tororossocapital.com^$all
-||toroskazanec.com^$all
 ||toroskazanec.store^$all
 ||torrentfondif.store^$all
 ||torvaladvisory.store^$all
@@ -21857,7 +21907,6 @@
 ||traingourhi.digital^$all
 ||trakeycamp.pl^$all
 ||traldo-capitanza.com^$all
-||traliabda.store^$all
 ||tralvovalorance-be.com^$all
 ||tralvovalorance.com^$all
 ||trambripat.store^$all
@@ -22044,6 +22093,7 @@
 ||truly1-eum61.cfd^$all
 ||truly1-facilis23.cfd^$all
 ||truly1-fugiat20.cfd^$all
+||truly1-incidunt22.cfd^$all
 ||truly1-ipsum33.cfd^$all
 ||truly1-nobis22.cfd^$all
 ||truly1-odio81.cfd^$all
@@ -22154,6 +22204,7 @@
 ||truly4-itaque67.cfd^$all
 ||truly4-laudantium16.cfd^$all
 ||truly4-molestiae80.cfd^$all
+||truly4-nemo6.cfd^$all
 ||truly4-nemo96.cfd^$all
 ||truly4-nesciunt59.cfd^$all
 ||truly4-nihil84.cfd^$all
@@ -22163,6 +22214,7 @@
 ||truly4-perspiciatis76.cfd^$all
 ||truly4-porro91.cfd^$all
 ||truly4-quae50.cfd^$all
+||truly4-qui51.cfd^$all
 ||truly4-recusandae39.cfd^$all
 ||truly4-sit0.cfd^$all
 ||truly4-sit45.cfd^$all
@@ -22207,6 +22259,7 @@
 ||truly5-qui22.cfd^$all
 ||truly5-qui29.cfd^$all
 ||truly5-qui45.cfd^$all
+||truly5-quo74.cfd^$all
 ||truly5-quos98.cfd^$all
 ||truly5-ratione37.cfd^$all
 ||truly5-reprehenderit96.cfd^$all
@@ -22225,6 +22278,7 @@
 ||truly6-dolorem87.cfd^$all
 ||truly6-earum52.cfd^$all
 ||truly6-eligendi12.cfd^$all
+||truly6-enim79.cfd^$all
 ||truly6-et42.cfd^$all
 ||truly6-fugit96.cfd^$all
 ||truly6-in12.cfd^$all
@@ -22277,6 +22331,7 @@
 ||truly7-nisi19.cfd^$all
 ||truly7-nulla74.cfd^$all
 ||truly7-odio93.cfd^$all
+||truly7-omnis55.cfd^$all
 ||truly7-possimus61.cfd^$all
 ||truly7-quae5.cfd^$all
 ||truly7-quas93.cfd^$all
@@ -22304,6 +22359,7 @@
 ||truly8-culpa32.cfd^$all
 ||truly8-distinctio88.cfd^$all
 ||truly8-dolorem20.cfd^$all
+||truly8-dolorem71.cfd^$all
 ||truly8-eligendi53.cfd^$all
 ||truly8-enim25.cfd^$all
 ||truly8-et23.cfd^$all
@@ -22314,8 +22370,10 @@
 ||truly8-exercitationem85.cfd^$all
 ||truly8-explicabo4.cfd^$all
 ||truly8-explicabo7.cfd^$all
+||truly8-facilis10.cfd^$all
 ||truly8-illo35.cfd^$all
 ||truly8-iure87.cfd^$all
+||truly8-libero89.cfd^$all
 ||truly8-libero93.cfd^$all
 ||truly8-magni85.cfd^$all
 ||truly8-maiores51.cfd^$all
@@ -22324,6 +22382,7 @@
 ||truly8-nesciunt7.cfd^$all
 ||truly8-nesciunt40.cfd^$all
 ||truly8-officiis26.cfd^$all
+||truly8-omnis10.cfd^$all
 ||truly8-omnis95.cfd^$all
 ||truly8-provident49.cfd^$all
 ||truly8-qui23.cfd^$all
@@ -22364,6 +22423,7 @@
 ||truly9-nostrum87.cfd^$all
 ||truly9-odio67.cfd^$all
 ||truly9-odit11.cfd^$all
+||truly9-officia37.cfd^$all
 ||truly9-perspiciatis26.cfd^$all
 ||truly9-perspiciatis33.cfd^$all
 ||truly9-qui27.cfd^$all
@@ -22375,6 +22435,8 @@
 ||truly9-sed94.cfd^$all
 ||truly9-soluta86.cfd^$all
 ||truly9-ut61.cfd^$all
+||truly9-veritatis59.cfd^$all
+||trulyobscure.com^$all
 ||truphatequity.store^$all
 ||trust.wallet-verify.sbs^$all
 ||trustaris.co.uk^$all
@@ -22450,6 +22512,7 @@
 ||twitterxtoken.com^$all
 ||twoje-finanse.com.co^$all
 ||twoje-ulubione.cfd^$all
+||txqfwkvy.shop^$all
 ||txsyg.com^$all
 ||tyh43ufwbwd.eu.cc^$all
 ||tyi4vvkppqtrcv.cfd^$all
@@ -22507,8 +22570,6 @@
 ||ugsome-troke.shop^$all
 ||uhcdfhg.5twr24rw.pics^$all
 ||uhkmhhnx.shop^$all
-||uhu53735.s3.amazonaws.com^$all
-||uhue2105.s3.amazonaws.com^$all
 ||uijdes.lol^$all
 ||uinfin.site^$all
 ||ujovinfernad.pro^$all
@@ -22549,7 +22610,6 @@
 ||ultraharbo.store^$all
 ||ultratrade-software.com^$all
 ||ulvandorex.shop^$all
-||ulvenzki.net^$all
 ||ulvexorandio.shop^$all
 ||ulvren.shop^$all
 ||ulzavendro.shop^$all
@@ -22598,7 +22658,7 @@
 ||unpropidie.store^$all
 ||unrevporch.store^$all
 ||unsaiinter.store^$all
-||unstaustos.store^$all
+||unstapropu.store^$all
 ||unthrrivar.store^$all
 ||untuodisco.store^$all
 ||unundguada.store^$all
@@ -22702,7 +22762,6 @@
 ||valdorexa-app.com^$all
 ||valdorstore.shop^$all
 ||vale-vaultshire.click^$all
-||valekapmere.com^$all
 ||valensnex.digital^$all
 ||valensvault.digital^$all
 ||valenzaalpha-aiv.org^$all
@@ -22774,7 +22833,6 @@
 ||vamapuvorofiporuxu.info^$all
 ||vandre-avkastnes.online^$all
 ||vaneadisac.store^$all
-||vanessacavehouse.com^$all
 ||vanguardhorology.com^$all
 ||vankeljeansshop.shop^$all
 ||vannganphu.store^$all
@@ -22814,6 +22872,7 @@
 ||vastecautevane.com^$all
 ||vasteessoraine.com^$all
 ||vasteplacange.space^$all
+||vasterapportoire.net^$all
 ||vasterbaat.com^$all
 ||vasterendebrance.com^$all
 ||vastobonivanca.com^$all
@@ -22866,8 +22925,6 @@
 ||velafondorio.store^$all
 ||velanthor.net^$all
 ||velaprovechoria.com^$all
-||velariotrace-ai.net^$all
-||velariotrace-shop.pages.dev^$all
 ||velatrendy.com^$all
 ||veletappas.store^$all
 ||velez-capital.live^$all
@@ -22916,7 +22973,6 @@
 ||ventrid-caxomd.best^$all
 ||ventrox-global-app.com^$all
 ||venturgate-solution.com^$all
-||venturisgo.store^$all
 ||venurarealty.com^$all
 ||veqwiad.lovable.app^$all
 ||veradotanza.com^$all
@@ -22940,6 +22996,7 @@
 ||verdivikbrygge.net^$all
 ||verdune-04.pages.dev^$all
 ||veredacapitorio.store^$all
+||verfcheckmonitoringstay92.com^$all
 ||verger-rendoire.live^$all
 ||vergerfondange.store^$all
 ||verghadfre.store^$all
@@ -22947,7 +23004,6 @@
 ||verify-account.me^$all
 ||verify-center.com^$all
 ||verify-cloud-domain.top^$all
-||verifying-workspace-server-ema-773nj.kyle-soriano.workers.dev^$all
 ||verimdas-tr.com^$all
 ||verimdas.net^$all
 ||verinbitberrak.biz^$all
@@ -23000,7 +23056,6 @@
 ||vexmorulio.shop^$all
 ||vexomirazorifaripexikento.click^$all
 ||vexqomarino.shop^$all
-||vexramolin.com^$all
 ||vextor-cpran2.best^$all
 ||vextri-qalod.best^$all
 ||vextri-qalod.top^$all
@@ -23071,11 +23126,15 @@
 ||vinted.3s9374ehdh3747ejdbwu384.sbs^$all
 ||vinted.6zq29sv30sj6vz12va7.cfd^$all
 ||vinted.9t882123hh.courses^$all
+||vinted.049lfm2s8rezerwacja.top^$all
 ||vinted.73ox9w26ve8be6.click^$all
 ||vinted.207lrf9rezerwacja.top^$all
 ||vinted.302lrf9db7gn4rezerwacja.top^$all
 ||vinted.302lrf9rezerwacja.top^$all
+||vinted.396mlr9rezerwacja.top^$all
 ||vinted.404rf9dv7gn4rezerwacja.top^$all
+||vinted.408mlwr9rezerwacja.top^$all
+||vinted.940lwr9rezerwacja.top^$all
 ||vinted.1528f231g21.top^$all
 ||vinted.5702dv7gn4rezerwacja.top^$all
 ||vinted.5702kdv38g4rezerwacja.top^$all
@@ -23101,14 +23160,10 @@
 ||vinted.85734.sbs^$all
 ||vinted.95835.sbs^$all
 ||vinted.342512.sbs^$all
-||vinted.556852.sbs^$all
-||vinted.752364.sbs^$all
 ||vinted.761955.pl^$all
 ||vinted.761956.pl^$all
 ||vinted.1515155.shop^$all
 ||vinted.4821152.lat^$all
-||vinted.5177251.lat^$all
-||vinted.5781852.lat^$all
 ||vinted.05819129.sbs^$all
 ||vinted.6576843.top^$all
 ||vinted.6874235.lat^$all
@@ -23125,7 +23180,6 @@
 ||vinted.8786543.lat^$all
 ||vinted.8974235.lat^$all
 ||vinted.8987645.lat^$all
-||vinted.9064328.shop^$all
 ||vinted.9874235.lat^$all
 ||vinted.9875462.top^$all
 ||vinted.68975430.lol^$all
@@ -23134,7 +23188,6 @@
 ||vinted.678240915.cfd^$all
 ||vinted.2158528843.top^$all
 ||vinted.4725163957.top^$all
-||vinted.53784563453762.sbs^$all
 ||vinted.73265428375733.sbs^$all
 ||vinted.723467278234573.sbs^$all
 ||vinted.837846348734633.sbs^$all
@@ -23200,6 +23253,7 @@
 ||vinted.dk-fk0160gc.sbs^$all
 ||vinted.dk-fk0237gc.sbs^$all
 ||vinted.dk-fk0238gc.sbs^$all
+||vinted.dk-fk695.sbs^$all
 ||vinted.dk-fk1839gc.sbs^$all
 ||vinted.dk-fk1945gc.sbs^$all
 ||vinted.dk-fk2389gc.sbs^$all
@@ -23225,6 +23279,7 @@
 ||vinted.dk-fk9412gc.sbs^$all
 ||vinted.dk-fk60127gc.sbs^$all
 ||vinted.dk-kurier830163.cyou^$all
+||vinted.dk-oferta7150.sbs^$all
 ||vinted.dk-oferta8376.sbs^$all
 ||vinted.dk-oferta8519.sbs^$all
 ||vinted.dk-oferta9157.sbs^$all
@@ -23321,6 +23376,7 @@
 ||vinted.kup-aukcja20482.lol^$all
 ||vinted.kup-aukcja43267.lol^$all
 ||vinted.kup-aukcja89263.lol^$all
+||vinted.kup-aukcje9273.lol^$all
 ||vinted.kup-ofeta37463.lol^$all
 ||vinted.kup-ofeta39263.lol^$all
 ||vinted.kup-ofeta724184.lol^$all
@@ -23392,8 +23448,11 @@
 ||vinted.oferta9318418127378213.sbs^$all
 ||vinted.oferta5662313123184525421.sbs^$all
 ||vinted.oferta334451262313123184525421.sbs^$all
+||vinted.oferta-0283.sbs^$all
 ||vinted.oferta-2384.sbs^$all
 ||vinted.oferta-2814.sbs^$all
+||vinted.oferta-2837.sbs^$all
+||vinted.oferta-2938.sbs^$all
 ||vinted.oferta-3192.sbs^$all
 ||vinted.oferta-3643.sbs^$all
 ||vinted.oferta-3645.sbs^$all
@@ -23426,6 +23485,8 @@
 ||vinted.oferta-9511.sbs^$all
 ||vinted.oferta-9512.sbs^$all
 ||vinted.oferta-9514.sbs^$all
+||vinted.oferta-9517.sbs^$all
+||vinted.oferta-9544.sbs^$all
 ||vinted.oferta-9835.sbs^$all
 ||vinted.oferta-59530174.sbs^$all
 ||vinted.oferta-232131232132135315131221.sbs^$all
@@ -23456,11 +23517,14 @@
 ||vinted.order1021.me^$all
 ||vinted.order1872.me^$all
 ||vinted.order-app.me^$all
+||vinted.p-oferta718381923812312.cfd^$all
 ||vinted.pe-7492104.sbs^$all
 ||vinted.pi3820cv2c1.shop^$all
 ||vinted.pi-567152.lat^$all
 ||vinted.pi-646715.lat^$all
+||vinted.pi-671257.lat^$all
 ||vinted.pi-785871.lat^$all
+||vinted.pi-851898.lat^$all
 ||vinted.pi-859891.lat^$all
 ||vinted.pi-4661516.lat^$all
 ||vinted.pi-5126715.lat^$all
@@ -23483,6 +23547,7 @@
 ||vinted.pi-ofa856881.lat^$all
 ||vinted.pi-ofera983459.lol^$all
 ||vinted.pi-ofera985466.shop^$all
+||vinted.pi-oferta059301.top^$all
 ||vinted.pi-oferta87815.lat^$all
 ||vinted.pi-oferta88421.lat^$all
 ||vinted.pi-oferta98456.lol^$all
@@ -23493,6 +23558,7 @@
 ||vinted.pi-oferta877815.lat^$all
 ||vinted.pi-oferta878421.lat^$all
 ||vinted.pi-oferta885815.lat^$all
+||vinted.pi-oferta943534.shop^$all
 ||vinted.pi-oferta7515115.lat^$all
 ||vinted.pi-oferta8518521.lat^$all
 ||vinted.pi-oferta8757815.lat^$all
@@ -23500,7 +23566,6 @@
 ||vinted.pi-oferta858125125.lat^$all
 ||vinted.pi-oferta2378967856.sbs^$all
 ||vinted.pi-oferta8704329826.sbs^$all
-||vinted.pi-ofeta291290.sbs^$all
 ||vinted.pi-off848148.lat^$all
 ||vinted.pi-off857815.lat^$all
 ||vinted.pi-off858155.lat^$all
@@ -23580,7 +23645,9 @@
 ||vinted.pl0917.sbs^$all
 ||vinted.pl0964.sbs^$all
 ||vinted.pl982.top^$all
+||vinted.pl2059.sbs^$all
 ||vinted.pl4203.sbs^$all
+||vinted.pl5435sada.cfd^$all
 ||vinted.pl396931.top^$all
 ||vinted.pl739317.shop^$all
 ||vinted.pl869840.cfd^$all
@@ -23591,7 +23658,6 @@
 ||vinted.pl3735353839.cyou^$all
 ||vinted.pl6373939368.sbs^$all
 ||vinted.pl9335363894.sbs^$all
-||vinted.pl12423422132.top^$all
 ||vinted.pl458865478885.sbs^$all
 ||vinted.pl-0ferta76123.sbs^$all
 ||vinted.pl-0ferta76523.sbs^$all
@@ -23742,6 +23808,7 @@
 ||vinted.pl-oferta281299.click^$all
 ||vinted.pl-oferta564757.lol^$all
 ||vinted.pl-oferta573938.lol^$all
+||vinted.pl-oferta619202.sbs^$all
 ||vinted.pl-oferta748930.lol^$all
 ||vinted.pl-oferta756121.sbs^$all
 ||vinted.pl-oferta809543.shop^$all
@@ -23756,8 +23823,6 @@
 ||vinted.pl-oferta89343242.shop^$all
 ||vinted.pl-oferta218912910.click^$all
 ||vinted.pl-oferta736827212.sbs^$all
-||vinted.pl-oferta769127825.cfd^$all
-||vinted.pl-oferta847029846.cfd^$all
 ||vinted.pl-oferta853654898.cfd^$all
 ||vinted.pl-oferta7831238712.top^$all
 ||vinted.pl-oferta7832973562.cfd^$all
@@ -23821,13 +23886,12 @@
 ||vinted.pl-qrkp6.sbs^$all
 ||vinted.pl-qstrz-xfasx-4253.sbs^$all
 ||vinted.pl-r25n868v838fd34f4a98zd37r9.lol^$all
+||vinted.pl-rezerwacja-8738628.sbs^$all
 ||vinted.pl-smart4852.sbs^$all
 ||vinted.pl-smart6495.sbs^$all
-||vinted.pl-smart43322.lol^$all
 ||vinted.pl-smart234523.sbs^$all
 ||vinted.pl-smart236784.sbs^$all
 ||vinted.pl-smart239857.sbs^$all
-||vinted.pl-smart3457834.lol^$all
 ||vinted.pl-smart8127346.sbs^$all
 ||vinted.pl-smart12476234.lol^$all
 ||vinted.pl-smart234211123.lol^$all
@@ -23852,9 +23916,7 @@
 ||vinted.pl-xbox-series-x-pad-1t.sbs^$all
 ||vinted.pl-xbox-series-x.cfd^$all
 ||vinted.pl-zakup1922012.top^$all
-||vinted.pl-zakupy01291.top^$all
 ||vinted.pl-zakupy54546767.top^$all
-||vinted.pl-zakupy889100001.top^$all
 ||vinted.pl-zakupy9999812141.top^$all
 ||vinted.platnosci.shop^$all
 ||vinted.pli00d9v7gn4rezerwacja.top^$all
@@ -23875,6 +23937,7 @@
 ||vinted.pln586.cfd^$all
 ||vinted.plnk883.top^$all
 ||vinted.plszybkie-zakupy-aukcja230.top^$all
+||vinted.pm-auth78333i1.top^$all
 ||vinted.pm-authenticatorinpost.cyou^$all
 ||vinted.pm-authorizaction3123124.top^$all
 ||vinted.pm-authorizactionxsz.cyou^$all
@@ -23891,6 +23954,7 @@
 ||vinted.pm-oferta52937inpost.cyou^$all
 ||vinted.pm-oferta639205.cyou^$all
 ||vinted.pm-ofertanr92753.cyou^$all
+||vinted.pm-offera12812.top^$all
 ||vinted.pm-offertanr2219603.cyou^$all
 ||vinted.pm-offertanr2219604.cyou^$all
 ||vinted.pm-ogloszezenle9276.cyou^$all
@@ -23909,6 +23973,7 @@
 ||vinted.pn-paczuha92740xs.cyou^$all
 ||vinted.poland321.sbs^$all
 ||vinted.poland421.sbs^$all
+||vinted.poland-order.sbs^$all
 ||vinted.polandbuy-pl.sbs^$all
 ||vinted.polska-przedmiot.cfd^$all
 ||vinted.polska-przedmiot.sbs^$all
@@ -23935,6 +24000,7 @@
 ||vinted.qp-offertanr72583.cyou^$all
 ||vinted.qp-offertanr72683.cyou^$all
 ||vinted.qp-offertanr92742.cyou^$all
+||vinted.reservationpoland-pl.cfd^$all
 ||vinted.rezerwacja2048.sbs^$all
 ||vinted.rezerwacja75121.click^$all
 ||vinted.rezerwacja175798.click^$all
@@ -23962,6 +24028,7 @@
 ||vinted.smart-97282.cfd^$all
 ||vinted.smart-97362.cfd^$all
 ||vinted.smart-97522.cfd^$all
+||vinted.smart-97532.cfd^$all
 ||vinted.smart-97952.cfd^$all
 ||vinted.smart-98272.cfd^$all
 ||vinted.szybkie-zakupy-aukcja20987.top^$all
@@ -24022,7 +24089,6 @@
 ||vistaaiglobal-click.pages.dev^$all
 ||vistafinvora.cyou^$all
 ||vistamontorix-pro.com^$all
-||vistarusticcenter.bond^$all
 ||vitaliksdinosaur.com^$all
 ||viuraew.lovable.app^$all
 ||vivaceessorbance.com^$all
@@ -24128,7 +24194,6 @@
 ||vy084y.computingx.pl^$all
 ||vycocio.info^$all
 ||vydikeu.com^$all
-||vynteraqo.net^$all
 ||vyrqolen-official.com^$all
 ||vysokkapitov.org^$all
 ||vyvopr.palandokenmedya.com^$all
@@ -24298,7 +24363,6 @@
 ||wertmere.space^$all
 ||wesolebuciki.shop^$all
 ||westbridgecapital.tech^$all
-||westeraffi.store^$all
 ||westraynham.net^$all
 ||westwayus.lovable.app^$all
 ||westyard.top^$all
@@ -24659,6 +24723,7 @@
 ||yellowthroatnarra.shop^$all
 ||yelvio.shop^$all
 ||yensor.shop^$all
+||yervamixo.shop^$all
 ||yetkinkreditova.com^$all
 ||ygtgzq.gowise.pl^$all
 ||ygtgzq.trakeycamp.pl^$all
@@ -24675,7 +24740,6 @@
 ||yieldothen.com^$all
 ||yieldvio.com^$all
 ||yigwd8.xelvir.com^$all
-||yirktastare.store^$all
 ||yiuksryerg.lovable.app^$all
 ||yjeapq.top^$all
 ||yjlch.com^$all
@@ -24772,7 +24836,6 @@
 ||zahotia.lovable.app^$all
 ||zajamciste.com^$all
 ||zajhyg.grupoargentumca.com^$all
-||zakladya.shop^$all
 ||zakladyboleslawieconsale.shop^$all
 ||zakladyboleslawiecpl.com^$all
 ||zakladyboleslawiecpol.com^$all
@@ -24996,10 +25059,11 @@
 ||znwrp8.vampagram.com^$all
 ||zok0dm.lookgoodathletics.com^$all
 ||zonarivo.store^$all
-||zondaai.net^$all
+||zondagpt-click.pages.dev^$all
 ||zondapatrimia.store^$all
 ||zonelithum.com^$all
 ||zonevandor.org^$all
+||zonizmostr.store^$all
 ||zoo-wroclaw24h.eu^$all
 ||zoo-wroclaw.eu^$all
 ||zooart-depend.shop^$all
@@ -25044,6 +25108,7 @@
 ||zuveraldo.com^$all
 ||zvakiruntetrx-ca.com^$all
 ||zvirugw4llet.online^$all
+||zvlwcygi.shop^$all
 ||zwbdt.com^$all
 ||zwenrikki.net^$all
 ||zwierzokrus.lovable.app^$all

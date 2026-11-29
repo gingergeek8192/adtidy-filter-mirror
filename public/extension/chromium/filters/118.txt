@@ -1,16 +1,16 @@
-! Checksum: I0nrhn8Lnltm3BngTF09fg
-! Diff-Path: ../patches/118/118-s-1795883843-14400.patch
+! Checksum: aZbfjas0H3NdAgVJOYP9JQ
+! Diff-Path: ../patches/118/118-s-1795927074-14400.patch
 ! Title: EasyPrivacy
 ! Description: Privacy protection supplement for EasyList.
-! Version: 2.1.75.66
-! TimeUpdated: 2026-11-28T16:35:05+00:00
+! Version: 2.1.75.69
+! TimeUpdated: 2026-11-29T04:35:06+00:00
 ! Expires: 10 days (update frequency)
 !
-! OriginalVersion: 202611281621
+! OriginalVersion: 202611290422
 ! Title: EasyPrivacy
-! Last modified: 28 Nov 2026 16:21 UTC
+! Last modified: 29 Nov 2026 04:22 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 35047f8288d8bc7f0e3ec91e38fb2627c987f02d
+! Commit: 4419e7c005841545baa449c96cb58e82fcc51dd0
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -66,6 +66,7 @@
 .file-downloads.outbound-links.js
 .gatracking.js
 .gif?Log=
+.gif?puid=
 .hash.outbound-links.js
 .jp/pv?
 .jp/static/js/track.js
@@ -5317,6 +5318,7 @@ omni.soundestlink.com$image
 ||kokos.click^$third-party
 ||komtrack.com^$third-party
 ||kopsil.com^$third-party
+||krushmedia.com^$third-party
 ||ksyrium0014.com^$third-party
 ||l2.io^$third-party
 ||landingpg.com^$third-party
@@ -9641,6 +9643,7 @@ omni.soundestlink.com$image
 ||yogatryout.com^
 ||youanonymous.com^
 ||youcandrawanything.com^
+||yougamma.com^
 ||yourgiftedbaby.com^
 ||yourlifedream.com^
 ||yourownexpert.com^
@@ -15729,6 +15732,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||affiliates.purevpn.com^
 ||agbi.com/kqmp6?
 ||agoda.net/v2/track
+||ai-watch.live/__l5e/trackevents
 ||aim.cloudflare.com/__log
 ||airgreenland.com/tracking/
 ||airtable.com/internal/
@@ -16554,6 +16558,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||gofundme.com/track
 ||gog-statics.com/js/frontpagelogintracking-$script,domain=gog.com
 ||gog-statics.com/js/loginTracking-$script,domain=gog.com
+||gogoanime.is/anclytic-ajax
 ||goodcar.com/js/parts/fp.js
 ||goodfon.com/stat/
 ||goodreads.com/logging
@@ -56741,6 +56746,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 @@||cdn.deviceinf.com^$domain=etail.market
 @@||cdn.engagement.coremedia.cloud^$domain=flytap.com
 @@||cdn.evgnet.com/beacon/homedepotofcainc/engage/scripts/evergage.min.js$script,domain=homedepot.ca
+@@||cdn.evgnet.com/beacon/pvrltd/pvr_prod/scripts/evergage.min.js$script,domain=inoxmovies.com
 @@||cdn.facil-iti.app/tags/faciliti-tag.min.js$script,domain=apec.fr|kyoto.travel
 @@||cdn.getblueshift.com/blueshift.js$script,domain=rentcafe.com
 @@||cdn.heapanalytics.com^$script,domain=libertymutual.com
