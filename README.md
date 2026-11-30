@@ -44,13 +44,13 @@ GitHub Actions scheduled workflows are disabled by default in forks. Enable Acti
 
 ## Using with Adblock-Electron
 
-Adblock-Electron supports independently hosted mirrors through the `withOwnMirror` option.
+Adblock-Electron supports independently hosted mirrors through the `withCloneMirror` option.
 
 Supply your account name and the hosts you want to use:
 
 ```javascript
 Adblock.setResources({
-    withOwnMirror: {
+    withCloneMirror: {
         account: 'your-account',
         optIns: [
             'JSDELIVR',
