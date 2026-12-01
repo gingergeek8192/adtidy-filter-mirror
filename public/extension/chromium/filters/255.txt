@@ -1,13 +1,13 @@
-! Checksum: vVH82lg3XuAVweuemA7ZaQ
-! Diff-Path: ../patches/255/255-s-1796000078-14400.patch
+! Checksum: kphnXzLHjMZIySMo+gUhHg
+! Diff-Path: ../patches/255/255-s-1796087360-14400.patch
 ! Title: Phishing URL Blocklist
 ! Description: Phishing URL blocklist for uBlock Origin (uBO), AdGuard, Vivaldi, Pi-hole, Hosts file, Dnsmasq, BIND, Unbound, Snort and Suricata.
-! Version: 2.0.18.84
-! TimeUpdated: 2026-11-30T00:52:56+00:00
+! Version: 2.0.18.86
+! TimeUpdated: 2026-12-01T01:07:48+00:00
 ! Expires: 10 days (update frequency)
 !
 ! Title: Phishing URL Blocklist (AdGuard)
-! Updated: 2026-11-30T00:02:39Z
+! Updated: 2026-12-01T00:02:39Z
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://gitlab.com/malware-filter/phishing-filter
 ! License: https://gitlab.com/malware-filter/phishing-filter#license
@@ -51,8 +51,6 @@
 !+ NOT_OPTIMIZED
 ||06egte3.top^$all
 !+ NOT_OPTIMIZED
-||0762184c.taozhen.net^$all
-!+ NOT_OPTIMIZED
 ||087472147.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||09.2026x02find.shop^$all
@@ -82,8 +80,6 @@
 ||0i3n894u-dpwyvwoituy1.edgeone.dev^$all
 !+ NOT_OPTIMIZED
 ||0ii-meta-confirm-info.start.page^$all
-!+ NOT_OPTIMIZED
-||0luza-8ck-1x72-q8mlx-27-09-2026-hh.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||0nedrive.dropcloud.it^$all
 !+ NOT_OPTIMIZED
@@ -126,6 +122,8 @@
 ||114.55.101.133^$all
 !+ NOT_OPTIMIZED
 ||116.202.190.126^$all
+!+ NOT_OPTIMIZED
+||121hiu.senes.at^$all
 !+ NOT_OPTIMIZED
 ||123gsl.com^$all
 !+ NOT_OPTIMIZED
@@ -189,8 +187,6 @@
 !+ NOT_OPTIMIZED
 ||1a43b6c2dbf3fcc8.tortade.net^$all
 !+ NOT_OPTIMIZED
-||1amk1amna.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||1b0tc.trk.elasticemail.com^$all
 !+ NOT_OPTIMIZED
 ||1efirsbtc98.weebly.com^$all
@@ -198,6 +194,8 @@
 ||1f0rtfib300.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||1f43a3e4.57b79ffb3043f32930fb5bee.workers.dev^$all
+!+ NOT_OPTIMIZED
+||1fi07-a4c-67gc-5185l-23-11-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||1h607.trk.elasticemail.com^$all
 !+ NOT_OPTIMIZED
@@ -261,6 +259,8 @@
 !+ NOT_OPTIMIZED
 ||1v3x90i0.rpcld.co^$all
 !+ NOT_OPTIMIZED
+||1vhgk-lag-olsp-eztva-21-11-2026-aa.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||1wait-wait-wait.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||1walpolebk8.weebly.com^$all
@@ -282,6 +282,10 @@
 ||2025-zimbra.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||2025loja.webcindario.com^$all
+!+ NOT_OPTIMIZED
+||2064988353-954199976-josirpzvx-emgbc4ktm7zw.pages.dev^$all
+!+ NOT_OPTIMIZED
+||209.141.57.175^$all
 !+ NOT_OPTIMIZED
 ||21-123-2.vasdasdvvvv.repl.co^$all
 !+ NOT_OPTIMIZED
@@ -368,6 +372,8 @@
 ||266385coinbase.com^$all
 !+ NOT_OPTIMIZED
 ||26xmtr6c.r.us-east-1.awstrack.me^$all
+!+ NOT_OPTIMIZED
+||27543365756.com^$all
 !+ NOT_OPTIMIZED
 ||27846128421-krupkpdsenklecwoy.start.page^$all
 !+ NOT_OPTIMIZED
@@ -649,8 +655,6 @@
 !+ NOT_OPTIMIZED
 ||2fr9fn.share-eu1.hsforms.com^$all
 !+ NOT_OPTIMIZED
-||2gtrrw2w.pics^$all
-!+ NOT_OPTIMIZED
 ||2h.ae^$all
 !+ NOT_OPTIMIZED
 ||2hbifq9ks2wt-pages-dev.translate.goog^$all
@@ -667,11 +671,15 @@
 !+ NOT_OPTIMIZED
 ||3024vwt.top^$all
 !+ NOT_OPTIMIZED
+||30665.com^$all
+!+ NOT_OPTIMIZED
 ||308d22bd.88aabet.net^$all
 !+ NOT_OPTIMIZED
 ||30dk06.info^$all
 !+ NOT_OPTIMIZED
 ||3147459c.92ea2438071f378d2627edbe.workers.dev^$all
+!+ NOT_OPTIMIZED
+||31ncv-mfg-fkz2-38w0b-14-09-2026-hh.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||3223-664.weebly.com^$all
 !+ NOT_OPTIMIZED
@@ -695,13 +703,9 @@
 !+ NOT_OPTIMIZED
 ||365connections.com^$all
 !+ NOT_OPTIMIZED
-||365securestation.com^$all
-!+ NOT_OPTIMIZED
 ||367b6313-2b32-47dc-96e6-6c230801acdc.usrfiles.com^$all
 !+ NOT_OPTIMIZED
 ||37be4d7f4c7b5e.s3.ap-northeast-1.amazonaws.com^$all
-!+ NOT_OPTIMIZED
-||37suz-5nk-c0el-ejocc-27-09-2026-hh.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||38476644.weebly.com^$all
 !+ NOT_OPTIMIZED
@@ -733,15 +737,15 @@
 !+ NOT_OPTIMIZED
 ||3mao7q2ue4v4-pages-dev.translate.goog^$all
 !+ NOT_OPTIMIZED
-||3nmfx-5p9-p4xz-k2t30-06-10-2026-aa.pages.dev^$all
-!+ NOT_OPTIMIZED
-||3pfl7n1f.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||3vkp4rw.hair^$all
+!+ NOT_OPTIMIZED
+||40hvg-fw6-uny9-hff13-26-09-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||40vpel.share-na2.hsforms.com^$all
 !+ NOT_OPTIMIZED
 ||40zieb.share-na2.hsforms.com^$all
+!+ NOT_OPTIMIZED
+||4106m-12i-dapv-crzf0-23-11-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||410fiv.share-na2.hsforms.com^$all
 !+ NOT_OPTIMIZED
@@ -766,8 +770,6 @@
 ||41brtx.share-na2.hsforms.com^$all
 !+ NOT_OPTIMIZED
 ||41eewf.share-na2.hsforms.com^$all
-!+ NOT_OPTIMIZED
-||4217eaeef30905fb.tortade.net^$all
 !+ NOT_OPTIMIZED
 ||43.134.178.58^$all
 !+ NOT_OPTIMIZED
@@ -845,6 +847,8 @@
 !+ NOT_OPTIMIZED
 ||546782d6.sibforms.com^$all
 !+ NOT_OPTIMIZED
+||54b38-bop-1s0f-g6fp2-21-11-2026-aa.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||54d4e440.wedr-auth011.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||5565565.weebly.com^$all
@@ -869,11 +873,7 @@
 !+ NOT_OPTIMIZED
 ||5cropx5anhuchqy4xpswsnuraxcg26dv5ofs2pzvcoo7kz2cgqeq.arweave.net^$all
 !+ NOT_OPTIMIZED
-||5d54u-u9j-nux8-tr88t-13-11-2026-aa.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||5eb23635.lodasaf228.workers.dev^$all
-!+ NOT_OPTIMIZED
-||5klec-mcw-vir7-ntlit-13-11-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||5myerhizmetleri.com^$all
 !+ NOT_OPTIMIZED
@@ -890,8 +890,6 @@
 ||5te4rw.cyou^$all
 !+ NOT_OPTIMIZED
 ||5u6i8t.hair^$all
-!+ NOT_OPTIMIZED
-||5wfr2we.garden^$all
 !+ NOT_OPTIMIZED
 ||6.accessbenefitscenter.com^$all
 !+ NOT_OPTIMIZED
@@ -959,8 +957,6 @@
 !+ NOT_OPTIMIZED
 ||6j7hvg2.hair^$all
 !+ NOT_OPTIMIZED
-||6ky11-qsm-iohe-4ubti-13-11-2026-aa.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||6mp2qzn.top^$all
 !+ NOT_OPTIMIZED
 ||6r5syudufyiyufyiu-7e58r697ofidtse56r879ofdyt.teemill.com^$all
@@ -968,8 +964,6 @@
 ||6te5te.pics^$all
 !+ NOT_OPTIMIZED
 ||6wpf1w-8dwjgg-ajv-luxqx-u971i.pages.dev^$all
-!+ NOT_OPTIMIZED
-||6z5r6-5v7-snid-duiqf-08-10-2026-hh.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||6zk25is1c2uge1-pages-dev.translate.goog^$all
 !+ NOT_OPTIMIZED
@@ -992,6 +986,8 @@
 ||761438af.webcindario.com^$all
 !+ NOT_OPTIMIZED
 ||761ec016.vn-bia66.net^$all
+!+ NOT_OPTIMIZED
+||763502315-2rst4jvbo3qq-jusncquevuat-fzqmnoiljns-9903725325.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||7649xwt.skin^$all
 !+ NOT_OPTIMIZED
@@ -1027,6 +1023,8 @@
 !+ NOT_OPTIMIZED
 ||7fsb0nline12.weebly.com^$all
 !+ NOT_OPTIMIZED
+||7gfog-6w1-12oa-0kr8y-23-11-2026-aa.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||7hbz.com^$all
 !+ NOT_OPTIMIZED
 ||7iih-qvl4l-2xkii-hghk-jtgq.pages.dev^$all
@@ -1034,6 +1032,8 @@
 ||7lt4zuqf.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||7qnbtdi.weebly.com^$all
+!+ NOT_OPTIMIZED
+||7whi5-r7j-1fb2-f1tko-23-11-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||80565561.weebly.com^$all
 !+ NOT_OPTIMIZED
@@ -1067,6 +1067,8 @@
 !+ NOT_OPTIMIZED
 ||864g.com^$all
 !+ NOT_OPTIMIZED
+||86z12-pzn-3h9c-gtp5o-22-11-2026-aa.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||87.236.176.142^$all
 !+ NOT_OPTIMIZED
 ||873482418024-29jungspl.start.page^$all
@@ -1081,23 +1083,15 @@
 !+ NOT_OPTIMIZED
 ||899887v.weebly.com^$all
 !+ NOT_OPTIMIZED
-||89us8nn.cyou^$all
-!+ NOT_OPTIMIZED
 ||8c4d591d.ithemeshosting.com.php73-39.lan3-1.websitetestlink.com^$all
 !+ NOT_OPTIMIZED
 ||8d7af84c.sibforms.com^$all
 !+ NOT_OPTIMIZED
-||8d8sx-boa-pogb-9yvmf-27-09-2026-hh.pages.dev^$all
+||8gg2j-p33-iefm-dhk3j-21-11-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||8gmvynlab.cc.rs6.net^$all
 !+ NOT_OPTIMIZED
-||8gtts-5rq-sfbu-9vtjn-18-10-2026-aa.pages.dev^$all
-!+ NOT_OPTIMIZED
-||8iwo3n.renter-profile49872381.sbs^$all
-!+ NOT_OPTIMIZED
 ||8kn0o0.csb.app^$all
-!+ NOT_OPTIMIZED
-||8n1si-64m-qeyp-8b7l5-26-09-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||8zemsehbb.cc.rs6.net^$all
 !+ NOT_OPTIMIZED
@@ -1131,15 +1125,11 @@
 !+ NOT_OPTIMIZED
 ||99i5xfhbb.cc.rs6.net^$all
 !+ NOT_OPTIMIZED
-||9blvmz0qk710344-00g2awf7q715h5t-22ta75l09zao3k-06213667854.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||9c279243.sibforms.com^$all
 !+ NOT_OPTIMIZED
 ||9caef1c3.sibforms.com^$all
 !+ NOT_OPTIMIZED
 ||9d62cfee-59b3-42a8-9542-4b3a32692792.htmlcomponentservice.com^$all
-!+ NOT_OPTIMIZED
-||9dben-pw4-aeki-cvf43-08-10-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||9e3iqosf.pages.dev^$all
 !+ NOT_OPTIMIZED
@@ -1187,8 +1177,6 @@
 !+ NOT_OPTIMIZED
 ||a0omer.webwave.dev^$all
 !+ NOT_OPTIMIZED
-||a11sprachboxlogde.weebly.com^$all
-!+ NOT_OPTIMIZED
 ||a1b4f5c5c5.mktsuporte.com^$all
 !+ NOT_OPTIMIZED
 ||a3jni5jw8037-pages-dev.translate.goog^$all
@@ -1203,8 +1191,6 @@
 !+ NOT_OPTIMIZED
 ||a6u4s5d76f87g9gyirfqzjm6ilo8ei57tfy57tdh46yu5fs.teemill.com^$all
 !+ NOT_OPTIMIZED
-||a758cca6.wenjunshicai.net^$all
-!+ NOT_OPTIMIZED
 ||aaaaaaaaaa.myportfolio.com^$all
 !+ NOT_OPTIMIZED
 ||aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com^$all
@@ -1212,8 +1198,6 @@
 ||aabnepfrtis.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||aabnepfrtis.web.app^$all
-!+ NOT_OPTIMIZED
-||aacreditvnlon-onllne.top^$all
 !+ NOT_OPTIMIZED
 ||aacredltvmlam-online.top^$all
 !+ NOT_OPTIMIZED
@@ -1251,8 +1235,6 @@
 !+ NOT_OPTIMIZED
 ||abcappsiteinst.azurewebsites.net^$all
 !+ NOT_OPTIMIZED
-||abcrt1-10.anthonyrobbie302rir3.workers.dev^$all
-!+ NOT_OPTIMIZED
 ||abdel.bdll-273312.pro^$all
 !+ NOT_OPTIMIZED
 ||abdrsd.github.io^$all
@@ -1282,8 +1264,6 @@
 ||absoluteprintgroup.com^$all
 !+ NOT_OPTIMIZED
 ||abstrakt-shop.art^$all
-!+ NOT_OPTIMIZED
-||abt3ert-6.burdetteskylar557onj2.workers.dev^$all
 !+ NOT_OPTIMIZED
 ||abuseid34096348945656878.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -1387,15 +1367,11 @@
 !+ NOT_OPTIMIZED
 ||account-device-register.com^$all
 !+ NOT_OPTIMIZED
-||account-fd7o.vercel.app^$all
-!+ NOT_OPTIMIZED
 ||account-lbpiaccess.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||account-lbpiaccess.web.app^$all
 !+ NOT_OPTIMIZED
 ||account-prime.com^$all
-!+ NOT_OPTIMIZED
-||account-pxo4.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||account-security-s-school.teachable.com^$all
 !+ NOT_OPTIMIZED
@@ -1437,8 +1413,6 @@
 !+ NOT_OPTIMIZED
 ||accueil-sites.webflow.io^$all
 !+ NOT_OPTIMIZED
-||ace-siv-biz-vor-len-sp18ct3.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||acessibilidadeempresa.kinghost.net^$all
 !+ NOT_OPTIMIZED
 ||acesso-bradescopj.site^$all
@@ -1459,8 +1433,6 @@
 !+ NOT_OPTIMIZED
 ||acessoaoportal.pt^$all
 !+ NOT_OPTIMIZED
-||acessobradescopj.com^$all
-!+ NOT_OPTIMIZED
 ||acessodigitalpj.site^$all
 !+ NOT_OPTIMIZED
 ||acessoibpj.digital^$all
@@ -1468,8 +1440,6 @@
 ||acessologinbradscopj.site^$all
 !+ NOT_OPTIMIZED
 ||acessopj.com^$all
-!+ NOT_OPTIMIZED
-||acessoprivadojuridico.digital^$all
 !+ NOT_OPTIMIZED
 ||acessoriado-portal-dtran-es.vercel.app^$all
 !+ NOT_OPTIMIZED
@@ -1593,8 +1563,6 @@
 !+ NOT_OPTIMIZED
 ||actvebnpapp.web.app^$all
 !+ NOT_OPTIMIZED
-||acur.me^$all
-!+ NOT_OPTIMIZED
 ||acustikaauditiva.com.br^$all
 !+ NOT_OPTIMIZED
 ||adadsadsad.pages.dev^$all
@@ -1629,15 +1597,11 @@
 !+ NOT_OPTIMIZED
 ||adisabebai.web.app^$all
 !+ NOT_OPTIMIZED
-||aditivosforte.com^$all
-!+ NOT_OPTIMIZED
 ||adkjcqkuz.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||adkjcqkuz.web.app^$all
 !+ NOT_OPTIMIZED
 ||admiinaa.weebly.com^$all
-!+ NOT_OPTIMIZED
-||admin-1792613641-1865.jimdosite.com^$all
 !+ NOT_OPTIMIZED
 ||admin-ad.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -1679,6 +1643,8 @@
 !+ NOT_OPTIMIZED
 ||admnistrator8docsfilesserviceinstant784huo7889s9sssusfffff.pages.dev^$all
 !+ NOT_OPTIMIZED
+||adobe-booking-documents.strictly-by-invitation.workers.dev^$all
+!+ NOT_OPTIMIZED
 ||adobe-knwrgjnwghnwhrkfnejwnfkje.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||adobe.professional-interviews.com^$all
@@ -1687,19 +1653,7 @@
 !+ NOT_OPTIMIZED
 ||adpunemploymentclaims.sharefile.com^$all
 !+ NOT_OPTIMIZED
-||ads-c3yv.vercel.app^$all
-!+ NOT_OPTIMIZED
-||ads-hfvm.vercel.app^$all
-!+ NOT_OPTIMIZED
-||ads-kcye.vercel.app^$all
-!+ NOT_OPTIMIZED
 ||ads-onair.invitation-global.com^$all
-!+ NOT_OPTIMIZED
-||ads-policy-warning-dashboard.pages.dev^$all
-!+ NOT_OPTIMIZED
-||ads-v19l.vercel.app^$all
-!+ NOT_OPTIMIZED
-||ads-y3xc.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||adsbusinessaccountcreditscoupon.com^$all
 !+ NOT_OPTIMIZED
@@ -1735,8 +1689,6 @@
 !+ NOT_OPTIMIZED
 ||aenterofexcellenc.com^$all
 !+ NOT_OPTIMIZED
-||aeqr3i-10.rheagerard691u9j2.workers.dev^$all
-!+ NOT_OPTIMIZED
 ||aerfsertgsrtgsrtghdfghdghd.framer.wiki^$all
 !+ NOT_OPTIMIZED
 ||aeroport-kinshasa.com^$all
@@ -1754,8 +1706,6 @@
 ||afcu-userid.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||afcu-userid.web.app^$all
-!+ NOT_OPTIMIZED
-||afd-mujin-prod-f5f0cwamevcwdycy.a03.azurefd.net^$all
 !+ NOT_OPTIMIZED
 ||afdekkenju.info^$all
 !+ NOT_OPTIMIZED
@@ -1859,15 +1809,13 @@
 !+ NOT_OPTIMIZED
 ||aide-a-proteger-vos-donnees-1.web.app^$all
 !+ NOT_OPTIMIZED
-||aided-defend-er73cno.pages.dev^$all
-!+ NOT_OPTIMIZED
-||aided-guide-dzhce6d.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||aiermu.com^$all
 !+ NOT_OPTIMIZED
 ||airbnb-1869ae.webflow.io^$all
 !+ NOT_OPTIMIZED
-||airbnb-clone-roan.vercel.app^$all
+||airbnb-clone-six-chi.vercel.app^$all
+!+ NOT_OPTIMIZED
+||airbnb-clone-tawny-ten.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||airdrop.tariprotocol.com^$all
 !+ NOT_OPTIMIZED
@@ -1944,8 +1892,6 @@
 ||albertovalenza.it^$all
 !+ NOT_OPTIMIZED
 ||albinjoby-iphone15pro.vercel.app^$all
-!+ NOT_OPTIMIZED
-||albumpipe.xyz^$all
 !+ NOT_OPTIMIZED
 ||alcantaradesign.pt^$all
 !+ NOT_OPTIMIZED
@@ -2027,8 +1973,6 @@
 !+ NOT_OPTIMIZED
 ||allegro-lokalnie.348239h.lol^$all
 !+ NOT_OPTIMIZED
-||allegro-lokalnie.349j8j67202.shop^$all
-!+ NOT_OPTIMIZED
 ||allegro-lokalnie.3940503498g4.shop^$all
 !+ NOT_OPTIMIZED
 ||allegro-lokalnie.4034713985634.shop^$all
@@ -2055,9 +1999,13 @@
 !+ NOT_OPTIMIZED
 ||allegro-lokalnie.liftfb8u.cfd^$all
 !+ NOT_OPTIMIZED
+||allegro-lokalnie.mol815.sbs^$all
+!+ NOT_OPTIMIZED
 ||allegro-lokalnie.ofert83481.shop^$all
 !+ NOT_OPTIMIZED
 ||allegro-lokalnie.oferta1758691.click^$all
+!+ NOT_OPTIMIZED
+||allegro-lokalnie.oneseekmonsoon.cfd^$all
 !+ NOT_OPTIMIZED
 ||allegro-lokalnie.oo00s9ds79.lat^$all
 !+ NOT_OPTIMIZED
@@ -2074,8 +2022,6 @@
 ||allegro-lokalnie.pl-904326.cfd^$all
 !+ NOT_OPTIMIZED
 ||allegro-lokalnie.pl-gj4tj.sbs^$all
-!+ NOT_OPTIMIZED
-||allegro-lokalnie.pl-oferta57423598.shop^$all
 !+ NOT_OPTIMIZED
 ||allegro-lokalnie.pl-ogioszenie59339231545.shop^$all
 !+ NOT_OPTIMIZED
@@ -2097,8 +2043,6 @@
 !+ NOT_OPTIMIZED
 ||allegro-lokalnie.semipearl4379.cfd^$all
 !+ NOT_OPTIMIZED
-||allegro-lokalnie.smaro12919287392.shop^$all
-!+ NOT_OPTIMIZED
 ||allegro-lokalnie.smart94392912.baby^$all
 !+ NOT_OPTIMIZED
 ||allegro-lokalnie.tightl.sbs^$all
@@ -2117,7 +2061,7 @@
 !+ NOT_OPTIMIZED
 ||allegro.03498g3.study^$all
 !+ NOT_OPTIMIZED
-||allegro.049lfm2s8rezerwacja.top^$all
+||allegro.0523988231-2.beer^$all
 !+ NOT_OPTIMIZED
 ||allegro.05819129.sbs^$all
 !+ NOT_OPTIMIZED
@@ -2125,7 +2069,7 @@
 !+ NOT_OPTIMIZED
 ||allegro.0ferta73618.top^$all
 !+ NOT_OPTIMIZED
-||allegro.10239h899.help^$all
+||allegro.0r92g-0392.beer^$all
 !+ NOT_OPTIMIZED
 ||allegro.12-1-h593g4.lol^$all
 !+ NOT_OPTIMIZED
@@ -2167,11 +2111,15 @@
 !+ NOT_OPTIMIZED
 ||allegro.302lrf9rezerwacja.top^$all
 !+ NOT_OPTIMIZED
+||allegro.30402010.sbs^$all
+!+ NOT_OPTIMIZED
 ||allegro.320029h8h8.forum^$all
 !+ NOT_OPTIMIZED
 ||allegro.3299g88g2909.pl^$all
 !+ NOT_OPTIMIZED
 ||allegro.354903tgiu34.shop^$all
+!+ NOT_OPTIMIZED
+||allegro.38128y9349182.qpon^$all
 !+ NOT_OPTIMIZED
 ||allegro.40023i-s.shop^$all
 !+ NOT_OPTIMIZED
@@ -2203,11 +2151,7 @@
 !+ NOT_OPTIMIZED
 ||allegro.6380423831130.cfd^$all
 !+ NOT_OPTIMIZED
-||allegro.6zq29sv30sj6vz12va7.cfd^$all
-!+ NOT_OPTIMIZED
 ||allegro.723467278234573.sbs^$all
-!+ NOT_OPTIMIZED
-||allegro.728012.pl^$all
 !+ NOT_OPTIMIZED
 ||allegro.73265428375733.sbs^$all
 !+ NOT_OPTIMIZED
@@ -2215,7 +2159,7 @@
 !+ NOT_OPTIMIZED
 ||allegro.73ox9w26ve8be6.click^$all
 !+ NOT_OPTIMIZED
-||allegro.78439.sbs^$all
+||allegro.783632689236238.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegro.7846325.lat^$all
 !+ NOT_OPTIMIZED
@@ -2229,13 +2173,11 @@
 !+ NOT_OPTIMIZED
 ||allegro.86235812123.com^$all
 !+ NOT_OPTIMIZED
-||allegro.8974235.lat^$all
-!+ NOT_OPTIMIZED
 ||allegro.8987645.lat^$all
 !+ NOT_OPTIMIZED
-||allegro.912301hg45of23.homes^$all
+||allegro.91201201294.help^$all
 !+ NOT_OPTIMIZED
-||allegro.912391293412.pl^$all
+||allegro.912301hg45of23.homes^$all
 !+ NOT_OPTIMIZED
 ||allegro.921-08g8.xyz^$all
 !+ NOT_OPTIMIZED
@@ -2309,8 +2251,6 @@
 !+ NOT_OPTIMIZED
 ||allegro.eofer234.sbs^$all
 !+ NOT_OPTIMIZED
-||allegro.eofert92345.cfd^$all
-!+ NOT_OPTIMIZED
 ||allegro.eofet623452.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegro.eofetta863.cfd^$all
@@ -2337,7 +2277,7 @@
 !+ NOT_OPTIMIZED
 ||allegro.innpozycja543412.sbs^$all
 !+ NOT_OPTIMIZED
-||allegro.iqprzedmiot31413413.sbs^$all
+||allegro.iop30239128.skin^$all
 !+ NOT_OPTIMIZED
 ||allegro.irp3192-g40.help^$all
 !+ NOT_OPTIMIZED
@@ -2352,6 +2292,8 @@
 ||allegro.kup23191290-12-129.pics^$all
 !+ NOT_OPTIMIZED
 ||allegro.kupterazz.icu^$all
+!+ NOT_OPTIMIZED
+||allegro.kuwp91291-2-129.click^$all
 !+ NOT_OPTIMIZED
 ||allegro.letnie-okazj343653180.sbs^$all
 !+ NOT_OPTIMIZED
@@ -2439,6 +2381,8 @@
 !+ NOT_OPTIMIZED
 ||allegro.oferta-4826.sbs^$all
 !+ NOT_OPTIMIZED
+||allegro.oferta-4902.sbs^$all
+!+ NOT_OPTIMIZED
 ||allegro.oferta-6285.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegro.oferta-7281.sbs^$all
@@ -2495,7 +2439,11 @@
 !+ NOT_OPTIMIZED
 ||allegro.ogoszenie-9583315.sbs^$all
 !+ NOT_OPTIMIZED
+||allegro.oplackoszyk.sbs^$all
+!+ NOT_OPTIMIZED
 ||allegro.oplata9120378523.sbs^$all
+!+ NOT_OPTIMIZED
+||allegro.opte2300129.buzz^$all
 !+ NOT_OPTIMIZED
 ||allegro.or812899h.pics^$all
 !+ NOT_OPTIMIZED
@@ -2522,8 +2470,6 @@
 ||allegro.pk-dostawa649307inpost.cyou^$all
 !+ NOT_OPTIMIZED
 ||allegro.pk-oferta83729.cyou^$all
-!+ NOT_OPTIMIZED
-||allegro.pk-transport72916.cyou^$all
 !+ NOT_OPTIMIZED
 ||allegro.pl-003849-oferta.click^$all
 !+ NOT_OPTIMIZED
@@ -2554,6 +2500,8 @@
 ||allegro.pl-83345.click^$all
 !+ NOT_OPTIMIZED
 ||allegro.pl-879523879.sbs^$all
+!+ NOT_OPTIMIZED
+||allegro.pl-89756111.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegro.pl-9123768oferta7586423.shop^$all
 !+ NOT_OPTIMIZED
@@ -2597,10 +2545,6 @@
 !+ NOT_OPTIMIZED
 ||allegro.pl-oferta72-xbox.cfd^$all
 !+ NOT_OPTIMIZED
-||allegro.pl-oferta756121.sbs^$all
-!+ NOT_OPTIMIZED
-||allegro.pl-oferta7831238712.top^$all
-!+ NOT_OPTIMIZED
 ||allegro.pl-oferta784301297.lat^$all
 !+ NOT_OPTIMIZED
 ||allegro.pl-oferta802389426.sbs^$all
@@ -2617,8 +2561,6 @@
 !+ NOT_OPTIMIZED
 ||allegro.pl-oferta90230982390.cfd^$all
 !+ NOT_OPTIMIZED
-||allegro.pl-oferta98434.shop^$all
-!+ NOT_OPTIMIZED
 ||allegro.pl-oferta9845654.shop^$all
 !+ NOT_OPTIMIZED
 ||allegro.pl-ogloszenie122012.shop^$all
@@ -2626,8 +2568,6 @@
 ||allegro.pl-ogloszenie3640514098.top^$all
 !+ NOT_OPTIMIZED
 ||allegro.pl-ogloszenie7461284839571.sbs^$all
-!+ NOT_OPTIMIZED
-||allegro.pl-ogloszezenie12481982.shop^$all
 !+ NOT_OPTIMIZED
 ||allegro.pl-ogloszezenie12489187.shop^$all
 !+ NOT_OPTIMIZED
@@ -2661,8 +2601,6 @@
 !+ NOT_OPTIMIZED
 ||allegro.pl145.sbs^$all
 !+ NOT_OPTIMIZED
-||allegro.pl2059.sbs^$all
-!+ NOT_OPTIMIZED
 ||allegro.plkupteraz.shop^$all
 !+ NOT_OPTIMIZED
 ||allegro.plkupteraz232713614.sbs^$all
@@ -2683,15 +2621,13 @@
 !+ NOT_OPTIMIZED
 ||allegro.pm-offera12812.top^$all
 !+ NOT_OPTIMIZED
-||allegro.pm-zamow73091paczke.cyou^$all
-!+ NOT_OPTIMIZED
-||allegro.po83920-3.lat^$all
-!+ NOT_OPTIMIZED
 ||allegro.poland-order.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegro.poland321.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegro.polandbuy-pl.sbs^$all
+!+ NOT_OPTIMIZED
+||allegro.postoffer2.top^$all
 !+ NOT_OPTIMIZED
 ||allegro.postoffers.top^$all
 !+ NOT_OPTIMIZED
@@ -2733,11 +2669,15 @@
 !+ NOT_OPTIMIZED
 ||allegro.rezerwacja785221.click^$all
 !+ NOT_OPTIMIZED
+||allegro.rezerwacja902778.click^$all
+!+ NOT_OPTIMIZED
 ||allegro.s912001389.click^$all
 !+ NOT_OPTIMIZED
 ||allegro.sa8829102.skin^$all
 !+ NOT_OPTIMIZED
 ||allegro.sdspds.sbs^$all
+!+ NOT_OPTIMIZED
+||allegro.sendunginfo.shop^$all
 !+ NOT_OPTIMIZED
 ||allegro.sg92438712.help^$all
 !+ NOT_OPTIMIZED
@@ -2745,11 +2685,17 @@
 !+ NOT_OPTIMIZED
 ||allegro.slsaadsss.top^$all
 !+ NOT_OPTIMIZED
+||allegro.smar012912-30.click^$all
+!+ NOT_OPTIMIZED
+||allegro.smar9210219812.click^$all
+!+ NOT_OPTIMIZED
 ||allegro.smar939201288.help^$all
 !+ NOT_OPTIMIZED
 ||allegro.smar96340203.lol^$all
 !+ NOT_OPTIMIZED
 ||allegro.smart-95752.cfd^$all
+!+ NOT_OPTIMIZED
+||allegro.smart-97482.cfd^$all
 !+ NOT_OPTIMIZED
 ||allegro.smart-ofert23887239.sbs^$all
 !+ NOT_OPTIMIZED
@@ -2773,17 +2719,19 @@
 !+ NOT_OPTIMIZED
 ||allegro.stockstar.sbs^$all
 !+ NOT_OPTIMIZED
+||allegro.stor9ew129121.buzz^$all
+!+ NOT_OPTIMIZED
 ||allegro.strawberryv2.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegro.swswsws.sbs^$all
-!+ NOT_OPTIMIZED
-||allegro.transakcja940491.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegro.transakcja9481821492231412.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegro.urfly.lat^$all
 !+ NOT_OPTIMIZED
 ||allegro.vkupteraz.top^$all
+!+ NOT_OPTIMIZED
+||allegro.weklk1289190201.homes^$all
 !+ NOT_OPTIMIZED
 ||allegro.wswss.top^$all
 !+ NOT_OPTIMIZED
@@ -2881,6 +2829,8 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.27593759030.cfd^$all
 !+ NOT_OPTIMIZED
+||allegrolokalnie.30402010.sbs^$all
+!+ NOT_OPTIMIZED
 ||allegrolokalnie.348239h.lol^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.366554th.top^$all
@@ -2903,13 +2853,15 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.5781852.lat^$all
 !+ NOT_OPTIMIZED
-||allegrolokalnie.58274.sbs^$all
-!+ NOT_OPTIMIZED
 ||allegrolokalnie.58295.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.58733.sbs^$all
 !+ NOT_OPTIMIZED
+||allegrolokalnie.5909f2s8rezerwacja.top^$all
+!+ NOT_OPTIMIZED
 ||allegrolokalnie.6161958.click^$all
+!+ NOT_OPTIMIZED
+||allegrolokalnie.621342.cfd^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.632656fa.top^$all
 !+ NOT_OPTIMIZED
@@ -2936,6 +2888,8 @@
 ||allegrolokalnie.757185151.click^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.7589022.lat^$all
+!+ NOT_OPTIMIZED
+||allegrolokalnie.783632689236238.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.78439.sbs^$all
 !+ NOT_OPTIMIZED
@@ -2978,6 +2932,8 @@
 ||allegrolokalnie.931831317221828222.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.akupteraz.shop^$all
+!+ NOT_OPTIMIZED
+||allegrolokalnie.all43860.top^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.allegrolokalnie.top^$all
 !+ NOT_OPTIMIZED
@@ -3051,8 +3007,6 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.dk-authenticator183659.cyou^$all
 !+ NOT_OPTIMIZED
-||allegrolokalnie.dk-oferta61519.sbs^$all
-!+ NOT_OPTIMIZED
 ||allegrolokalnie.dk-oferta729413.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.dk-oferta817413.sbs^$all
@@ -3062,8 +3016,6 @@
 ||allegrolokalnie.dk-oferta90451.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.dk-oferta9157.sbs^$all
-!+ NOT_OPTIMIZED
-||allegrolokalnie.dk-oferta94296.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.dk-transportujemy72695.cyou^$all
 !+ NOT_OPTIMIZED
@@ -3097,7 +3049,7 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.html-produkt34894389.top^$all
 !+ NOT_OPTIMIZED
-||allegrolokalnie.htmml.sbs^$all
+||allegrolokalnie.httls.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.httpsofficial-pl.sbs^$all
 !+ NOT_OPTIMIZED
@@ -3121,8 +3073,6 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.id-sn73m4s234.click^$all
 !+ NOT_OPTIMIZED
-||allegrolokalnie.id-tkgfhjg4jf8.rest^$all
-!+ NOT_OPTIMIZED
 ||allegrolokalnie.id19e73jd7e9djo39e7db.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.id3f27jsd7x23872393.sbs^$all
@@ -3136,6 +3086,8 @@
 ||allegrolokalnie.ikupteraz.shop^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.illpodkategoria832423.sbs^$all
+!+ NOT_OPTIMIZED
+||allegrolokalnie.imnn5214124.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.innpodoferta876543.sbs^$all
 !+ NOT_OPTIMIZED
@@ -3151,8 +3103,6 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.jesienne-okazje7295.shop^$all
 !+ NOT_OPTIMIZED
-||allegrolokalnie.jkupteraz.sbs^$all
-!+ NOT_OPTIMIZED
 ||allegrolokalnie.k389-391.lat^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.k40-302.lat^$all
@@ -3164,10 +3114,6 @@
 ||allegrolokalnie.kkupteraz.cfd^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.koszyk.sbs^$all
-!+ NOT_OPTIMIZED
-||allegrolokalnie.kup-aukcja02743.lol^$all
-!+ NOT_OPTIMIZED
-||allegrolokalnie.kup-aukcja2394.lol^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.kup-aukcje9273.lol^$all
 !+ NOT_OPTIMIZED
@@ -3190,8 +3136,6 @@
 ||allegrolokalnie.letnie-okazje1321392.shop^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.letnie-okazje2371392.shop^$all
-!+ NOT_OPTIMIZED
-||allegrolokalnie.letnie-okazje491831.shop^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.letnie-okazje8741298561.cyou^$all
 !+ NOT_OPTIMIZED
@@ -3245,13 +3189,9 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.lokalne-ogoszenie202946.sbs^$all
 !+ NOT_OPTIMIZED
-||allegrolokalnie.lokalne-ogoszenie2084854.sbs^$all
-!+ NOT_OPTIMIZED
 ||allegrolokalnie.lokalne-ogoszenie23038.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.lokalne215089047.cfd^$all
-!+ NOT_OPTIMIZED
-||allegrolokalnie.lokalnie-48120.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.lokalnie9087412.cfd^$all
 !+ NOT_OPTIMIZED
@@ -3351,6 +3291,10 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.oferta-4826.sbs^$all
 !+ NOT_OPTIMIZED
+||allegrolokalnie.oferta-4902.sbs^$all
+!+ NOT_OPTIMIZED
+||allegrolokalnie.oferta-4927.sbs^$all
+!+ NOT_OPTIMIZED
 ||allegrolokalnie.oferta-59530174.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.oferta-7281.sbs^$all
@@ -3362,8 +3306,6 @@
 ||allegrolokalnie.oferta-74523211.cfd^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.oferta-7485911.cfd^$all
-!+ NOT_OPTIMIZED
-||allegrolokalnie.oferta-8574155.cfd^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.oferta-9375834.cfd^$all
 !+ NOT_OPTIMIZED
@@ -3404,8 +3346,6 @@
 ||allegrolokalnie.oferta2284984024.cfd^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.oferta233823.cfd^$all
-!+ NOT_OPTIMIZED
-||allegrolokalnie.oferta2568902.top^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.oferta280zywn09.forum^$all
 !+ NOT_OPTIMIZED
@@ -3449,8 +3389,6 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.oferta757434.shop^$all
 !+ NOT_OPTIMIZED
-||allegrolokalnie.oferta77654.sbs^$all
-!+ NOT_OPTIMIZED
 ||allegrolokalnie.oferta858493024928.cfd^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.oferta892312.click^$all
@@ -3473,8 +3411,6 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.offeta213s.cyou^$all
 !+ NOT_OPTIMIZED
-||allegrolokalnie.ogloszeni301931.sbs^$all
-!+ NOT_OPTIMIZED
 ||allegrolokalnie.ogloszeni30294.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.ogloszenia24.sbs^$all
@@ -3487,8 +3423,6 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.ogloszenie1281201.sbs^$all
 !+ NOT_OPTIMIZED
-||allegrolokalnie.ogoszenie-7893462.sbs^$all
-!+ NOT_OPTIMIZED
 ||allegrolokalnie.ogoszenie-83201572.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.ogoszenie-8690384.sbs^$all
@@ -3500,6 +3434,8 @@
 ||allegrolokalnie.okazje43241156.shop^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.okazjee-429285.shop^$all
+!+ NOT_OPTIMIZED
+||allegrolokalnie.oplackoszyk.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.oplata9120378523.sbs^$all
 !+ NOT_OPTIMIZED
@@ -3527,8 +3463,6 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pi-id53677273.click^$all
 !+ NOT_OPTIMIZED
-||allegrolokalnie.pi-oferta059301.top^$all
-!+ NOT_OPTIMIZED
 ||allegrolokalnie.pi-oferta2378967856.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pi-oferta8704329826.sbs^$all
@@ -3541,13 +3475,7 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pi-off858715.lat^$all
 !+ NOT_OPTIMIZED
-||allegrolokalnie.pi-ogioszenie8932467815483.shop^$all
-!+ NOT_OPTIMIZED
-||allegrolokalnie.pi-ogioszenie943302.top^$all
-!+ NOT_OPTIMIZED
 ||allegrolokalnie.pi-udostepniona83745.lol^$all
-!+ NOT_OPTIMIZED
-||allegrolokalnie.pi-wynajem1829030.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pk-dostarcz69301xs.cyou^$all
 !+ NOT_OPTIMIZED
@@ -3559,15 +3487,19 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pk-ogolsenie72538.cyou^$all
 !+ NOT_OPTIMIZED
-||allegrolokalnie.pk-transport83746.top^$all
-!+ NOT_OPTIMIZED
 ||allegrolokalnie.pk18zna629.cyou^$all
+!+ NOT_OPTIMIZED
+||allegrolokalnie.pl-01726022365.icu^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-0ferta265432.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-0ferta541234.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-0ferta76523.sbs^$all
+!+ NOT_OPTIMIZED
+||allegrolokalnie.pl-10690337.icu^$all
+!+ NOT_OPTIMIZED
+||allegrolokalnie.pl-106935.icu^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-123458.lol^$all
 !+ NOT_OPTIMIZED
@@ -3639,6 +3571,8 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-88982577837828769872878.top^$all
 !+ NOT_OPTIMIZED
+||allegrolokalnie.pl-89756111.sbs^$all
+!+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-942114.cfd^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-943293.sbs^$all
@@ -3675,15 +3609,9 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-lokalnie92.shop^$all
 !+ NOT_OPTIMIZED
-||allegrolokalnie.pl-numerbiletu382138123.sbs^$all
-!+ NOT_OPTIMIZED
-||allegrolokalnie.pl-obf.sbs^$all
-!+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-of1cjalnie848284781.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-oferta-0731-3941-2931.sbs^$all
-!+ NOT_OPTIMIZED
-||allegrolokalnie.pl-oferta-1345-1803-1823-2793.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-oferta-7461-3819-3842.sbs^$all
 !+ NOT_OPTIMIZED
@@ -3747,15 +3675,11 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-oferta6641.cfd^$all
 !+ NOT_OPTIMIZED
-||allegrolokalnie.pl-oferta6645234444.cfd^$all
-!+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-oferta6664.cfd^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-oferta723106578.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-oferta732691879.cfd^$all
-!+ NOT_OPTIMIZED
-||allegrolokalnie.pl-oferta7358973.click^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-oferta746932876.cfd^$all
 !+ NOT_OPTIMIZED
@@ -3764,8 +3688,6 @@
 ||allegrolokalnie.pl-oferta749370.lol^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-oferta7584374xj4h43xfd.sbs^$all
-!+ NOT_OPTIMIZED
-||allegrolokalnie.pl-oferta7683588.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-oferta768457.lol^$all
 !+ NOT_OPTIMIZED
@@ -3795,8 +3717,6 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-oferta901872526.sbs^$all
 !+ NOT_OPTIMIZED
-||allegrolokalnie.pl-oferta9019630.icu^$all
-!+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-oferta90196601.icu^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-oferta90230982390.cfd^$all
@@ -3804,8 +3724,6 @@
 ||allegrolokalnie.pl-oferta939572.cfd^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-oferta961287365.cfd^$all
-!+ NOT_OPTIMIZED
-||allegrolokalnie.pl-oferta963287151.cfd^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-oferta983795.lol^$all
 !+ NOT_OPTIMIZED
@@ -3828,8 +3746,6 @@
 ||allegrolokalnie.pl-ogloszezenie91824.shop^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-ogloszezenle978142.shop^$all
-!+ NOT_OPTIMIZED
-||allegrolokalnie.pl-oqloszenie88567138288271.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl-oqloszenie9184192159126235125.sbs^$all
 !+ NOT_OPTIMIZED
@@ -3903,8 +3819,6 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl49850.cfd^$all
 !+ NOT_OPTIMIZED
-||allegrolokalnie.pl535363839oferta.sbs^$all
-!+ NOT_OPTIMIZED
 ||allegrolokalnie.pl5435sada.cfd^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl76819.top^$all
@@ -3917,11 +3831,7 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pl87219c928v780.rest^$all
 !+ NOT_OPTIMIZED
-||allegrolokalnie.pl876813c9976z6h.rest^$all
-!+ NOT_OPTIMIZED
 ||allegrolokalnie.pl88334.top^$all
-!+ NOT_OPTIMIZED
-||allegrolokalnie.pli.mom^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.plkupteraz.shop^$all
 !+ NOT_OPTIMIZED
@@ -3933,13 +3843,9 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.plls5ljjrltda71gjk.shop^$all
 !+ NOT_OPTIMIZED
-||allegrolokalnie.plogloszenia.cyou^$all
-!+ NOT_OPTIMIZED
 ||allegrolokalnie.pls3mfrmnfaj21xk.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.plszybkie-zakupy-aukcja230.top^$all
-!+ NOT_OPTIMIZED
-||allegrolokalnie.pm-auth78333i1.top^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.pm-dostawa83692.cyou^$all
 !+ NOT_OPTIMIZED
@@ -3957,7 +3863,11 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.postlot.cyou^$all
 !+ NOT_OPTIMIZED
+||allegrolokalnie.postoffer.click^$all
+!+ NOT_OPTIMIZED
 ||allegrolokalnie.postoffer.cyou^$all
+!+ NOT_OPTIMIZED
+||allegrolokalnie.postoffer2.top^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.postoffers.cfd^$all
 !+ NOT_OPTIMIZED
@@ -4001,7 +3911,7 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.rezerwacja2048.sbs^$all
 !+ NOT_OPTIMIZED
-||allegrolokalnie.rezerwacja2647.sbs^$all
+||allegrolokalnie.rezerwacja902778.click^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.rezerwacja93755.click^$all
 !+ NOT_OPTIMIZED
@@ -4019,13 +3929,13 @@
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.smart-95752.cfd^$all
 !+ NOT_OPTIMIZED
+||allegrolokalnie.smart-97482.cfd^$all
+!+ NOT_OPTIMIZED
 ||allegrolokalnie.smart-98432.cfd^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.smart-ofert23887239.sbs^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.smart-ofert93024.pl^$all
-!+ NOT_OPTIMIZED
-||allegrolokalnie.smart-oferta49321.lol^$all
 !+ NOT_OPTIMIZED
 ||allegrolokalnie.spalsjas.top^$all
 !+ NOT_OPTIMIZED
@@ -4207,13 +4117,13 @@
 !+ NOT_OPTIMIZED
 ||amusementfranchise.com^$all
 !+ NOT_OPTIMIZED
+||amvk1-9pp-8tkw-nmf1u-21-11-2026-aa.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||amxxxxxxvxx.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||amyadamsfan.com^$all
 !+ NOT_OPTIMIZED
 ||amycanterbury.com^$all
-!+ NOT_OPTIMIZED
-||amz-web.52ritao.cn^$all
 !+ NOT_OPTIMIZED
 ||amzaboprime001.pro^$all
 !+ NOT_OPTIMIZED
@@ -4286,6 +4196,8 @@
 ||anon3mpx.github.io^$all
 !+ NOT_OPTIMIZED
 ||anoste.rjvs5783067.pro^$all
+!+ NOT_OPTIMIZED
+||anotherlife.net.au^$all
 !+ NOT_OPTIMIZED
 ||anouarchargeur.github.io^$all
 !+ NOT_OPTIMIZED
@@ -4381,8 +4293,6 @@
 !+ NOT_OPTIMIZED
 ||api.crmgrow.com^$all
 !+ NOT_OPTIMIZED
-||api.egorealestate.com^$all
-!+ NOT_OPTIMIZED
 ||api.fooducate.com^$all
 !+ NOT_OPTIMIZED
 ||api.gelukkigewinnaars.nl^$all
@@ -4440,8 +4350,6 @@
 ||app-uusert88acept.start.page^$all
 !+ NOT_OPTIMIZED
 ||app-zahlungsdetails.com^$all
-!+ NOT_OPTIMIZED
-||app-zh-haixingtv.com^$all
 !+ NOT_OPTIMIZED
 ||app.antifraudportal.eu^$all
 !+ NOT_OPTIMIZED
@@ -4513,8 +4421,6 @@
 !+ NOT_OPTIMIZED
 ||app.resgatelivelopresente.com^$all
 !+ NOT_OPTIMIZED
-||app.resgatepresentelivelo.com^$all
-!+ NOT_OPTIMIZED
 ||app.resgatlivelx.click^$all
 !+ NOT_OPTIMIZED
 ||app.servicopontos.digital^$all
@@ -4553,8 +4459,6 @@
 !+ NOT_OPTIMIZED
 ||apple-devicefind.com^$all
 !+ NOT_OPTIMIZED
-||apple-duzdskbk.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||apple-fkcak.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||apple-icloud.azurewebsites.net^$all
@@ -4574,8 +4478,6 @@
 ||apple.absalomdonald.dpdns.org^$all
 !+ NOT_OPTIMIZED
 ||appledgerlive.framer.media^$all
-!+ NOT_OPTIMIZED
-||applemymusic.com^$all
 !+ NOT_OPTIMIZED
 ||applerecoverylogin.click^$all
 !+ NOT_OPTIMIZED
@@ -4608,12 +4510,6 @@
 ||appriverpasswordexp.web.app^$all
 !+ NOT_OPTIMIZED
 ||appropriate-peach-qqgcy0q6.edgeone.dev^$all
-!+ NOT_OPTIMIZED
-||approval-acclaim-80d0.s2450-690.workers.dev^$all
-!+ NOT_OPTIMIZED
-||approval-excellence-ab15.s2450-690.workers.dev^$all
-!+ NOT_OPTIMIZED
-||approval-recognition-0a53.s2450-690.workers.dev^$all
 !+ NOT_OPTIMIZED
 ||apps-cunfirm-ownear2023.start.page^$all
 !+ NOT_OPTIMIZED
@@ -4807,13 +4703,9 @@
 !+ NOT_OPTIMIZED
 ||assets.devdesenvolvimento.com.br^$all
 !+ NOT_OPTIMIZED
-||assimomos.firebaseapp.com^$all
-!+ NOT_OPTIMIZED
 ||assimomos.web.app^$all
 !+ NOT_OPTIMIZED
 ||assisorys.firebaseapp.com^$all
-!+ NOT_OPTIMIZED
-||assist-aided-7ox7drb.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||assist-personal.com^$all
 !+ NOT_OPTIMIZED
@@ -4827,8 +4719,6 @@
 !+ NOT_OPTIMIZED
 ||asterix-af2a5.web.app^$all
 !+ NOT_OPTIMIZED
-||asuremaladie-sante.com^$all
-!+ NOT_OPTIMIZED
 ||asvedole.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||asvedole.web.app^$all
@@ -4840,6 +4730,8 @@
 ||asygduneagri.web.app^$all
 !+ NOT_OPTIMIZED
 ||aszspw4xfux37c6op2.live^$all
+!+ NOT_OPTIMIZED
+||at-and-t-1.gitbook.io^$all
 !+ NOT_OPTIMIZED
 ||at-t-mail-update.pory.app^$all
 !+ NOT_OPTIMIZED
@@ -4955,6 +4847,8 @@
 !+ NOT_OPTIMIZED
 ||attachednotefile-log.myportfolio.com^$all
 !+ NOT_OPTIMIZED
+||attat88.weebly.com^$all
+!+ NOT_OPTIMIZED
 ||attblablufhnfg.boxmode.io^$all
 !+ NOT_OPTIMIZED
 ||attbusiness.typeform.com^$all
@@ -4976,8 +4870,6 @@
 ||attinc7362829.pory.app^$all
 !+ NOT_OPTIMIZED
 ||attjvdfjvdfvjsdfs.boxmode.io^$all
-!+ NOT_OPTIMIZED
-||attmailboxx.boxmode.io^$all
 !+ NOT_OPTIMIZED
 ||attmaildjjfkf.w3spaces.com^$all
 !+ NOT_OPTIMIZED
@@ -5026,8 +4918,6 @@
 ||attupdateinfools.boxmode.io^$all
 !+ NOT_OPTIMIZED
 ||attvoicemai-i.pory.app^$all
-!+ NOT_OPTIMIZED
-||attwebnetmail.boxmode.io^$all
 !+ NOT_OPTIMIZED
 ||attwebupdate.w3spaces.com^$all
 !+ NOT_OPTIMIZED
@@ -5104,8 +4994,6 @@
 ||auspost.customerserviceqh.com^$all
 !+ NOT_OPTIMIZED
 ||austinl33.github.io^$all
-!+ NOT_OPTIMIZED
-||autentval465.freepage.cc^$all
 !+ NOT_OPTIMIZED
 ||auth-att-net.weeblysite.com^$all
 !+ NOT_OPTIMIZED
@@ -5225,6 +5113,8 @@
 !+ NOT_OPTIMIZED
 ||auxiliogerencial.digital^$all
 !+ NOT_OPTIMIZED
+||avafj-57w-huqy-h8cts-28-09-2026-hh.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||availablevoicenote.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||avanimaan.com^$all
@@ -5289,8 +5179,6 @@
 !+ NOT_OPTIMIZED
 ||axrme.com^$all
 !+ NOT_OPTIMIZED
-||axs1viyyhc-25215650814-5sogyktzy3-12f0bzz17qpb.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||ayccacy93qie7xe.s3.us-east-1.amazonaws.com^$all
 !+ NOT_OPTIMIZED
 ||ayhe5u6s7tdyijyhrstdzbnyjeksrjet1rgtsryaethaetdf.teemill.com^$all
@@ -5343,19 +5231,15 @@
 !+ NOT_OPTIMIZED
 ||b640448bcb219b29.ylgame88.net^$all
 !+ NOT_OPTIMIZED
-||b6wrj-7r0-cn51-hxydd-26-09-2026-aa.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||b74o64.webwave.dev^$all
+!+ NOT_OPTIMIZED
+||b7n4w1v.pics^$all
 !+ NOT_OPTIMIZED
 ||b8376mghi5d.jp.larksuite.com^$all
 !+ NOT_OPTIMIZED
 ||b8439r.w3spaces.com^$all
 !+ NOT_OPTIMIZED
-||b88bh-8gp-jugh-xwupn-13-11-2026-aa.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||b9x5c2m.cyou^$all
-!+ NOT_OPTIMIZED
-||ba7yxx-j9vfma-gdj-erc-ixpp.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||baath.de^$all
 !+ NOT_OPTIMIZED
@@ -5381,10 +5265,6 @@
 !+ NOT_OPTIMIZED
 ||backblackfirday.com^$all
 !+ NOT_OPTIMIZED
-||backed-defend-cqb3qvx.pages.dev^$all
-!+ NOT_OPTIMIZED
-||backing-stimulate-bcw790p.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||backoffice.dhlthprivilege.com^$all
 !+ NOT_OPTIMIZED
 ||bacmicuenta.help^$all
@@ -5403,8 +5283,6 @@
 !+ NOT_OPTIMIZED
 ||bafkreibf6mx7li6y5bwb42cvyv5xyhfdbqah32wxmkfoatpjbgyuzmh4pu.ipfs.dweb.link^$all
 !+ NOT_OPTIMIZED
-||bafkreibv36fzacm5fiwswmcqflobyz72cwfauk4vt6h62ykofkj2yowtkm.ipfs.dweb.link^$all
-!+ NOT_OPTIMIZED
 ||bafkreic7572lnt6fesu67iooaoubzt4ydqeeg3lfekigs5mxlimi6lq574.ipfs.dweb.link^$all
 !+ NOT_OPTIMIZED
 ||bafkreicajjdnh5i4cm7uvvfed7umme526dlodwfq4epts72g2g3inwggge.ipfs.dweb.link^$all
@@ -5412,8 +5290,6 @@
 ||bafkreicf3ir3tswfpviab3yuy7kncbmzwo3zqn2ik3d4qzjo4j77bchnky.ipfs.dweb.link^$all
 !+ NOT_OPTIMIZED
 ||bafkreicf7u63fffew5buejmxwltgkvnsyqbnkbcrbrx2bfvw72j2hqy3gu.ipfs.dweb.link^$all
-!+ NOT_OPTIMIZED
-||bafkreicmnxcf5d56xe5k5qsqpvpsiya22lwkqra5g566qjzf45obbo23uq.ipfs.dweb.link^$all
 !+ NOT_OPTIMIZED
 ||bafkreicxin6eoncrmchqeupuuds3hev3uyiwsvhejbqtgwunclrk6cnr54.ipfs.dweb.link^$all
 !+ NOT_OPTIMIZED
@@ -5450,8 +5326,6 @@
 ||bafkreigmovrloj7elfuoow4a3forltr5lgerce3cisq7l5fccwugaks6ue.ipfs.dweb.link^$all
 !+ NOT_OPTIMIZED
 ||bafkreign7vgcjm3i4p35efuhf33zb4x7ovzltdeaioq6tepnc5arb63hlq.ipfs.dweb.link^$all
-!+ NOT_OPTIMIZED
-||bafkreigxhpgb6nlue65lvgr4kuqki67smzded5aatan7wh7lxyf7yehb2e.ipfs.dweb.link^$all
 !+ NOT_OPTIMIZED
 ||bafkreih4p4qf7dgayopcomi7aqhj7ejuaufdz5x37hbifj3cxoejdtdagq.ipfs.dweb.link^$all
 !+ NOT_OPTIMIZED
@@ -5725,8 +5599,6 @@
 !+ NOT_OPTIMIZED
 ||bernardo.direct461461.pro^$all
 !+ NOT_OPTIMIZED
-||bernardoelias.sb580x86z3f.pro^$all
-!+ NOT_OPTIMIZED
 ||berqumi-gld-lartemi-p3t9hk15.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||bertchou.com^$all
@@ -5756,8 +5628,6 @@
 ||besunapp.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||besunapp.web.app^$all
-!+ NOT_OPTIMIZED
-||bet-365-world.com^$all
 !+ NOT_OPTIMIZED
 ||beta-desktop-en.wixstudio.com^$all
 !+ NOT_OPTIMIZED
@@ -5907,8 +5777,6 @@
 !+ NOT_OPTIMIZED
 ||billtobox-b4acc.web.app^$all
 !+ NOT_OPTIMIZED
-||bima-ativasi-mobile.vercel.app^$all
-!+ NOT_OPTIMIZED
 ||bima-mobile-aktivasi-pemulihan.edgeone.app^$all
 !+ NOT_OPTIMIZED
 ||binancevcxq.firebaseapp.com^$all
@@ -5969,13 +5837,9 @@
 !+ NOT_OPTIMIZED
 ||bkdz27.webwave.dev^$all
 !+ NOT_OPTIMIZED
-||bkhhf-j2y-7t7y-r8d6u-26-09-2026-aa.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||bkyplumbing.myportfolio.com^$all
 !+ NOT_OPTIMIZED
 ||bla-ckfilogen.gitbook.io^$all
-!+ NOT_OPTIMIZED
-||black-friday-casasbahia.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||black-friday-previa.vercel.app^$all
 !+ NOT_OPTIMIZED
@@ -5984,6 +5848,8 @@
 ||blackberry-xdss-57ly.e2ghkywg.workers.dev^$all
 !+ NOT_OPTIMIZED
 ||blank-page-redirect-gvai.bolt.host^$all
+!+ NOT_OPTIMIZED
+||blank-webpage-4psmw8.publish.render.ai^$all
 !+ NOT_OPTIMIZED
 ||blanket-g2v1-oanq.kdug178k.workers.dev^$all
 !+ NOT_OPTIMIZED
@@ -6049,11 +5915,9 @@
 !+ NOT_OPTIMIZED
 ||bluckfillogin.gitbook.io^$all
 !+ NOT_OPTIMIZED
+||blue-badge-operations.vercel.app^$all
+!+ NOT_OPTIMIZED
 ||blue-badge-support-pi.vercel.app^$all
-!+ NOT_OPTIMIZED
-||blue-checkmark.pages.dev^$all
-!+ NOT_OPTIMIZED
-||blue-tick-center.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||bluebadge-status-update.vercel.app^$all
 !+ NOT_OPTIMIZED
@@ -6066,6 +5930,8 @@
 ||bly.to^$all
 !+ NOT_OPTIMIZED
 ||bm03.ru^$all
+!+ NOT_OPTIMIZED
+||bmbrjxj-6mhe2p2-fgngiin-91324679-znei4pxq69h.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||bmgb.zeabur.app^$all
 !+ NOT_OPTIMIZED
@@ -6101,13 +5967,13 @@
 !+ NOT_OPTIMIZED
 ||bnmperc.web.app^$all
 !+ NOT_OPTIMIZED
-||bnparibas-reactivation.bolt.host^$all
-!+ NOT_OPTIMIZED
 ||bnpbancoit.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||bnpbancoit.web.app^$all
 !+ NOT_OPTIMIZED
 ||bnruralsecurit.myportfolio.com^$all
+!+ NOT_OPTIMIZED
+||boa-online-us.onrender.com^$all
 !+ NOT_OPTIMIZED
 ||boa-user.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -6189,8 +6055,6 @@
 !+ NOT_OPTIMIZED
 ||bontemps.jour5783318.pro^$all
 !+ NOT_OPTIMIZED
-||bonus.shop-pontlivel.click^$all
-!+ NOT_OPTIMIZED
 ||bonusbossdomino99.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||bonusdigital.online^$all
@@ -6220,10 +6084,6 @@
 ||boost-coinbase-verify.web.app^$all
 !+ NOT_OPTIMIZED
 ||boostbyq.com^$all
-!+ NOT_OPTIMIZED
-||boosts-foster-60ssbjx.pages.dev^$all
-!+ NOT_OPTIMIZED
-||borangbate012.godaddysites.com^$all
 !+ NOT_OPTIMIZED
 ||borasurucukursu.com^$all
 !+ NOT_OPTIMIZED
@@ -6393,10 +6253,6 @@
 !+ NOT_OPTIMIZED
 ||bradesco.empresaseguranca.digital^$all
 !+ NOT_OPTIMIZED
-||bradesco.empresasegurancaonline.live^$all
-!+ NOT_OPTIMIZED
-||bradesco.especialistajuridico.digital^$all
-!+ NOT_OPTIMIZED
 ||bradesco.facilidadescliente.live^$all
 !+ NOT_OPTIMIZED
 ||bradesco.facilidadesempresa.click^$all
@@ -6414,8 +6270,6 @@
 ||bradesco.juridicochat.click^$all
 !+ NOT_OPTIMIZED
 ||bradesco.juridicopjrapido.digital^$all
-!+ NOT_OPTIMIZED
-||bradesco.liberacaoempresa.click^$all
 !+ NOT_OPTIMIZED
 ||bradesco.liberacaoempresa.digital^$all
 !+ NOT_OPTIMIZED
@@ -6438,8 +6292,6 @@
 ||bradesco.pjatualizacaoempresa.click^$all
 !+ NOT_OPTIMIZED
 ||bradesco.pjatualizacaoempresa.digital^$all
-!+ NOT_OPTIMIZED
-||bradesco.pjatualizacaoempresa.info^$all
 !+ NOT_OPTIMIZED
 ||bradesco.pjatualizacaosegura.click^$all
 !+ NOT_OPTIMIZED
@@ -6521,8 +6373,6 @@
 !+ NOT_OPTIMIZED
 ||bradesco.validarcomponente.click^$all
 !+ NOT_OPTIMIZED
-||bradesco.validarcomputador.site^$all
-!+ NOT_OPTIMIZED
 ||bradesco.verificacaonetpj.click^$all
 !+ NOT_OPTIMIZED
 ||bradescoatualizabrasil.com^$all
@@ -6534,8 +6384,6 @@
 ||bradescoempresa.urlx.online^$all
 !+ NOT_OPTIMIZED
 ||bradescoempresabanking.com^$all
-!+ NOT_OPTIMIZED
-||bradescoinvestimento.com^$all
 !+ NOT_OPTIMIZED
 ||bradesconetempresaspj.online^$all
 !+ NOT_OPTIMIZED
@@ -6637,6 +6485,8 @@
 !+ NOT_OPTIMIZED
 ||britishtelecommunicationbill.w3spaces.com^$all
 !+ NOT_OPTIMIZED
+||brittanbright.wpengine.com^$all
+!+ NOT_OPTIMIZED
 ||briuoqrakq.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||briuoqrakq.web.app^$all
@@ -6655,8 +6505,6 @@
 !+ NOT_OPTIMIZED
 ||bronxgardenofedenhotsauce.godaddysites.com^$all
 !+ NOT_OPTIMIZED
-||bronzewindow.live^$all
-!+ NOT_OPTIMIZED
 ||brotherequinox.com^$all
 !+ NOT_OPTIMIZED
 ||brounicaro.firebaseapp.com^$all
@@ -6673,6 +6521,8 @@
 !+ NOT_OPTIMIZED
 ||brskiztnr.web.app^$all
 !+ NOT_OPTIMIZED
+||brt-acn.eu.cc^$all
+!+ NOT_OPTIMIZED
 ||brt-asc.eu.cc^$all
 !+ NOT_OPTIMIZED
 ||brt-ase.eu.cc^$all
@@ -6680,8 +6530,6 @@
 ||brt-asi.eu.cc^$all
 !+ NOT_OPTIMIZED
 ||brt-asn.eu.cc^$all
-!+ NOT_OPTIMIZED
-||brt-aso.eu.cc^$all
 !+ NOT_OPTIMIZED
 ||brt-asr.eu.cc^$all
 !+ NOT_OPTIMIZED
@@ -6692,6 +6540,14 @@
 ||brt-asv.eu.cc^$all
 !+ NOT_OPTIMIZED
 ||brt-asx.eu.cc^$all
+!+ NOT_OPTIMIZED
+||brt-avn.eu.cc^$all
+!+ NOT_OPTIMIZED
+||brt-axn.eu.cc^$all
+!+ NOT_OPTIMIZED
+||brt-azn.eu.cc^$all
+!+ NOT_OPTIMIZED
+||brt-cdn.eu.cc^$all
 !+ NOT_OPTIMIZED
 ||brt-ea.eu.cc^$all
 !+ NOT_OPTIMIZED
@@ -6711,7 +6567,35 @@
 !+ NOT_OPTIMIZED
 ||brt-ez.eu.cc^$all
 !+ NOT_OPTIMIZED
+||brt-ha.eu.cc^$all
+!+ NOT_OPTIMIZED
+||brt-hb.eu.cc^$all
+!+ NOT_OPTIMIZED
+||brt-hg.eu.cc^$all
+!+ NOT_OPTIMIZED
 ||brt-hi.eu.cc^$all
+!+ NOT_OPTIMIZED
+||brt-hl.eu.cc^$all
+!+ NOT_OPTIMIZED
+||brt-hm.eu.cc^$all
+!+ NOT_OPTIMIZED
+||brt-hn.eu.cc^$all
+!+ NOT_OPTIMIZED
+||brt-hr.eu.cc^$all
+!+ NOT_OPTIMIZED
+||brt-hs.eu.cc^$all
+!+ NOT_OPTIMIZED
+||brt-ht.eu.cc^$all
+!+ NOT_OPTIMIZED
+||brt-hu.eu.cc^$all
+!+ NOT_OPTIMIZED
+||brt-hv.eu.cc^$all
+!+ NOT_OPTIMIZED
+||brt-hw.eu.cc^$all
+!+ NOT_OPTIMIZED
+||brt-hx.eu.cc^$all
+!+ NOT_OPTIMIZED
+||brt-hz.eu.cc^$all
 !+ NOT_OPTIMIZED
 ||brt-it.top^$all
 !+ NOT_OPTIMIZED
@@ -6736,6 +6620,8 @@
 ||brt-ol.eu.cc^$all
 !+ NOT_OPTIMIZED
 ||brt-om.eu.cc^$all
+!+ NOT_OPTIMIZED
+||brt-ops.eu.cc^$all
 !+ NOT_OPTIMIZED
 ||brt-os.eu.cc^$all
 !+ NOT_OPTIMIZED
@@ -6771,8 +6657,6 @@
 !+ NOT_OPTIMIZED
 ||brt-rz.eu.cc^$all
 !+ NOT_OPTIMIZED
-||brt-to.eu.cc^$all
-!+ NOT_OPTIMIZED
 ||brt-tracking.icu^$all
 !+ NOT_OPTIMIZED
 ||brt-tx.eu.cc^$all
@@ -6804,8 +6688,6 @@
 ||brt-we.eu.cc^$all
 !+ NOT_OPTIMIZED
 ||brt-wi.eu.cc^$all
-!+ NOT_OPTIMIZED
-||brt-wo.eu.cc^$all
 !+ NOT_OPTIMIZED
 ||brt-ws.eu.cc^$all
 !+ NOT_OPTIMIZED
@@ -6860,8 +6742,6 @@
 ||brt.uzznou.help^$all
 !+ NOT_OPTIMIZED
 ||brtilt.cfd^$all
-!+ NOT_OPTIMIZED
-||brtivz.click^$all
 !+ NOT_OPTIMIZED
 ||brtnudeisoliso.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -7073,6 +6953,8 @@
 !+ NOT_OPTIMIZED
 ||buaply.eu.cc^$all
 !+ NOT_OPTIMIZED
+||budgetbondcleans.com.au^$all
+!+ NOT_OPTIMIZED
 ||buerkledirekt.de^$all
 !+ NOT_OPTIMIZED
 ||buffaloinc.weebly.com^$all
@@ -7103,7 +6985,13 @@
 !+ NOT_OPTIMIZED
 ||burdine-anderson.com.bitqprepare.xyz^$all
 !+ NOT_OPTIMIZED
+||burfazi-mpt-qelvuro-p8d5ka91.pages.dev^$all
+!+ NOT_OPTIMIZED
+||burfeni-mpt-zavqaro-h8d4ka57.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||burlievmaritamajaya.com^$all
+!+ NOT_OPTIMIZED
+||burzelo-mpt-fanquri-p6d9ka834.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||busanopen.org^$all
 !+ NOT_OPTIMIZED
@@ -7209,6 +7097,8 @@
 !+ NOT_OPTIMIZED
 ||bzilcoese.web.app^$all
 !+ NOT_OPTIMIZED
+||bzkdjgz0w1iv-125460890570-ofc6dcsx20-xdmmapvetz-86724973.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||bzkvsjes.info^$all
 !+ NOT_OPTIMIZED
 ||bzmufhqtybi.firebaseapp.com^$all
@@ -7235,8 +7125,6 @@
 !+ NOT_OPTIMIZED
 ||c3y3jw.webwave.dev^$all
 !+ NOT_OPTIMIZED
-||c4n8x2q-05731-v9m6.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||c6rfdyuxsijmk.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||c6rfdyuxsijmk.web.app^$all
@@ -7257,8 +7145,6 @@
 !+ NOT_OPTIMIZED
 ||ca.govwwer.autos^$all
 !+ NOT_OPTIMIZED
-||ca.zdfbjml.cyou^$all
-!+ NOT_OPTIMIZED
 ||ca24148.tw1.ru^$all
 !+ NOT_OPTIMIZED
 ||ca48122.tw1.ru^$all
@@ -7278,8 +7164,6 @@
 ||cabin-queue.web.app^$all
 !+ NOT_OPTIMIZED
 ||cache.nebula.phx3.secureserver.net^$all
-!+ NOT_OPTIMIZED
-||cachedpage-jp.com^$all
 !+ NOT_OPTIMIZED
 ||cachedview.com^$all
 !+ NOT_OPTIMIZED
@@ -7711,6 +7595,8 @@
 !+ NOT_OPTIMIZED
 ||ccpinntermediacontrolpaneloclienttypemm.weebly.com^$all
 !+ NOT_OPTIMIZED
+||ccs-h29s.vercel.app^$all
+!+ NOT_OPTIMIZED
 ||cctop.cl^$all
 !+ NOT_OPTIMIZED
 ||cd-platmorm.web.app^$all
@@ -7737,8 +7623,6 @@
 !+ NOT_OPTIMIZED
 ||cdilsckoxfenly.web.app^$all
 !+ NOT_OPTIMIZED
-||cdiscount.tech^$all
-!+ NOT_OPTIMIZED
 ||cdmcostruzioni.com^$all
 !+ NOT_OPTIMIZED
 ||cdn.choicely.com^$all
@@ -7756,6 +7640,8 @@
 ||ce7169.craftum.io^$all
 !+ NOT_OPTIMIZED
 ||ce719408.tw1.ru^$all
+!+ NOT_OPTIMIZED
+||ceastier43-bloxiej-9283jinnyahe.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||cebjiankb10.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -7839,6 +7725,8 @@
 !+ NOT_OPTIMIZED
 ||centerpolicy-helps.pages.dev^$all
 !+ NOT_OPTIMIZED
+||centperm.wasmer.app^$all
+!+ NOT_OPTIMIZED
 ||central-servicos.paginas.email^$all
 !+ NOT_OPTIMIZED
 ||centralcitybankonline.com^$all
@@ -7887,6 +7775,8 @@
 !+ NOT_OPTIMIZED
 ||certisogn.web.app^$all
 !+ NOT_OPTIMIZED
+||certoup.sbs^$all
+!+ NOT_OPTIMIZED
 ||cerzretzcerztceerzttrdford-8173.twil.io^$all
 !+ NOT_OPTIMIZED
 ||cetma.it^$all
@@ -7907,8 +7797,6 @@
 !+ NOT_OPTIMIZED
 ||ch5-wanmeiworld.com^$all
 !+ NOT_OPTIMIZED
-||chahinekallouch30-bot.github.io^$all
-!+ NOT_OPTIMIZED
 ||chainvista.webflow.io^$all
 !+ NOT_OPTIMIZED
 ||chalkerabeat.web.app^$all
@@ -7919,9 +7807,9 @@
 !+ NOT_OPTIMIZED
 ||chambersbnk.weebly.com^$all
 !+ NOT_OPTIMIZED
-||changaosports.com^$all
+||chanbomaydi-63746.vercel.app^$all
 !+ NOT_OPTIMIZED
-||changellywalliths-cdn.webflow.io^$all
+||changaosports.com^$all
 !+ NOT_OPTIMIZED
 ||changement-e-carte.com^$all
 !+ NOT_OPTIMIZED
@@ -8006,8 +7894,6 @@
 ||checumat.web.app^$all
 !+ NOT_OPTIMIZED
 ||cheiseagrotton.company^$all
-!+ NOT_OPTIMIZED
-||cheqinnet.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||cheriechefhereyfher.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -8173,6 +8059,8 @@
 !+ NOT_OPTIMIZED
 ||clarokendari.com^$all
 !+ NOT_OPTIMIZED
+||clean-card-hub.lovable.app^$all
+!+ NOT_OPTIMIZED
 ||cleanrashblockchain--five-nine.repl.co^$all
 !+ NOT_OPTIMIZED
 ||clears-step-reporteds2023.start.page^$all
@@ -8200,8 +8088,6 @@
 ||clickbank-pro.web.app^$all
 !+ NOT_OPTIMIZED
 ||client-essais-primes.com^$all
-!+ NOT_OPTIMIZED
-||clientepjbra.com^$all
 !+ NOT_OPTIMIZED
 ||clientes-banamex.webcindario.com^$all
 !+ NOT_OPTIMIZED
@@ -8317,8 +8203,6 @@
 !+ NOT_OPTIMIZED
 ||cnlin0-apgfcu-1uux-aspx.weebly.com^$all
 !+ NOT_OPTIMIZED
-||cnsistemingreso.z1.web.core.windows.net^$all
-!+ NOT_OPTIMIZED
 ||cntrolsegitybank.webcindario.com^$all
 !+ NOT_OPTIMIZED
 ||cnxu.sumtotal.host^$all
@@ -8366,8 +8250,6 @@
 ||coenzbaasez-prolgenc.godaddysites.com^$all
 !+ NOT_OPTIMIZED
 ||cognateglobal.com^$all
-!+ NOT_OPTIMIZED
-||coinaccount.ccwu.cc^$all
 !+ NOT_OPTIMIZED
 ||coinbase-connetct.vercel.app^$all
 !+ NOT_OPTIMIZED
@@ -8423,6 +8305,10 @@
 !+ NOT_OPTIMIZED
 ||com-exodus-wallet.wasmer.app^$all
 !+ NOT_OPTIMIZED
+||com-maxis.my.id^$all
+!+ NOT_OPTIMIZED
+||com-maxis.web.id^$all
+!+ NOT_OPTIMIZED
 ||com-vmore-8687960070.imagelinetech.com^$all
 !+ NOT_OPTIMIZED
 ||comandnmoro.firebaseapp.com^$all
@@ -8436,6 +8322,8 @@
 ||comcast-3-2.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||comcast-3.vercel.app^$all
+!+ NOT_OPTIMIZED
+||comcast-myxfinity-payments.165-154-235-118.cpanel.site^$all
 !+ NOT_OPTIMIZED
 ||comcast-xi.vercel.app^$all
 !+ NOT_OPTIMIZED
@@ -8637,6 +8525,8 @@
 !+ NOT_OPTIMIZED
 ||connection-being-fixed-now.web.app^$all
 !+ NOT_OPTIMIZED
+||connectiononus.com^$all
+!+ NOT_OPTIMIZED
 ||connectmetodapps.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||connectmetodapps.web.app^$all
@@ -8664,8 +8554,6 @@
 ||consejo-superior-esic.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||consent.clarosgvas.mobicare.com.br^$all
-!+ NOT_OPTIMIZED
-||consent.orange.fr^$all
 !+ NOT_OPTIMIZED
 ||conservationphotographynamibia.com^$all
 !+ NOT_OPTIMIZED
@@ -8785,8 +8673,6 @@
 !+ NOT_OPTIMIZED
 ||conversation-hotels-cloudbeds.bolt.host^$all
 !+ NOT_OPTIMIZED
-||conversion-scotiabank.vercel.app^$all
-!+ NOT_OPTIMIZED
 ||convertinchtocm.com^$all
 !+ NOT_OPTIMIZED
 ||convex-porcupine-739838.framer.app^$all
@@ -8814,8 +8700,6 @@
 ||corpmail.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||corre0web.weebly.com^$all
-!+ NOT_OPTIMIZED
-||correction-review-f66c.s2497.workers.dev^$all
 !+ NOT_OPTIMIZED
 ||correioptt-pt-pro.sap0portal.workers.dev^$all
 !+ NOT_OPTIMIZED
@@ -9001,34 +8885,6 @@
 !+ NOT_OPTIMIZED
 ||cred-supersim.vercel.app^$all
 !+ NOT_OPTIMIZED
-||credential-anchor-207e.s3339.workers.dev^$all
-!+ NOT_OPTIMIZED
-||credential-authenticity-ee77.s3340.workers.dev^$all
-!+ NOT_OPTIMIZED
-||credential-bastion-a67b.s3339.workers.dev^$all
-!+ NOT_OPTIMIZED
-||credential-compass-fa51.s3339.workers.dev^$all
-!+ NOT_OPTIMIZED
-||credential-excellence-9125.s3340.workers.dev^$all
-!+ NOT_OPTIMIZED
-||credential-hallmark-9d6c.s3339.workers.dev^$all
-!+ NOT_OPTIMIZED
-||credential-hallmark-ce30.s2444.workers.dev^$all
-!+ NOT_OPTIMIZED
-||credential-keystone-8a01.s3339.workers.dev^$all
-!+ NOT_OPTIMIZED
-||credential-keystone-a89f.s2444.workers.dev^$all
-!+ NOT_OPTIMIZED
-||credential-nexus-4b39.s3339.workers.dev^$all
-!+ NOT_OPTIMIZED
-||credential-sentinel-ca9e.s3339.workers.dev^$all
-!+ NOT_OPTIMIZED
-||credential-signet-3bf6.s3339.workers.dev^$all
-!+ NOT_OPTIMIZED
-||credential-signet-d290.s2444.workers.dev^$all
-!+ NOT_OPTIMIZED
-||credential-vault-edff.s3339.workers.dev^$all
-!+ NOT_OPTIMIZED
 ||credi-enline87.infinityfreeapp.com^$all
 !+ NOT_OPTIMIZED
 ||credi-miles-ecuador.lovable.app^$all
@@ -9097,6 +8953,8 @@
 !+ NOT_OPTIMIZED
 ||creditopichincha2026.lovable.app^$all
 !+ NOT_OPTIMIZED
+||creditos-bancoamazonas.vercel.app^$all
+!+ NOT_OPTIMIZED
 ||creditos-para-crecer2026.lovable.app^$all
 !+ NOT_OPTIMIZED
 ||creditos-pichincha-miles--pichincmiles.replit.app^$all
@@ -9118,8 +8976,6 @@
 ||crlzaq.webwave.dev^$all
 !+ NOT_OPTIMIZED
 ||crm.layton.ru^$all
-!+ NOT_OPTIMIZED
-||crmibvn.org^$all
 !+ NOT_OPTIMIZED
 ||crmoutlec.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -9163,8 +9019,6 @@
 !+ NOT_OPTIMIZED
 ||crystallotushotel.com^$all
 !+ NOT_OPTIMIZED
-||cs-relax.eu.cc^$all
-!+ NOT_OPTIMIZED
 ||cs.esportvotes.com^$all
 !+ NOT_OPTIMIZED
 ||cs491-backend-2026.firebaseapp.com^$all
@@ -9189,8 +9043,6 @@
 !+ NOT_OPTIMIZED
 ||csvhwubije.web.app^$all
 !+ NOT_OPTIMIZED
-||ct07x-5pg-pawm-ojzg5-05-11-2026-aa.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||ctbncper1790920666677.0480074.misitiohostgator.com^$all
 !+ NOT_OPTIMIZED
 ||cterri.firebaseapp.com^$all
@@ -9206,10 +9058,6 @@
 ||ctr45-mttbb66.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||ctr45-mttbb66.web.app^$all
-!+ NOT_OPTIMIZED
-||ctsorrento.com.ar^$all
-!+ NOT_OPTIMIZED
-||cttbanoco.sviluppo.host^$all
 !+ NOT_OPTIMIZED
 ||cttptpacote.lowhost.ru^$all
 !+ NOT_OPTIMIZED
@@ -9247,13 +9095,9 @@
 !+ NOT_OPTIMIZED
 ||currentlyatt551.weebly.com^$all
 !+ NOT_OPTIMIZED
-||currentlyattyahoocom.boxmode.io^$all
-!+ NOT_OPTIMIZED
 ||cursos-zensara.com^$all
 !+ NOT_OPTIMIZED
 ||curtismscaparrotti03.mfs.gg^$all
-!+ NOT_OPTIMIZED
-||cuscatlantdd24.webcindario.com^$all
 !+ NOT_OPTIMIZED
 ||custertell.weebly.com^$all
 !+ NOT_OPTIMIZED
@@ -9272,6 +9116,8 @@
 ||customer-p.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||customer-p.web.app^$all
+!+ NOT_OPTIMIZED
+||customer-sp-hernandespule.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||customercaretslbellnetstatement.weebly.com^$all
 !+ NOT_OPTIMIZED
@@ -9385,6 +9231,8 @@
 !+ NOT_OPTIMIZED
 ||d4r8wk.lat^$all
 !+ NOT_OPTIMIZED
+||d4w7k3m.pics^$all
+!+ NOT_OPTIMIZED
 ||d582z504.na1.hubspotlinks.com^$all
 !+ NOT_OPTIMIZED
 ||d601f72e.livelytimes.net^$all
@@ -9392,8 +9240,6 @@
 ||d78cumentspdfviewer98eonline98pdfhgrteee564gyy67j9.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||d9gff8hbb.cc.rs6.net^$all
-!+ NOT_OPTIMIZED
-||d9kx6-xtu-94cc-m9kcf-26-09-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||daaeckcdr.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -9453,8 +9299,6 @@
 !+ NOT_OPTIMIZED
 ||dapp-walletnd.web.app^$all
 !+ NOT_OPTIMIZED
-||dappmainnet-bjr.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||dapps-assets-protocol.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||dapps-assets-protocol.web.app^$all
@@ -9471,13 +9315,13 @@
 !+ NOT_OPTIMIZED
 ||dappswalletsnode.web.app^$all
 !+ NOT_OPTIMIZED
-||daqzelo-mpt-qunfari-p7d4ka82.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||dardsaaz.com^$all
 !+ NOT_OPTIMIZED
 ||darkgreysharpautocad--five-nine.repl.co^$all
 !+ NOT_OPTIMIZED
 ||darrawli22940d.myportfolio.com^$all
+!+ NOT_OPTIMIZED
+||darreiruye.channel^$all
 !+ NOT_OPTIMIZED
 ||darrellrussell.net^$all
 !+ NOT_OPTIMIZED
@@ -9502,8 +9346,6 @@
 ||dasowio.wixstudio.com^$all
 !+ NOT_OPTIMIZED
 ||data-6215.formaloo.co^$all
-!+ NOT_OPTIMIZED
-||data-nine-azure.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||data-volfed.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -9537,7 +9379,7 @@
 !+ NOT_OPTIMIZED
 ||davisroberto480.activehosted.com^$all
 !+ NOT_OPTIMIZED
-||davqelo-mpt-vunfari-r8d7ka42.pages.dev^$all
+||davkelo-rulzavi-vemvaro.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||dayspringadmissions.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -9663,8 +9505,6 @@
 !+ NOT_OPTIMIZED
 ||deepp--bssniiees--674838.start.page^$all
 !+ NOT_OPTIMIZED
-||defend-advise-sx50965.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||defi-guardian.com^$all
 !+ NOT_OPTIMIZED
 ||defiantpreciousdriver--five-nine.repl.co^$all
@@ -9746,20 +9586,6 @@
 ||demo3.cloudwp.dev^$all
 !+ NOT_OPTIMIZED
 ||demo3.playgrounds.cloud^$all
-!+ NOT_OPTIMIZED
-||demonstrate-accuracy-ef70.s3342.workers.dev^$all
-!+ NOT_OPTIMIZED
-||demonstrate-acumen-c5cd.s3342.workers.dev^$all
-!+ NOT_OPTIMIZED
-||demonstrate-dedication-4c41.s3343.workers.dev^$all
-!+ NOT_OPTIMIZED
-||demonstrate-initiative-9d36.s3343.workers.dev^$all
-!+ NOT_OPTIMIZED
-||demonstrate-leadership-6d4d.s3343.workers.dev^$all
-!+ NOT_OPTIMIZED
-||demonstrate-proficiency-fa35.s3342.workers.dev^$all
-!+ NOT_OPTIMIZED
-||demonstrate-strength-62b7.s3343.workers.dev^$all
 !+ NOT_OPTIMIZED
 ||demotrans.com.bd^$all
 !+ NOT_OPTIMIZED
@@ -10019,6 +9845,8 @@
 !+ NOT_OPTIMIZED
 ||dienstleistung.phototan-commerz.com^$all
 !+ NOT_OPTIMIZED
+||dierdre45-capital-us.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||dietzens.de^$all
 !+ NOT_OPTIMIZED
 ||dieyw83levyc2.cloudfront.net^$all
@@ -10168,8 +9996,6 @@
 ||dndair.com^$all
 !+ NOT_OPTIMIZED
 ||dnlaxvh.eu.cc^$all
-!+ NOT_OPTIMIZED
-||dnlpixz.eu.cc^$all
 !+ NOT_OPTIMIZED
 ||dns86.weebly.com^$all
 !+ NOT_OPTIMIZED
@@ -10347,8 +10173,6 @@
 !+ NOT_OPTIMIZED
 ||domappcheckomeg32.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
-||domappcheckomeg32.web.app^$all
-!+ NOT_OPTIMIZED
 ||domappcheckomeg33.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||domappcheckomeg34.firebaseapp.com^$all
@@ -10360,8 +10184,6 @@
 ||domappcheckomeg7.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||domappcheckomeg7.web.app^$all
-!+ NOT_OPTIMIZED
-||domappcheckomeg8.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||domappcheckomeg8.web.app^$all
 !+ NOT_OPTIMIZED
@@ -10393,7 +10215,11 @@
 !+ NOT_OPTIMIZED
 ||dorlznjaklah.teachable.com^$all
 !+ NOT_OPTIMIZED
+||dormuko-varkzuni-kazlori.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||doslanc.iceiy.com^$all
+!+ NOT_OPTIMIZED
+||dosttawka.lat^$all
 !+ NOT_OPTIMIZED
 ||dotnotblock-pfwzl61nwt.edgeone.app^$all
 !+ NOT_OPTIMIZED
@@ -10426,8 +10252,6 @@
 ||dpdlocahd.cyou^$all
 !+ NOT_OPTIMIZED
 ||dpdlocahi.shop^$all
-!+ NOT_OPTIMIZED
-||dpdlocakg.cyou^$all
 !+ NOT_OPTIMIZED
 ||dpdlocakqa.shop^$all
 !+ NOT_OPTIMIZED
@@ -10559,11 +10383,17 @@
 !+ NOT_OPTIMIZED
 ||dszguljkjhzrjkjvkchxghkjhjkjz.teemill.com^$all
 !+ NOT_OPTIMIZED
+||dt7pv-hgw-shbw-2x4tq-11-10-2026-aa.pages.dev^$all
+!+ NOT_OPTIMIZED
+||dt87658.com^$all
+!+ NOT_OPTIMIZED
 ||dtetteinne.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||dtfstr-74056.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||dtfstr-74056.web.app^$all
+!+ NOT_OPTIMIZED
+||dtoneycpa.com^$all
 !+ NOT_OPTIMIZED
 ||dtplkvixf.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -10656,6 +10486,8 @@
 ||e.zonka.co^$all
 !+ NOT_OPTIMIZED
 ||e1e6e4c7.e1e1de714f370d6f275a8fde.workers.dev^$all
+!+ NOT_OPTIMIZED
+||e1gsryp5-jykjbtmcauo-922970319-9t6ufjea.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||e1phy.asia^$all
 !+ NOT_OPTIMIZED
@@ -11005,6 +10837,8 @@
 !+ NOT_OPTIMIZED
 ||ehthtjzvd.web.app^$all
 !+ NOT_OPTIMIZED
+||ehyun30-a11y.github.io^$all
+!+ NOT_OPTIMIZED
 ||eiffagebtp.com^$all
 !+ NOT_OPTIMIZED
 ||eipc.ca-bretagne.oktave.co^$all
@@ -11012,6 +10846,8 @@
 ||eircomwebs.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||eitvjpnah-23c2.s3.eu-west-1.amazonaws.com^$all
+!+ NOT_OPTIMIZED
+||ejgevviw-933691670-995681820553-g8o71d0mpz1.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||ejusdemfarin.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -11171,8 +11007,6 @@
 !+ NOT_OPTIMIZED
 ||employerssupport.planso.de^$all
 !+ NOT_OPTIMIZED
-||empower-boosts-db8anmw.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||empower.gr^$all
 !+ NOT_OPTIMIZED
 ||empoweraa.one^$all
@@ -11223,11 +11057,11 @@
 !+ NOT_OPTIMIZED
 ||en-us-exodus-en.pages.dev^$all
 !+ NOT_OPTIMIZED
+||en-us-ledge-download.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||en.schlosshotel-zdikov.de^$all
 !+ NOT_OPTIMIZED
 ||en_us-official.teachable.com^$all
-!+ NOT_OPTIMIZED
-||enable-endorse-j2k5l8.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||enacip.edu.pe^$all
 !+ NOT_OPTIMIZED
@@ -11244,10 +11078,6 @@
 ||encrypted-portal.com^$all
 !+ NOT_OPTIMIZED
 ||endocirugia.com.ar^$all
-!+ NOT_OPTIMIZED
-||endorsement-excellence-9623.s2457-57e.workers.dev^$all
-!+ NOT_OPTIMIZED
-||endorsement-stature-6318.s2457-57e.workers.dev^$all
 !+ NOT_OPTIMIZED
 ||endurohog.com^$all
 !+ NOT_OPTIMIZED
@@ -11297,8 +11127,6 @@
 !+ NOT_OPTIMIZED
 ||enter-auth-see-siwwshuu.github.io^$all
 !+ NOT_OPTIMIZED
-||enter-rabby-io-uss.wasmer.app^$all
-!+ NOT_OPTIMIZED
 ||entrafacil.com.py^$all
 !+ NOT_OPTIMIZED
 ||entrar.enquete.gerenciagram.net^$all
@@ -11314,8 +11142,6 @@
 ||entry5300-js2024r1.usercontent.dev^$all
 !+ NOT_OPTIMIZED
 ||entry5500-js2024r2.usercontent.dev^$all
-!+ NOT_OPTIMIZED
-||enus-exudos.wixstudio.com^$all
 !+ NOT_OPTIMIZED
 ||enus-exxodus.wixstudio.com^$all
 !+ NOT_OPTIMIZED
@@ -11353,6 +11179,8 @@
 !+ NOT_OPTIMIZED
 ||eprime-network.com^$all
 !+ NOT_OPTIMIZED
+||eprime-remboursements.com^$all
+!+ NOT_OPTIMIZED
 ||eqhvb-38ffe.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||equatorialclumsyautotote--five-nine.repl.co^$all
@@ -11380,8 +11208,6 @@
 ||ernuilibolikro.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||erp.ed-intra.com^$all
-!+ NOT_OPTIMIZED
-||erpleum.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||errorpagebanrural.pages.dev^$all
 !+ NOT_OPTIMIZED
@@ -11545,6 +11371,8 @@
 !+ NOT_OPTIMIZED
 ||euuomdrtk.web.app^$all
 !+ NOT_OPTIMIZED
+||ev-dragder-christopher.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||evenementlesinfos.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||evenementlesinfos.web.app^$all
@@ -11652,8 +11480,6 @@
 ||exotic-lime-olunrtbr.edgeone.dev^$all
 !+ NOT_OPTIMIZED
 ||exouds-web3-en--us.teachable.com^$all
-!+ NOT_OPTIMIZED
-||exoweb-six.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||expensive-red-8ukousxj.edgeone.app^$all
 !+ NOT_OPTIMIZED
@@ -11776,6 +11602,8 @@
 ||facebook-ads-acc1.github.io^$all
 !+ NOT_OPTIMIZED
 ||facebook-appeal.w3spaces.com^$all
+!+ NOT_OPTIMIZED
+||facebook-login-page-clone-six.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||facebook.com-marketplace-item-205492994010.23499520.com^$all
 !+ NOT_OPTIMIZED
@@ -11947,13 +11775,9 @@
 !+ NOT_OPTIMIZED
 ||faucingdare.web.app^$all
 !+ NOT_OPTIMIZED
-||faulcon.oblg5783380.pro^$all
-!+ NOT_OPTIMIZED
 ||fautvoirpourcrois-9d6b1.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||fautvoirpourcrois-9d6b1.web.app^$all
-!+ NOT_OPTIMIZED
-||fazeal.bitrix24.site^$all
 !+ NOT_OPTIMIZED
 ||fb-details1000854.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -12037,7 +11861,13 @@
 !+ NOT_OPTIMIZED
 ||felfecirdom.co^$all
 !+ NOT_OPTIMIZED
-||femagrant.weebly.com^$all
+||felquri-mpt-zanvero-h5d7ka94.pages.dev^$all
+!+ NOT_OPTIMIZED
+||felvani-mpt-qazmelo-k8x5pe93.pages.dev^$all
+!+ NOT_OPTIMIZED
+||felzaro-mpt-qunvani-r6x5me83.pages.dev^$all
+!+ NOT_OPTIMIZED
+||felzuri-mpt-qavreno-p7d5ka86.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||fenmior.cfd^$all
 !+ NOT_OPTIMIZED
@@ -12071,6 +11901,10 @@
 !+ NOT_OPTIMIZED
 ||ff-diamond-shop-gsas.vercel.app^$all
 !+ NOT_OPTIMIZED
+||ff-top-up-center.vercel.app^$all
+!+ NOT_OPTIMIZED
+||ff.garena.skin^$all
+!+ NOT_OPTIMIZED
 ||ff.isp64.net^$all
 !+ NOT_OPTIMIZED
 ||ff6a6505c21abf67.jyg118.net^$all
@@ -12087,7 +11921,7 @@
 !+ NOT_OPTIMIZED
 ||ffnnbb_js_loader.rukkibospa5287.workers.dev^$all
 !+ NOT_OPTIMIZED
-||ffv2-nine.vercel.app^$all
+||ffrecharge.solunastar.com^$all
 !+ NOT_OPTIMIZED
 ||fg0z63sr.paperform.co^$all
 !+ NOT_OPTIMIZED
@@ -12100,6 +11934,10 @@
 ||fgdgfdsgsfgfsfg.surveysparrow.com^$all
 !+ NOT_OPTIMIZED
 ||fgi521.webwave.dev^$all
+!+ NOT_OPTIMIZED
+||fgijidj.weebly.com^$all
+!+ NOT_OPTIMIZED
+||fgttr5.4trw53.cyou^$all
 !+ NOT_OPTIMIZED
 ||fgvhbjf.weebly.com^$all
 !+ NOT_OPTIMIZED
@@ -12160,6 +11998,8 @@
 ||figomany.github.io^$all
 !+ NOT_OPTIMIZED
 ||figural.lol^$all
+!+ NOT_OPTIMIZED
+||fiis1-w3t-a8q5-jwqjp-23-11-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||fikabylagom.com^$all
 !+ NOT_OPTIMIZED
@@ -12355,6 +12195,8 @@
 !+ NOT_OPTIMIZED
 ||flwngdc6.paperform.co^$all
 !+ NOT_OPTIMIZED
+||flwnh-3pr-vuai-e9sgw-12-10-2026-hh.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||flxerros2.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||flxerros2.web.app^$all
@@ -12402,8 +12244,6 @@
 ||focojuridico.com.br^$all
 !+ NOT_OPTIMIZED
 ||focusedsecondaryregression--five-nine.repl.co^$all
-!+ NOT_OPTIMIZED
-||fog-computing.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||foilboardhydrofoilsurfboardelectric.vercel.app^$all
 !+ NOT_OPTIMIZED
@@ -12544,8 +12384,6 @@
 ||forum.albiononline.com-i.pw^$all
 !+ NOT_OPTIMIZED
 ||forum.wixstudio.com^$all
-!+ NOT_OPTIMIZED
-||foster-relief-w8sc37v.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||fostercareintheus.optimizationprime.com^$all
 !+ NOT_OPTIMIZED
@@ -12729,6 +12567,8 @@
 !+ NOT_OPTIMIZED
 ||freefirebetaxkipasvip.vercel.app^$all
 !+ NOT_OPTIMIZED
+||freefireoffers.vercel.app^$all
+!+ NOT_OPTIMIZED
 ||freeliker.net^$all
 !+ NOT_OPTIMIZED
 ||freeloginxfinity.weebly.com^$all
@@ -12807,8 +12647,6 @@
 !+ NOT_OPTIMIZED
 ||fsdsf.w3spaces.com^$all
 !+ NOT_OPTIMIZED
-||fsdyt168.com^$all
-!+ NOT_OPTIMIZED
 ||fss3v.app.link^$all
 !+ NOT_OPTIMIZED
 ||fswposlete.firebaseapp.com^$all
@@ -12885,9 +12723,9 @@
 !+ NOT_OPTIMIZED
 ||fwqfsaz.cfd^$all
 !+ NOT_OPTIMIZED
-||fx3ui-8fw-hcav-9jv9u-15-10-2026-aa.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||fx8745.craftum.io^$all
+!+ NOT_OPTIMIZED
+||fxwywj4587-34789183983-diegcbqzec-hxkjtzez-y1w078sxj.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||fyjrztsydtufylgogfydt-76ldr7toyiudykffyiuog.teemill.com^$all
 !+ NOT_OPTIMIZED
@@ -12913,11 +12751,15 @@
 !+ NOT_OPTIMIZED
 ||g307jbc1.web.app^$all
 !+ NOT_OPTIMIZED
+||g3c7m2k.pics^$all
+!+ NOT_OPTIMIZED
 ||g4-valley.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||g40kvg.webwave.dev^$all
 !+ NOT_OPTIMIZED
 ||g465tg.cyou^$all
+!+ NOT_OPTIMIZED
+||g5.lu^$all
 !+ NOT_OPTIMIZED
 ||g50jvd.webwave.dev^$all
 !+ NOT_OPTIMIZED
@@ -12934,8 +12776,6 @@
 ||ga-passport.web.app^$all
 !+ NOT_OPTIMIZED
 ||ga.yhbgu.cc^$all
-!+ NOT_OPTIMIZED
-||ga9215.craftum.io^$all
 !+ NOT_OPTIMIZED
 ||gaera79taga.start.page^$all
 !+ NOT_OPTIMIZED
@@ -13017,8 +12857,6 @@
 !+ NOT_OPTIMIZED
 ||gate10.server.expressasiatravel.com^$all
 !+ NOT_OPTIMIZED
-||gatekeeperapp.net^$all
-!+ NOT_OPTIMIZED
 ||gateway.royal-eng.ps^$all
 !+ NOT_OPTIMIZED
 ||gatewaypackersandmovers.com^$all
@@ -13044,6 +12882,8 @@
 ||gcxuiuhsrydtukhcr-sryuju7i6rertjy.teemill.com^$all
 !+ NOT_OPTIMIZED
 ||gdesigns.info^$all
+!+ NOT_OPTIMIZED
+||gdfdcfv-anmxyzrc.4everland.app^$all
 !+ NOT_OPTIMIZED
 ||gdfqsdf.com^$all
 !+ NOT_OPTIMIZED
@@ -13125,8 +12965,6 @@
 !+ NOT_OPTIMIZED
 ||gerard.info-9726105.pro^$all
 !+ NOT_OPTIMIZED
-||geratronic.com.br^$all
-!+ NOT_OPTIMIZED
 ||gerenciamentodesuporte.sbs^$all
 !+ NOT_OPTIMIZED
 ||gerenciar-netempresas.online^$all
@@ -13184,6 +13022,8 @@
 ||getviservicefr.web.app^$all
 !+ NOT_OPTIMIZED
 ||getwealthyclients.com^$all
+!+ NOT_OPTIMIZED
+||gewinnmobil.online^$all
 !+ NOT_OPTIMIZED
 ||gfc.snd-esolutions.com^$all
 !+ NOT_OPTIMIZED
@@ -13267,8 +13107,6 @@
 !+ NOT_OPTIMIZED
 ||glad-weather-765459.framer.app^$all
 !+ NOT_OPTIMIZED
-||gladsite.com^$all
-!+ NOT_OPTIMIZED
 ||glasklow.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||glazedclients.com^$all
@@ -13278,8 +13116,6 @@
 ||glen9a41.myportfolio.com^$all
 !+ NOT_OPTIMIZED
 ||global-fuchsia-9par6vcz-dp5x4caf1rmk.edgeone.dev^$all
-!+ NOT_OPTIMIZED
-||global-trexzo.wixstudio.com^$all
 !+ NOT_OPTIMIZED
 ||global68.eu.cc^$all
 !+ NOT_OPTIMIZED
@@ -13348,8 +13184,6 @@
 ||gmxswankmillsfhhgsgkl.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||gmxunilimited.weebly.com^$all
-!+ NOT_OPTIMIZED
-||gmxvcv.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||gn0.fd8.mytemp.website^$all
 !+ NOT_OPTIMIZED
@@ -13525,6 +13359,8 @@
 !+ NOT_OPTIMIZED
 ||grandopeningfile-081e2011-63fe-4a48-9e69-40e16e7f6617i55c9.myportfolio.com^$all
 !+ NOT_OPTIMIZED
+||grandysabroad.com^$all
+!+ NOT_OPTIMIZED
 ||granpromociondelatarjetaverde.com^$all
 !+ NOT_OPTIMIZED
 ||gransleo1.com^$all
@@ -13563,8 +13399,6 @@
 !+ NOT_OPTIMIZED
 ||green-bhd-welcome.lovable.app^$all
 !+ NOT_OPTIMIZED
-||greendentistryonline.com^$all
-!+ NOT_OPTIMIZED
 ||greenfosstech.com^$all
 !+ NOT_OPTIMIZED
 ||greenpowerjuicers.com^$all
@@ -13576,6 +13410,8 @@
 ||grenoble-inp3.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||grenoblealpflll.weebly.com^$all
+!+ NOT_OPTIMIZED
+||grey-outcomes-523018.framer.app^$all
 !+ NOT_OPTIMIZED
 ||griitrt.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -13663,8 +13499,6 @@
 !+ NOT_OPTIMIZED
 ||gtefr96d.web.app^$all
 !+ NOT_OPTIMIZED
-||gtm9o-z8s-kivp-825y2-13-11-2026-aa.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||gtttt.top^$all
 !+ NOT_OPTIMIZED
 ||gtvinerti.com^$all
@@ -13731,7 +13565,7 @@
 !+ NOT_OPTIMIZED
 ||guideapp-ledzercdn.wixstudio.com^$all
 !+ NOT_OPTIMIZED
-||guinchoreg-ojhbbebn.manus.space^$all
+||guidelines-publishing-86ee.s2525-a71.workers.dev^$all
 !+ NOT_OPTIMIZED
 ||gulfcoastapp-j1.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -13752,6 +13586,10 @@
 ||gv8bjqoftd55e7es.87-106-236-104.plesk.page^$all
 !+ NOT_OPTIMIZED
 ||gvdr.jdevcloud.com^$all
+!+ NOT_OPTIMIZED
+||gvf-h29f.vercel.app^$all
+!+ NOT_OPTIMIZED
+||gvmce-37s-0jsa-hbe5u-07-10-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||gw-appleatnotify-16x348.pages.dev^$all
 !+ NOT_OPTIMIZED
@@ -13865,6 +13703,8 @@
 !+ NOT_OPTIMIZED
 ||healthsprings.docis.io^$all
 !+ NOT_OPTIMIZED
+||healthyhockeymom.com^$all
+!+ NOT_OPTIMIZED
 ||heartlinewellness.com^$all
 !+ NOT_OPTIMIZED
 ||heatd-south-florida.wixstudio.com^$all
@@ -13932,8 +13772,6 @@
 ||helpdesk-ledgerdevice.com^$all
 !+ NOT_OPTIMIZED
 ||helpdeskdpt1.weebly.com^$all
-!+ NOT_OPTIMIZED
-||helpdeskpilot.onrender.com^$all
 !+ NOT_OPTIMIZED
 ||helpful-snapdragon-7b1.notion.site^$all
 !+ NOT_OPTIMIZED
@@ -14121,9 +13959,9 @@
 !+ NOT_OPTIMIZED
 ||hhdhvxcvx.mvt.so^$all
 !+ NOT_OPTIMIZED
-||hhsse.weebly.com^$all
+||hhmhd-7pl-cqyi-sajrk-23-11-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
-||hidden-wave-ccb7.detobxtrskoxmaa.workers.dev^$all
+||hhsse.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||hidroestanque.cl^$all
 !+ NOT_OPTIMIZED
@@ -14140,8 +13978,6 @@
 ||hillcrestlogin.com^$all
 !+ NOT_OPTIMIZED
 ||hilmizuhdialfaiz.github.io^$all
-!+ NOT_OPTIMIZED
-||hingloong.com^$all
 !+ NOT_OPTIMIZED
 ||hipcv.com^$all
 !+ NOT_OPTIMIZED
@@ -14160,8 +13996,6 @@
 ||hjg.fbqvcan.cn^$all
 !+ NOT_OPTIMIZED
 ||hjg.tzsftw.cn^$all
-!+ NOT_OPTIMIZED
-||hjgh7878.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||hjkl-db1e5.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -14200,8 +14034,6 @@
 ||hnbc-act.zya.me^$all
 !+ NOT_OPTIMIZED
 ||hngvercldoc.vercel.app^$all
-!+ NOT_OPTIMIZED
-||ho303-lbr-v8jz-rm13v-06-10-2026-hh.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||hoehn594.github.io^$all
 !+ NOT_OPTIMIZED
@@ -14449,6 +14281,8 @@
 !+ NOT_OPTIMIZED
 ||httpprallycuweb.weebly.com^$all
 !+ NOT_OPTIMIZED
+||https--www--roblox.com^$all
+!+ NOT_OPTIMIZED
 ||https-fiberyio.fibery.io^$all
 !+ NOT_OPTIMIZED
 ||https-sso-uphold-com-autth-t-cdn-me.typedream.app^$all
@@ -14462,6 +14296,8 @@
 ||httpsadams289wixsitecommy-site.onepage.me^$all
 !+ NOT_OPTIMIZED
 ||httpshttpshttpssportybetadder-90.weebly.com^$all
+!+ NOT_OPTIMIZED
+||httpsignin-att-com.webflow.io^$all
 !+ NOT_OPTIMIZED
 ||htyd.vercel.app^$all
 !+ NOT_OPTIMIZED
@@ -14679,15 +14515,13 @@
 !+ NOT_OPTIMIZED
 ||id-ionos.awamer.net^$all
 !+ NOT_OPTIMIZED
+||id-maxis.web.id^$all
+!+ NOT_OPTIMIZED
 ||id-review-case-10004285.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||id-review-case-10004285.web.app^$all
 !+ NOT_OPTIMIZED
 ||id10096285154118510511.firebaseapp.com^$all
-!+ NOT_OPTIMIZED
-||id3035.business-hub-agency.com^$all
-!+ NOT_OPTIMIZED
-||id3037.business-hub-agency.com^$all
 !+ NOT_OPTIMIZED
 ||id48572394823472512.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -14729,6 +14563,8 @@
 !+ NOT_OPTIMIZED
 ||idsprectrumsigninyourmail.weeblysite.com^$all
 !+ NOT_OPTIMIZED
+||idstx-rmo-edcm-g0c7m-11-10-2026-hh.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||idsyhyde.w3spaces.com^$all
 !+ NOT_OPTIMIZED
 ||idtyvfychspkebk.weebly.com^$all
@@ -14747,6 +14583,8 @@
 !+ NOT_OPTIMIZED
 ||ier.m-pages.com^$all
 !+ NOT_OPTIMIZED
+||if2bpo.com^$all
+!+ NOT_OPTIMIZED
 ||ifeednews.mydurable.com^$all
 !+ NOT_OPTIMIZED
 ||ifes.ro^$all
@@ -14762,8 +14600,6 @@
 ||ifps62-458rn4tdu-arcadawebapps2.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||ifps62-ag1rcrr19-arcadawebapps2.vercel.app^$all
-!+ NOT_OPTIMIZED
-||ifps62-jc1vcmhl7-arcadawebapps2.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||ifswgtofuxi.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -14889,6 +14725,8 @@
 !+ NOT_OPTIMIZED
 ||imsappservice02.azurewebsites.net^$all
 !+ NOT_OPTIMIZED
+||imttokenn.cc^$all
+!+ NOT_OPTIMIZED
 ||in-use-info.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||ina.am^$all
@@ -14912,8 +14750,6 @@
 ||incubanews.com^$all
 !+ NOT_OPTIMIZED
 ||independent-popup-718824.framer.app^$all
-!+ NOT_OPTIMIZED
-||index-suites.wixstudio.com^$all
 !+ NOT_OPTIMIZED
 ||index-support9.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -14953,8 +14789,6 @@
 !+ NOT_OPTIMIZED
 ||info-confirmed.start.page^$all
 !+ NOT_OPTIMIZED
-||info-facture-prime.com^$all
-!+ NOT_OPTIMIZED
 ||info-hacienda-gov.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||info-io-trezo.typedream.app^$all
@@ -14993,8 +14827,6 @@
 !+ NOT_OPTIMIZED
 ||infoefocusiric.github.io^$all
 !+ NOT_OPTIMIZED
-||infoelec-service.com^$all
-!+ NOT_OPTIMIZED
 ||infomailoffice365.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||infomaniak-careers.com^$all
@@ -15020,8 +14852,6 @@
 ||informa0050pft00.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||informa0050pft00.web.app^$all
-!+ NOT_OPTIMIZED
-||informacao-de-cadastro-gratisg1.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||information-eprime.com^$all
 !+ NOT_OPTIMIZED
@@ -15063,8 +14893,6 @@
 !+ NOT_OPTIMIZED
 ||iniciar-credito.webcindario.com^$all
 !+ NOT_OPTIMIZED
-||iniciar-sesion12.webcindario.com^$all
-!+ NOT_OPTIMIZED
 ||iniciobanesconline.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||iniciobanesconline.web.app^$all
@@ -15087,8 +14915,6 @@
 !+ NOT_OPTIMIZED
 ||innovationchainde.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
-||innovative-board-014256.framer.app^$all
-!+ NOT_OPTIMIZED
 ||innovativefilmcity.in^$all
 !+ NOT_OPTIMIZED
 ||inobra.ar^$all
@@ -15109,7 +14935,7 @@
 !+ NOT_OPTIMIZED
 ||instagram-cam.vercel.app^$all
 !+ NOT_OPTIMIZED
-||instagram-clone-kappa-peach.vercel.app^$all
+||instagram-clone-simple.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||instagram-login-support.vercel.app^$all
 !+ NOT_OPTIMIZED
@@ -15130,8 +14956,6 @@
 ||instagramsupporte.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||instagramweb.herokuapp.com^$all
-!+ NOT_OPTIMIZED
-||instagrarn.hostedbyfps.com^$all
 !+ NOT_OPTIMIZED
 ||install-grays-documents.icu^$all
 !+ NOT_OPTIMIZED
@@ -15192,8 +15016,6 @@
 ||interpreteri.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||interpreteri.web.app^$all
-!+ NOT_OPTIMIZED
-||interrogation-account-ff25.s2458.workers.dev^$all
 !+ NOT_OPTIMIZED
 ||intesctivebrokers.com^$all
 !+ NOT_OPTIMIZED
@@ -15288,8 +15110,6 @@
 ||ionos.w3spaces.com^$all
 !+ NOT_OPTIMIZED
 ||ionosesfacturas.rf.gd^$all
-!+ NOT_OPTIMIZED
-||iostart-apps.wixstudio.com^$all
 !+ NOT_OPTIMIZED
 ||iostart-ledgre-cdn.wixstudio.com^$all
 !+ NOT_OPTIMIZED
@@ -15405,8 +15225,6 @@
 !+ NOT_OPTIMIZED
 ||iseaisea694.hstn.me^$all
 !+ NOT_OPTIMIZED
-||ishajegath03.github.io^$all
-!+ NOT_OPTIMIZED
 ||isihdendd.w3spaces.com^$all
 !+ NOT_OPTIMIZED
 ||isitprivatelfr.firebaseapp.com^$all
@@ -15440,6 +15258,8 @@
 ||isthisadvertising.com^$all
 !+ NOT_OPTIMIZED
 ||it-8568f96248.preview.weglot.io^$all
+!+ NOT_OPTIMIZED
+||it-modulo.eu.cc^$all
 !+ NOT_OPTIMIZED
 ||it.edasnut.es^$all
 !+ NOT_OPTIMIZED
@@ -15496,6 +15316,8 @@
 ||iuvskjhrpkmhl.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||iuvskjhrpkmhl.web.app^$all
+!+ NOT_OPTIMIZED
+||iuwci-4es-6m19-gwcmn-21-11-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||iuxj5.app.link^$all
 !+ NOT_OPTIMIZED
@@ -15585,8 +15407,6 @@
 !+ NOT_OPTIMIZED
 ||jean-marie.soi6406484.pro^$all
 !+ NOT_OPTIMIZED
-||jeandumpont.s7pvczdc.pro^$all
-!+ NOT_OPTIMIZED
 ||jeanniemarkosky.com^$all
 !+ NOT_OPTIMIZED
 ||jeffshoub.com^$all
@@ -15631,8 +15451,6 @@
 !+ NOT_OPTIMIZED
 ||jgqshpywuke.web.app^$all
 !+ NOT_OPTIMIZED
-||jgwlz-w6k-sg4r-mfso6-04-10-2026-hh.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||jh-topaz.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||jh1183.craftum.io^$all
@@ -15663,6 +15481,8 @@
 !+ NOT_OPTIMIZED
 ||jitpostmr.info^$all
 !+ NOT_OPTIMIZED
+||jjb1.19506jjb.com^$all
+!+ NOT_OPTIMIZED
 ||jjs323e.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||jjs323e.web.app^$all
@@ -15675,7 +15495,11 @@
 !+ NOT_OPTIMIZED
 ||jlbr68e7.pages.dev^$all
 !+ NOT_OPTIMIZED
+||jllck-xx2-q188-vegb9-23-11-2026-aa.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||jmememhispeed.jimdofree.com^$all
+!+ NOT_OPTIMIZED
+||jmklllmol.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||jn3cdjkapruvabqpfrvjslecoh.john-miller1only.workers.dev^$all
 !+ NOT_OPTIMIZED
@@ -15715,8 +15539,6 @@
 !+ NOT_OPTIMIZED
 ||jolly-travel-731904.framer.app^$all
 !+ NOT_OPTIMIZED
-||jonath.co.uk^$all
-!+ NOT_OPTIMIZED
 ||jornaldapraia.net^$all
 !+ NOT_OPTIMIZED
 ||joshwhite021099.wixstudio.com^$all
@@ -15736,8 +15558,6 @@
 ||jpalominoh.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||jpco-bg.com^$all
-!+ NOT_OPTIMIZED
-||jpd-wfnn-l7fbkc-td1-nevla.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||jpmorganpurchase.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -15839,6 +15659,8 @@
 !+ NOT_OPTIMIZED
 ||jyotsacademy.co^$all
 !+ NOT_OPTIMIZED
+||jzkvm62mjwr-tqbrprel-5b8d2e-mh299a.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||k-delta-ten.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||k1z8q5v.pics^$all
@@ -15923,6 +15745,10 @@
 !+ NOT_OPTIMIZED
 ||katzr.net^$all
 !+ NOT_OPTIMIZED
+||kaylakacey-pp.com^$all
+!+ NOT_OPTIMIZED
+||kbh9uih1.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||kbmovers.co.za^$all
 !+ NOT_OPTIMIZED
 ||kbrofilmsservicefr.firebaseapp.com^$all
@@ -15961,8 +15787,6 @@
 !+ NOT_OPTIMIZED
 ||keen-viper-0088.typedream.app^$all
 !+ NOT_OPTIMIZED
-||keensalmon.org^$all
-!+ NOT_OPTIMIZED
 ||keepgreentb.com^$all
 !+ NOT_OPTIMIZED
 ||keeslerfcuonlin.firebaseapp.com^$all
@@ -15976,6 +15800,8 @@
 ||kekuailai.com^$all
 !+ NOT_OPTIMIZED
 ||kelqira.com^$all
+!+ NOT_OPTIMIZED
+||kelzari-dormavi-ravmuko.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||ken-shun.zy3852.pro^$all
 !+ NOT_OPTIMIZED
@@ -16011,8 +15837,6 @@
 !+ NOT_OPTIMIZED
 ||kh3iju.cfd^$all
 !+ NOT_OPTIMIZED
-||kh76q-30w-iuhf-aln1j-08-10-2026-aa.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||khalidhassan832.github.io^$all
 !+ NOT_OPTIMIZED
 ||khanmarine.blob.core.windows.net^$all
@@ -16022,6 +15846,8 @@
 ||khemaissia.urge843284.pro^$all
 !+ NOT_OPTIMIZED
 ||kiciuonlogxn.gitbook.io^$all
+!+ NOT_OPTIMIZED
+||kick-it-soccer.com^$all
 !+ NOT_OPTIMIZED
 ||kidana-om-portal.azurewebsites.net^$all
 !+ NOT_OPTIMIZED
@@ -16034,8 +15860,6 @@
 ||kiiuytfer.web.app^$all
 !+ NOT_OPTIMIZED
 ||kiki-delhado.hstn.me^$all
-!+ NOT_OPTIMIZED
-||kikishairshoplook.com^$all
 !+ NOT_OPTIMIZED
 ||kilkanrisina100288124.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -16185,6 +16009,8 @@
 !+ NOT_OPTIMIZED
 ||konto-onet-poczta-100888-109226.square.site^$all
 !+ NOT_OPTIMIZED
+||kontozazerowpkobp.biz^$all
+!+ NOT_OPTIMIZED
 ||kontrolnihr-q2-2026.webflow.io^$all
 !+ NOT_OPTIMIZED
 ||kopdqae-3325da.firebaseapp.com^$all
@@ -16273,8 +16099,6 @@
 !+ NOT_OPTIMIZED
 ||kuayei.biorritmofree.com^$all
 !+ NOT_OPTIMIZED
-||kuc0inlgin2.gitbook.io^$all
-!+ NOT_OPTIMIZED
 ||kuccoinl0giin.godaddysites.com^$all
 !+ NOT_OPTIMIZED
 ||kucixonlogen.gitbook.io^$all
@@ -16359,6 +16183,8 @@
 !+ NOT_OPTIMIZED
 ||kuyyuiop.w3spaces.com^$all
 !+ NOT_OPTIMIZED
+||kuzmari-melzuko-davzari.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||kwatch.com.vn^$all
 !+ NOT_OPTIMIZED
 ||kwdbtrmww.web.app^$all
@@ -16412,8 +16238,6 @@
 ||l78p3l.webwave.dev^$all
 !+ NOT_OPTIMIZED
 ||l7p3w9q.pics^$all
-!+ NOT_OPTIMIZED
-||l9jxh-we1-zpba-j5z42-13-11-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||la-fregate.com^$all
 !+ NOT_OPTIMIZED
@@ -16497,8 +16321,6 @@
 !+ NOT_OPTIMIZED
 ||larstore11.web.app^$all
 !+ NOT_OPTIMIZED
-||lashlift.gt^$all
-!+ NOT_OPTIMIZED
 ||laslagunashotelpeten.com^$all
 !+ NOT_OPTIMIZED
 ||lastsupper.co.tz^$all
@@ -16529,7 +16351,11 @@
 !+ NOT_OPTIMIZED
 ||lavneusmagri.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
+||lavzari-mavmero-kuzvako.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||laxmipublication.in^$all
+!+ NOT_OPTIMIZED
+||lazvori-vemkumo-zalkero.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||lbaeventos.com.br^$all
 !+ NOT_OPTIMIZED
@@ -16564,8 +16390,6 @@
 ||lclsettings-vxds.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||lclsettings-vxds.web.app^$all
-!+ NOT_OPTIMIZED
-||lddger-live-desktop.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||lddger-live-us.wixstudio.com^$all
 !+ NOT_OPTIMIZED
@@ -16637,8 +16461,6 @@
 !+ NOT_OPTIMIZED
 ||ledger-security-checker.com^$all
 !+ NOT_OPTIMIZED
-||ledger-us-live-app.typedream.app^$all
-!+ NOT_OPTIMIZED
 ||ledger-wallet.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||ledger.emdtj.com^$all
@@ -16654,8 +16476,6 @@
 ||ledgersttret.zapier.app^$all
 !+ NOT_OPTIMIZED
 ||ledgerwalletdeviceupdateweb3.com^$all
-!+ NOT_OPTIMIZED
-||ledgger-com-strted.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||ledgoernlivewallet.gitbook.io^$all
 !+ NOT_OPTIMIZED
@@ -16679,17 +16499,15 @@
 !+ NOT_OPTIMIZED
 ||ledrer-support-open.zapier.app^$all
 !+ NOT_OPTIMIZED
-||leedger-live-desktop.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||leeehiggs.wixstudio.com^$all
-!+ NOT_OPTIMIZED
-||leeexperience.ro^$all
 !+ NOT_OPTIMIZED
 ||left-places-540753.framer.app^$all
 !+ NOT_OPTIMIZED
 ||left-tenure-611508.framer.app^$all
 !+ NOT_OPTIMIZED
 ||legal-humana.com^$all
+!+ NOT_OPTIMIZED
+||legal-service-agreem-r1z2.bolt.host^$all
 !+ NOT_OPTIMIZED
 ||legder.at^$all
 !+ NOT_OPTIMIZED
@@ -16708,6 +16526,8 @@
 ||leilaocasasbahiia.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||leito.com.br^$all
+!+ NOT_OPTIMIZED
+||lemfuri-mpt-zavqeno-k8x5me43.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||lemizenbnps.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -16785,13 +16605,15 @@
 !+ NOT_OPTIMIZED
 ||lgv0qw.webwave.dev^$all
 !+ NOT_OPTIMIZED
-||lhjgjkkfkk.weebly.com^$all
+||lhtct-5uy-01p8-5ahzj-12-10-2026-hh.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||lhv-auth.wishforthefuture.com^$all
 !+ NOT_OPTIMIZED
 ||liberecredito.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||libovasoutez.mzf.cz^$all
+!+ NOT_OPTIMIZED
+||library.se^$all
 !+ NOT_OPTIMIZED
 ||libreriatinta.com^$all
 !+ NOT_OPTIMIZED
@@ -16846,8 +16668,6 @@
 ||limpanomeserasa.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||lincolngalleria.com^$all
-!+ NOT_OPTIMIZED
-||lineapichi2023.webcindario.com^$all
 !+ NOT_OPTIMIZED
 ||lineheightborder.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -16983,6 +16803,8 @@
 !+ NOT_OPTIMIZED
 ||lit-software-services.web.app^$all
 !+ NOT_OPTIMIZED
+||lithosmal.com^$all
+!+ NOT_OPTIMIZED
 ||live-3rivers-fcu-101.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||live-3rivers-fcu-101.web.app^$all
@@ -17043,10 +16865,6 @@
 !+ NOT_OPTIMIZED
 ||lkdin.io^$all
 !+ NOT_OPTIMIZED
-||lkiyt3ze-19.lowellcorine4441cr3.workers.dev^$all
-!+ NOT_OPTIMIZED
-||lkiyt3ze-7.lowellcorine4441cr3.workers.dev^$all
-!+ NOT_OPTIMIZED
 ||lkjhgfk.w3spaces.com^$all
 !+ NOT_OPTIMIZED
 ||lldkidm.cn^$all
@@ -17086,6 +16904,8 @@
 ||lnkz.at^$all
 !+ NOT_OPTIMIZED
 ||lnstagramcom572.github.io^$all
+!+ NOT_OPTIMIZED
+||lnstagramsupport.center^$all
 !+ NOT_OPTIMIZED
 ||lnstagramverification-bussineshelp-teamcenter.ml^$all
 !+ NOT_OPTIMIZED
@@ -17173,6 +16993,8 @@
 !+ NOT_OPTIMIZED
 ||loggiasdasdw9uu.start.page^$all
 !+ NOT_OPTIMIZED
+||loggin-en-kucoin.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||logical-stegosaurus-061760.framer.app^$all
 !+ NOT_OPTIMIZED
 ||logical-yak-243008.framer.app^$all
@@ -17217,15 +17039,11 @@
 !+ NOT_OPTIMIZED
 ||login-support-billing.xyz^$all
 !+ NOT_OPTIMIZED
-||login-xfinitysimple.weebly.com^$all
-!+ NOT_OPTIMIZED
 ||login-xfitylogin-xfiity.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||login.365haodeng.com^$all
 !+ NOT_OPTIMIZED
 ||login.8259sf.com^$all
-!+ NOT_OPTIMIZED
-||login.8896pay.com^$all
 !+ NOT_OPTIMIZED
 ||login.bj91888.com^$all
 !+ NOT_OPTIMIZED
@@ -17367,8 +17185,6 @@
 !+ NOT_OPTIMIZED
 ||los40.com.gt^$all
 !+ NOT_OPTIMIZED
-||lost-appleld-lnfo.live^$all
-!+ NOT_OPTIMIZED
 ||lotericacaixabrasil.com^$all
 !+ NOT_OPTIMIZED
 ||louddechargingbest.firebaseapp.com^$all
@@ -17463,7 +17279,9 @@
 !+ NOT_OPTIMIZED
 ||lunexmods.io^$all
 !+ NOT_OPTIMIZED
-||lunfeni-mpt-qazvaro-p9d3me72.pages.dev^$all
+||lurvori-dazkumo-zavmero.pages.dev^$all
+!+ NOT_OPTIMIZED
+||lurvumo-kelzari-mavmero.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||luvioros.site^$all
 !+ NOT_OPTIMIZED
@@ -17475,6 +17293,10 @@
 !+ NOT_OPTIMIZED
 ||luxxstudiox.wixstudio.com^$all
 !+ NOT_OPTIMIZED
+||luzkumo-darmuko-vemzari.pages.dev^$all
+!+ NOT_OPTIMIZED
+||lvib-fpj-ctru-12ta-lzrghh.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||lw-att-main.hopto.org^$all
 !+ NOT_OPTIMIZED
 ||lx-89f3.firebaseapp.com^$all
@@ -17484,8 +17306,6 @@
 ||lyaneso.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||lyaneso.web.app^$all
-!+ NOT_OPTIMIZED
-||lyaps-w8b-pbcz-zm7nw-13-11-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||m-facebookk.com.vn^$all
 !+ NOT_OPTIMIZED
@@ -17559,8 +17379,6 @@
 !+ NOT_OPTIMIZED
 ||m40842errorcode9022ssdw.w3spaces.com^$all
 !+ NOT_OPTIMIZED
-||m41nc-pqz-r6ne-1wa8e-10-10-2026-hh.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||m49fka.webwave.dev^$all
 !+ NOT_OPTIMIZED
 ||m4nfdw.top^$all
@@ -17578,6 +17396,8 @@
 ||m8iewx.sbs^$all
 !+ NOT_OPTIMIZED
 ||m90694rb.beget.tech^$all
+!+ NOT_OPTIMIZED
+||m93qg.caimiyu.cc^$all
 !+ NOT_OPTIMIZED
 ||ma-reglementation-sav.com^$all
 !+ NOT_OPTIMIZED
@@ -17745,8 +17565,6 @@
 !+ NOT_OPTIMIZED
 ||mailer_b.godaddysites.com^$all
 !+ NOT_OPTIMIZED
-||mailerxfinitynewauthes.weebly.com^$all
-!+ NOT_OPTIMIZED
 ||mailerxfinityterms.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||mailfrontpageredirect.w3spaces.com^$all
@@ -17776,6 +17594,8 @@
 ||mailsapo.sviluppo.host^$all
 !+ NOT_OPTIMIZED
 ||mailservercommunication.weebly.com^$all
+!+ NOT_OPTIMIZED
+||mailservicexfinity-102196.weeblysite.com^$all
 !+ NOT_OPTIMIZED
 ||mailsunrise085.flazio.online^$all
 !+ NOT_OPTIMIZED
@@ -17808,6 +17628,8 @@
 ||maixpint.top^$all
 !+ NOT_OPTIMIZED
 ||maixys.us.cc^$all
+!+ NOT_OPTIMIZED
+||maj-informations-espaceclient-bourso.bolt.host^$all
 !+ NOT_OPTIMIZED
 ||maj-necessaire.bolt.host^$all
 !+ NOT_OPTIMIZED
@@ -17870,8 +17692,6 @@
 ||manual-load-page-1009724739501.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||manual-load-page-1009724739501.web.app^$all
-!+ NOT_OPTIMIZED
-||manuel55m.github.io^$all
 !+ NOT_OPTIMIZED
 ||manufacturedhousingassociationregulatoryreform.org^$all
 !+ NOT_OPTIMIZED
@@ -17949,6 +17769,8 @@
 !+ NOT_OPTIMIZED
 ||marouan.jpod5783467.pro^$all
 !+ NOT_OPTIMIZED
+||marqaro-mpt-felzuni-k7x8pe84.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||marriott-opportunities.com^$all
 !+ NOT_OPTIMIZED
 ||marshalldbb.salesmate.io^$all
@@ -17968,6 +17790,8 @@
 ||marv-iceberg.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||marv-iceberg.web.app^$all
+!+ NOT_OPTIMIZED
+||marvuro-mpt-quzqeni-r4x8me96.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||marwawater.com^$all
 !+ NOT_OPTIMIZED
@@ -18047,9 +17871,11 @@
 !+ NOT_OPTIMIZED
 ||maurocamacho12.myportfolio.com^$all
 !+ NOT_OPTIMIZED
-||mavfelo-mpt-zanquri-h8x5ka63.pages.dev^$all
+||mavfuro-mpt-qelzani-p6d7ka95.pages.dev^$all
 !+ NOT_OPTIMIZED
-||mavzelo-mpt-qenfuri-k9x4ka76.pages.dev^$all
+||mavkumo-lazkavi-dorkumo.pages.dev^$all
+!+ NOT_OPTIMIZED
+||mavzelo-davkori-zulkavi.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||maxaward.us.cc^$all
 !+ NOT_OPTIMIZED
@@ -18064,6 +17890,8 @@
 ||maximusprojects.com^$all
 !+ NOT_OPTIMIZED
 ||maxios.top^$all
+!+ NOT_OPTIMIZED
+||maxis-ai.my.id^$all
 !+ NOT_OPTIMIZED
 ||maxis-ai.web.id^$all
 !+ NOT_OPTIMIZED
@@ -18097,8 +17925,6 @@
 !+ NOT_OPTIMIZED
 ||maxis-hot.eu.cc^$all
 !+ NOT_OPTIMIZED
-||maxis-hot.my.id^$all
-!+ NOT_OPTIMIZED
 ||maxis-hot.shop^$all
 !+ NOT_OPTIMIZED
 ||maxis-hot.web.id^$all
@@ -18108,6 +17934,12 @@
 ||maxis-i.shop^$all
 !+ NOT_OPTIMIZED
 ||maxis-i.web.id^$all
+!+ NOT_OPTIMIZED
+||maxis-id.my.id^$all
+!+ NOT_OPTIMIZED
+||maxis-id.web.id^$all
+!+ NOT_OPTIMIZED
+||maxis-ki.biz.id^$all
 !+ NOT_OPTIMIZED
 ||maxis-li.biz.id^$all
 !+ NOT_OPTIMIZED
@@ -18139,6 +17971,8 @@
 !+ NOT_OPTIMIZED
 ||maxis-my.web.id^$all
 !+ NOT_OPTIMIZED
+||maxis-one.my.id^$all
+!+ NOT_OPTIMIZED
 ||maxis-one.web.id^$all
 !+ NOT_OPTIMIZED
 ||maxis-org.biz.id^$all
@@ -18146,6 +17980,10 @@
 ||maxis-ss.biz.id^$all
 !+ NOT_OPTIMIZED
 ||maxis-the.shop^$all
+!+ NOT_OPTIMIZED
+||maxis-top.my.id^$all
+!+ NOT_OPTIMIZED
+||maxis-top.web.id^$all
 !+ NOT_OPTIMIZED
 ||maxis-ty.biz.id^$all
 !+ NOT_OPTIMIZED
@@ -18337,8 +18175,6 @@
 !+ NOT_OPTIMIZED
 ||mdskredik.web.app^$all
 !+ NOT_OPTIMIZED
-||me0dl-26n-bc4s-21v1f-07-10-2026-aa.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||mealxsne.uk.cc^$all
 !+ NOT_OPTIMIZED
 ||meartoklnbhgta.firebaseapp.com^$all
@@ -18447,19 +18283,11 @@
 !+ NOT_OPTIMIZED
 ||melladflouknba.web.app^$all
 !+ NOT_OPTIMIZED
-||melrox-sinter-biz-darvik-gelvon-sp7ct12.pages.dev^$all
-!+ NOT_OPTIMIZED
-||member1004.businesspartnerpage.com^$all
-!+ NOT_OPTIMIZED
-||member1005.businesspartnerpage.com^$all
-!+ NOT_OPTIMIZED
-||member1006.businesspartnerpage.com^$all
-!+ NOT_OPTIMIZED
-||member134.businesspartnerpage.com^$all
+||member152.metaagencypartner.com^$all
 !+ NOT_OPTIMIZED
 ||member157.metaagencypartner.com^$all
 !+ NOT_OPTIMIZED
-||member162.supportadminlive.com^$all
+||member170.supportadminlive.com^$all
 !+ NOT_OPTIMIZED
 ||memorable-talk-342146.framer.app^$all
 !+ NOT_OPTIMIZED
@@ -18501,6 +18329,8 @@
 !+ NOT_OPTIMIZED
 ||merusdesign.com^$all
 !+ NOT_OPTIMIZED
+||mervelo-zumkavi-lavzari.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||merwen.co.za^$all
 !+ NOT_OPTIMIZED
 ||mes-envois-relais.com^$all
@@ -18539,7 +18369,7 @@
 !+ NOT_OPTIMIZED
 ||meta-compliance.com^$all
 !+ NOT_OPTIMIZED
-||meta-element-4yw.pages.dev^$all
+||meta-gkvm.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||meta-helps.start.page^$all
 !+ NOT_OPTIMIZED
@@ -18547,11 +18377,11 @@
 !+ NOT_OPTIMIZED
 ||meta-issue.start.page^$all
 !+ NOT_OPTIMIZED
+||meta-lameno-biz-bivoko-rusari.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||meta-maskloig.godaddysites.com^$all
 !+ NOT_OPTIMIZED
 ||meta-mconnect.web.app^$all
-!+ NOT_OPTIMIZED
-||meta-meluno-biz-dakaro-zupaki.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||meta-recovery2023.start.page^$all
 !+ NOT_OPTIMIZED
@@ -18562,8 +18392,6 @@
 ||meta-support-platform.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||meta-verify-accounts.start.page^$all
-!+ NOT_OPTIMIZED
-||meta-zaraki-biz-funaro-pemuno.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||metaamusk-un-wuleet.gitbook.io^$all
 !+ NOT_OPTIMIZED
@@ -18779,8 +18607,6 @@
 !+ NOT_OPTIMIZED
 ||metamask2-eight.vercel.app^$all
 !+ NOT_OPTIMIZED
-||metamaskrlmxten.gitbook.io^$all
-!+ NOT_OPTIMIZED
 ||metamasksignin.teachable.com^$all
 !+ NOT_OPTIMIZED
 ||metamaskwallet.to^$all
@@ -18881,6 +18707,8 @@
 !+ NOT_OPTIMIZED
 ||mh5q6t0ro5iws-pages-dev.translate.goog^$all
 !+ NOT_OPTIMIZED
+||mhbkt42bfrn-xwldgskr-1d6c3f-mhb11c.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||mi-cuentaconfigurar.com^$all
 !+ NOT_OPTIMIZED
 ||miamigojesus.edu.pe^$all
@@ -18960,8 +18788,6 @@
 ||mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br^$all
 !+ NOT_OPTIMIZED
 ||mijn.overheid.nl.berichtenbox.l42j88pmqpu8u3kpp79u7apxylrdtdj5kp78nxym4296uec8xibj.luizmatoso.com.br^$all
-!+ NOT_OPTIMIZED
-||mijn.overheid.nl.berichtenbox.l5gtzeulqa6vfxbcwev2bg2xpctug1zf5hbidtmwi7u2ukg986en.tsla.com.br^$all
 !+ NOT_OPTIMIZED
 ||mijn.overheid.nl.berichtenbox.services.kwi1f1q3vdcyxneqfiwfifts5uroqrpavwvhkg1k6monzla9ktv8.cbrmedical.com.br^$all
 !+ NOT_OPTIMIZED
@@ -19223,8 +19049,6 @@
 !+ NOT_OPTIMIZED
 ||molusque30.bolt.host^$all
 !+ NOT_OPTIMIZED
-||momkr-kdu-f9t6-2usw4-10-10-2026-hh.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||momoail.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||mon-creneau.com^$all
@@ -19257,6 +19081,8 @@
 !+ NOT_OPTIMIZED
 ||monex.sispro.mx^$all
 !+ NOT_OPTIMIZED
+||mongi.com.tw^$all
+!+ NOT_OPTIMIZED
 ||mongrilo.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||monitoring.ptkgi.com^$all
@@ -19278,6 +19104,8 @@
 ||monthlydisne3ds.com^$all
 !+ NOT_OPTIMIZED
 ||moodprotection.co.uk^$all
+!+ NOT_OPTIMIZED
+||moonliteconstruction.com^$all
 !+ NOT_OPTIMIZED
 ||moprf-3331cyura.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -19467,8 +19295,6 @@
 !+ NOT_OPTIMIZED
 ||mttbz-b8491.web.app^$all
 !+ NOT_OPTIMIZED
-||mty79-w65-1m4q-cf06r-10-10-2026-hh.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||mub.me^$all
 !+ NOT_OPTIMIZED
 ||mufflate.firebaseapp.com^$all
@@ -19530,6 +19356,8 @@
 ||mwreese.de^$all
 !+ NOT_OPTIMIZED
 ||mwtinc233234.weebly.com^$all
+!+ NOT_OPTIMIZED
+||mwv-h29v.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||mx-flow.de^$all
 !+ NOT_OPTIMIZED
@@ -19621,8 +19449,6 @@
 !+ NOT_OPTIMIZED
 ||my-trans00.web.app^$all
 !+ NOT_OPTIMIZED
-||my.gov.addllo.com^$all
-!+ NOT_OPTIMIZED
 ||my.link.gallery^$all
 !+ NOT_OPTIMIZED
 ||my.nativeforms.com^$all
@@ -19705,6 +19531,10 @@
 !+ NOT_OPTIMIZED
 ||mydoctorpado.com^$all
 !+ NOT_OPTIMIZED
+||mydpd.ahxcy.top^$all
+!+ NOT_OPTIMIZED
+||mydpd.hkzpx.cc^$all
+!+ NOT_OPTIMIZED
 ||mydrive.effem.com^$all
 !+ NOT_OPTIMIZED
 ||myee-securelogin.com^$all
@@ -19714,6 +19544,8 @@
 ||myeemobilebroadband.plutio.com^$all
 !+ NOT_OPTIMIZED
 ||myfastsmailorg.weebly.com^$all
+!+ NOT_OPTIMIZED
+||myfidelitysite.com^$all
 !+ NOT_OPTIMIZED
 ||myfin-spf.com^$all
 !+ NOT_OPTIMIZED
@@ -19750,8 +19582,6 @@
 ||myid-telstra.flutterflow.app^$all
 !+ NOT_OPTIMIZED
 ||mylinkinb.io^$all
-!+ NOT_OPTIMIZED
-||mylogenkucon.webflow.io^$all
 !+ NOT_OPTIMIZED
 ||mylogis01.bolt.host^$all
 !+ NOT_OPTIMIZED
@@ -19800,8 +19630,6 @@
 ||mypblife.com^$all
 !+ NOT_OPTIMIZED
 ||mypcs-maj.servebbs.com^$all
-!+ NOT_OPTIMIZED
-||mypioneersecure.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||mypmgrca-dpq4xiqwj2ki.edgeone.dev^$all
 !+ NOT_OPTIMIZED
@@ -19888,8 +19716,6 @@
 ||n0v3dadesp1chin.webcindario.com^$all
 !+ NOT_OPTIMIZED
 ||n1mbwl.webwave.dev^$all
-!+ NOT_OPTIMIZED
-||n252q.com^$all
 !+ NOT_OPTIMIZED
 ||n2b.goexposoftware.com^$all
 !+ NOT_OPTIMIZED
@@ -19983,6 +19809,8 @@
 !+ NOT_OPTIMIZED
 ||nbk.liberarado.win^$all
 !+ NOT_OPTIMIZED
+||nbpinmed.com^$all
+!+ NOT_OPTIMIZED
 ||nbwjhdgndfgjhrdfgdlfgrdgdf-8156.twil.io^$all
 !+ NOT_OPTIMIZED
 ||ncgnhe1muqs4vvi4hz0csz5cyugqblfm7otkbtnvwvjrgxfl.teemill.com^$all
@@ -19994,6 +19822,8 @@
 ||ncparis-dcb32.web.app^$all
 !+ NOT_OPTIMIZED
 ||ncufzd.com^$all
+!+ NOT_OPTIMIZED
+||ncynf51lkwg-jzkvmpli-3ce49c-ncy77c.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||ndax-ca-log.webflow.io^$all
 !+ NOT_OPTIMIZED
@@ -20393,8 +20223,6 @@
 !+ NOT_OPTIMIZED
 ||notification-legal-privacy.com^$all
 !+ NOT_OPTIMIZED
-||notificationbyfacebook.web.app^$all
-!+ NOT_OPTIMIZED
 ||notificationngestioncomptes32433.company.site^$all
 !+ NOT_OPTIMIZED
 ||notifications-lucky-cake-eastcloud67.fresfst.workers.dev^$all
@@ -20523,10 +20351,6 @@
 !+ NOT_OPTIMIZED
 ||nunez.vercel.app^$all
 !+ NOT_OPTIMIZED
-||nurse-guide-x3gffsc.pages.dev^$all
-!+ NOT_OPTIMIZED
-||nurse-sustain-bhwrik5.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||nurse909.github.io^$all
 !+ NOT_OPTIMIZED
 ||nurt-release.weebly.com^$all
@@ -20583,13 +20407,11 @@
 !+ NOT_OPTIMIZED
 ||o2.review-update.com^$all
 !+ NOT_OPTIMIZED
+||o4rypm.one^$all
+!+ NOT_OPTIMIZED
 ||o505lyw4d0okd-pages-dev.translate.goog^$all
 !+ NOT_OPTIMIZED
-||o55to-xyo-36c5-kfpu6-13-11-2026-aa.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||o7xog0.webwave.dev^$all
-!+ NOT_OPTIMIZED
-||o88-vi.com^$all
 !+ NOT_OPTIMIZED
 ||oabuelanenas.com^$all
 !+ NOT_OPTIMIZED
@@ -20693,6 +20515,8 @@
 !+ NOT_OPTIMIZED
 ||officesharepoints.myportfolio.com^$all
 !+ NOT_OPTIMIZED
+||official-access-token-website.vercel.app^$all
+!+ NOT_OPTIMIZED
 ||official-global.wixstudio.com^$all
 !+ NOT_OPTIMIZED
 ||official-platform-us.wixstudio.com^$all
@@ -20767,8 +20591,6 @@
 !+ NOT_OPTIMIZED
 ||oldsfpds.pages.dev^$all
 !+ NOT_OPTIMIZED
-||olea.direc5781946.pro^$all
-!+ NOT_OPTIMIZED
 ||oliberastense.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||oliver752.github.io^$all
@@ -20781,9 +20603,9 @@
 !+ NOT_OPTIMIZED
 ||olx-pay-tan.vercel.app^$all
 !+ NOT_OPTIMIZED
-||olx-pl.lmnoa.shop^$all
-!+ NOT_OPTIMIZED
 ||olx-verificacao.vercel.app^$all
+!+ NOT_OPTIMIZED
+||olx.30402010.sbs^$all
 !+ NOT_OPTIMIZED
 ||olx.allegrolokalnie.top^$all
 !+ NOT_OPTIMIZED
@@ -20821,27 +20643,15 @@
 !+ NOT_OPTIMIZED
 ||olx.o30303040.sbs^$all
 !+ NOT_OPTIMIZED
-||olx.o54134483.top^$all
-!+ NOT_OPTIMIZED
 ||olx.oe63rtaa.cfd^$all
 !+ NOT_OPTIMIZED
 ||olx.ofe.lol^$all
 !+ NOT_OPTIMIZED
-||olx.oferta029342049223.cfd^$all
-!+ NOT_OPTIMIZED
 ||olx.oferty24.cfd^$all
-!+ NOT_OPTIMIZED
-||olx.ospwpw.sbs^$all
 !+ NOT_OPTIMIZED
 ||olx.pi-oferta059301.top^$all
 !+ NOT_OPTIMIZED
 ||olx.pi-ogioszenie3287467121.shop^$all
-!+ NOT_OPTIMIZED
-||olx.pl-676.sbs^$all
-!+ NOT_OPTIMIZED
-||olx.pl-8752123.cfd^$all
-!+ NOT_OPTIMIZED
-||olx.pl-oferta81276832.shop^$all
 !+ NOT_OPTIMIZED
 ||olx.pl-payu-confirmation.buzz^$all
 !+ NOT_OPTIMIZED
@@ -20863,9 +20673,9 @@
 !+ NOT_OPTIMIZED
 ||olx.uppdw.sbs^$all
 !+ NOT_OPTIMIZED
-||olymp-stake.com^$all
+||olxpagamentos.vercel.app^$all
 !+ NOT_OPTIMIZED
-||om5gl-mn8-ptzl-zh95x-13-11-2026-aa.pages.dev^$all
+||olymp-stake.com^$all
 !+ NOT_OPTIMIZED
 ||omavero-fi.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -20878,6 +20688,8 @@
 ||omelhorastreio.com^$all
 !+ NOT_OPTIMIZED
 ||omgvd.com^$all
+!+ NOT_OPTIMIZED
+||oml-h29l.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||ommdemiioccxdsdx.basheer1.workers.dev^$all
 !+ NOT_OPTIMIZED
@@ -21022,6 +20834,8 @@
 ||oorth.bablisly.click^$all
 !+ NOT_OPTIMIZED
 ||oosoftlms.weebly.com^$all
+!+ NOT_OPTIMIZED
+||ooxgbzdbnscjg.kzl1.com^$all
 !+ NOT_OPTIMIZED
 ||op2-tec-authorized-docwmtm.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -21187,7 +21001,7 @@
 !+ NOT_OPTIMIZED
 ||ory-apps.github.io^$all
 !+ NOT_OPTIMIZED
-||os4vj-lys-zyiv-bl4v7-26-09-2026-aa.pages.dev^$all
+||os52xsv90-84626886160-651673042-f1b67xa0jpq-ixemgpvn.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||oscar-sun.gr^$all
 !+ NOT_OPTIMIZED
@@ -21208,6 +21022,8 @@
 ||otelcowebmall.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||otelkittur.com^$all
+!+ NOT_OPTIMIZED
+||oth-h29h.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||other-105799.square.site^$all
 !+ NOT_OPTIMIZED
@@ -21262,8 +21078,6 @@
 ||ovanglobal.com^$all
 !+ NOT_OPTIMIZED
 ||overenpostovinischrankyict.liveblog365.com^$all
-!+ NOT_OPTIMIZED
-||overstartoutlokmobil.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||ovh-dfh.web.app^$all
 !+ NOT_OPTIMIZED
@@ -21339,13 +21153,13 @@
 !+ NOT_OPTIMIZED
 ||p13rt.csb.app^$all
 !+ NOT_OPTIMIZED
-||p1chinchaonline.webcindario.com^$all
+||p1rkcd.icu^$all
 !+ NOT_OPTIMIZED
 ||p307a1.webwave.dev^$all
 !+ NOT_OPTIMIZED
 ||p4-cywqe4triosp4-m6usgshememtc34m-if-v6exp3-v4.metric.gstatic.com^$all
 !+ NOT_OPTIMIZED
-||p43he-he4-op3k-yhhy6-13-11-2026-aa.pages.dev^$all
+||p4g5f-5zk-geal-kpo03-24-11-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||p4v8c2z.pics^$all
 !+ NOT_OPTIMIZED
@@ -21386,8 +21200,6 @@
 ||page-ndxcdn.wixstudio.com^$all
 !+ NOT_OPTIMIZED
 ||page-review-0901513.firebaseapp.com^$all
-!+ NOT_OPTIMIZED
-||page.hub5724557.pro^$all
 !+ NOT_OPTIMIZED
 ||page11confirms.start.page^$all
 !+ NOT_OPTIMIZED
@@ -21563,8 +21375,6 @@
 !+ NOT_OPTIMIZED
 ||payconiq-app.web.app^$all
 !+ NOT_OPTIMIZED
-||paycore-confirmation44232.beer^$all
-!+ NOT_OPTIMIZED
 ||payee-authorities.com^$all
 !+ NOT_OPTIMIZED
 ||payee-review.firebaseapp.com^$all
@@ -21600,6 +21410,8 @@
 ||paypai.auth-online-usershield.com^$all
 !+ NOT_OPTIMIZED
 ||paypai.personal-user-protectdata.com^$all
+!+ NOT_OPTIMIZED
+||paypal-4389id.icu^$all
 !+ NOT_OPTIMIZED
 ||paypal-merchant.ru^$all
 !+ NOT_OPTIMIZED
@@ -21857,8 +21669,6 @@
 !+ NOT_OPTIMIZED
 ||pictoralsefarilogistics.web.app^$all
 !+ NOT_OPTIMIZED
-||picugwgydugdr5443456.vercel.app^$all
-!+ NOT_OPTIMIZED
 ||pidz.live^$all
 !+ NOT_OPTIMIZED
 ||pierredylan.com^$all
@@ -21919,8 +21729,6 @@
 !+ NOT_OPTIMIZED
 ||pl-6q3u-pkobiznes-firma.mozesz.net^$all
 !+ NOT_OPTIMIZED
-||pl-8752123.cfd^$all
-!+ NOT_OPTIMIZED
 ||pl-8c8n-pkobiznes.elektroniczna-bankowosc.com^$all
 !+ NOT_OPTIMIZED
 ||pl-8p4y-pkobiznes.elektroniczna-bankowosc.com^$all
@@ -21936,6 +21744,8 @@
 ||pl-payu-paczka.buzz^$all
 !+ NOT_OPTIMIZED
 ||pl-payu-paczka.shop^$all
+!+ NOT_OPTIMIZED
+||pl-payviaallegro83962864.cfd^$all
 !+ NOT_OPTIMIZED
 ||pl-poctzasd.weebly.com^$all
 !+ NOT_OPTIMIZED
@@ -22051,15 +21861,11 @@
 !+ NOT_OPTIMIZED
 ||pole-conformite-entreprise.com^$all
 !+ NOT_OPTIMIZED
-||polices-service.net^$all
-!+ NOT_OPTIMIZED
 ||policy-compliance-standards-hjyq.onrender.com^$all
 !+ NOT_OPTIMIZED
 ||policy-governance-services.onrender.com^$all
 !+ NOT_OPTIMIZED
 ||policy-integrity-solutions.onrender.com^$all
-!+ NOT_OPTIMIZED
-||policy-trust-assurance.onrender.com^$all
 !+ NOT_OPTIMIZED
 ||policy-verification-meta.start.page^$all
 !+ NOT_OPTIMIZED
@@ -22169,8 +21975,6 @@
 !+ NOT_OPTIMIZED
 ||portal-juridico.app^$all
 !+ NOT_OPTIMIZED
-||portal-juridico.click^$all
-!+ NOT_OPTIMIZED
 ||portal-liv-e-ap-p-ledger.typedream.app^$all
 !+ NOT_OPTIMIZED
 ||portal-logs.myportfolio.com^$all
@@ -22190,6 +21994,8 @@
 ||portal-stpmex.net^$all
 !+ NOT_OPTIMIZED
 ||portal.43.165.182.203.sslip.io^$all
+!+ NOT_OPTIMIZED
+||portal.clientejuridicoapp.digital^$all
 !+ NOT_OPTIMIZED
 ||portal.geralisensao.digital^$all
 !+ NOT_OPTIMIZED
@@ -22233,8 +22039,6 @@
 !+ NOT_OPTIMIZED
 ||portalnutrimania.com.br^$all
 !+ NOT_OPTIMIZED
-||portalonlinepj.digital^$all
-!+ NOT_OPTIMIZED
 ||portalpichinchaoport.lovable.app^$all
 !+ NOT_OPTIMIZED
 ||portalportalportalportalportal.edgeone.dev^$all
@@ -22252,8 +22056,6 @@
 ||poscaro.web.app^$all
 !+ NOT_OPTIMIZED
 ||positivitybuilders.com^$all
-!+ NOT_OPTIMIZED
-||post.shop343070.ch^$all
 !+ NOT_OPTIMIZED
 ||posta-478a7a.webflow.io^$all
 !+ NOT_OPTIMIZED
@@ -22431,6 +22233,8 @@
 !+ NOT_OPTIMIZED
 ||previewer.adalo.com^$all
 !+ NOT_OPTIMIZED
+||prezo.ai^$all
+!+ NOT_OPTIMIZED
 ||prihlasenikvasemuuctu.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||prijava-logare.firebaseapp.com^$all
@@ -22443,7 +22247,11 @@
 !+ NOT_OPTIMIZED
 ||primariasaravale.weebly.com^$all
 !+ NOT_OPTIMIZED
+||prime-assistance.com^$all
+!+ NOT_OPTIMIZED
 ||prime-europe.com^$all
+!+ NOT_OPTIMIZED
+||prime-factu-342.com^$all
 !+ NOT_OPTIMIZED
 ||prime-familly-assistance.com^$all
 !+ NOT_OPTIMIZED
@@ -22541,11 +22349,7 @@
 !+ NOT_OPTIMIZED
 ||profuserealisticplanes--five-nine.repl.co^$all
 !+ NOT_OPTIMIZED
-||programa.psoevinaros.com^$all
-!+ NOT_OPTIMIZED
 ||programabra.vercel.app^$all
-!+ NOT_OPTIMIZED
-||programmation-info.com^$all
 !+ NOT_OPTIMIZED
 ||proj-ac6e2.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -22554,8 +22358,6 @@
 ||project-6516846.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||project-6516846.web.app^$all
-!+ NOT_OPTIMIZED
-||project-cb5-yin.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||project-dapp.vercel.app^$all
 !+ NOT_OPTIMIZED
@@ -22582,8 +22384,6 @@
 ||promericaweb-iota.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||promo-do-dia-black-friday-da-magalu.vercel.app^$all
-!+ NOT_OPTIMIZED
-||promocaopanela.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||promociones-pc-ec-2026.gamer.gd^$all
 !+ NOT_OPTIMIZED
@@ -22654,6 +22454,8 @@
 ||protonmail-100554.square.site^$all
 !+ NOT_OPTIMIZED
 ||protonmail-108522.square.site^$all
+!+ NOT_OPTIMIZED
+||proveedoresbanrural.fullstep.app^$all
 !+ NOT_OPTIMIZED
 ||provide-ask-rabbywallat.wasmer.app^$all
 !+ NOT_OPTIMIZED
@@ -22785,8 +22587,6 @@
 !+ NOT_OPTIMIZED
 ||pub-0a634125d0bc49c4b256782bbc553fae.r2.dev^$all
 !+ NOT_OPTIMIZED
-||pub-0af924d95de648d685c57083125e0e1d.r2.dev^$all
-!+ NOT_OPTIMIZED
 ||pub-0b1b4754e32d4359b9a318e8133d30bc.r2.dev^$all
 !+ NOT_OPTIMIZED
 ||pub-0b61ca0aa6fe47a79b59a703950f9770.r2.dev^$all
@@ -22848,8 +22648,6 @@
 ||pub-12fdd7729d594e64a1c966c0eec35d18.r2.dev^$all
 !+ NOT_OPTIMIZED
 ||pub-13125263ee2e4bf5a7b38c70a3099e7f.r2.dev^$all
-!+ NOT_OPTIMIZED
-||pub-1336670279a3478fb11f3609f668ed37.r2.dev^$all
 !+ NOT_OPTIMIZED
 ||pub-13c508930e9e43e09a4f1dfd71d1d55b.r2.dev^$all
 !+ NOT_OPTIMIZED
@@ -23250,8 +23048,6 @@
 ||pub-44b7936caca94bf7b1b4bceab0ffc0b8.r2.dev^$all
 !+ NOT_OPTIMIZED
 ||pub-45f4523b469c4ea18afe1c70ebaabeda.r2.dev^$all
-!+ NOT_OPTIMIZED
-||pub-4629bee5fe1648658c7bb2c2e4aa7f96.r2.dev^$all
 !+ NOT_OPTIMIZED
 ||pub-46b74ca338bd48d0a1600866077da5c5.r2.dev^$all
 !+ NOT_OPTIMIZED
@@ -23947,8 +23743,6 @@
 !+ NOT_OPTIMIZED
 ||pub-9e779633eb404d3cae683c1b3afbd8a2.r2.dev^$all
 !+ NOT_OPTIMIZED
-||pub-9ea7ec4259674faaa6449307a76c75e6.r2.dev^$all
-!+ NOT_OPTIMIZED
 ||pub-9f65e9a08da64a87ae0cc31910c99428.r2.dev^$all
 !+ NOT_OPTIMIZED
 ||pub-9f7f2732b91145469da6c475d6b20c67.r2.dev^$all
@@ -24487,8 +24281,6 @@
 !+ NOT_OPTIMIZED
 ||pub-eceebbde34164c6a94e428fa59e8f396.r2.dev^$all
 !+ NOT_OPTIMIZED
-||pub-ed4436928a0f4db6a9860bf39f13ccf7.r2.dev^$all
-!+ NOT_OPTIMIZED
 ||pub-ed63458a17e048da8587e5eb322d4fa7.r2.dev^$all
 !+ NOT_OPTIMIZED
 ||pub-ed9a7c303a65428b82f6089516d7fd71.r2.dev^$all
@@ -24773,9 +24565,9 @@
 !+ NOT_OPTIMIZED
 ||q1x7b5m.pics^$all
 !+ NOT_OPTIMIZED
-||q43aw0vh.pages.dev^$all
+||q4302-jvi-hln9-eip9n-02-10-2026-hh.pages.dev^$all
 !+ NOT_OPTIMIZED
-||q7n-31h-j0bvo-cq9a-bos-15rt5.pages.dev^$all
+||q43aw0vh.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||q9r-zpd6ru-7zxe-9vk2j4-ap3w9.pages.dev^$all
 !+ NOT_OPTIMIZED
@@ -24787,13 +24579,15 @@
 !+ NOT_OPTIMIZED
 ||qaieoyureybre.weebly.com^$all
 !+ NOT_OPTIMIZED
-||qanzelo-mpt-zurvami-p4r7xe82.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||qareintreoplasder.weebly.com^$all
+!+ NOT_OPTIMIZED
+||qavfeno-mpt-zurmali-r8x4me69.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||qbaznhsjd.komi.io^$all
 !+ NOT_OPTIMIZED
 ||qbd.soundestlink.com^$all
+!+ NOT_OPTIMIZED
+||qbitship.com^$all
 !+ NOT_OPTIMIZED
 ||qcnz84ut.paperform.co^$all
 !+ NOT_OPTIMIZED
@@ -24801,11 +24595,11 @@
 !+ NOT_OPTIMIZED
 ||qdirjj.webwave.dev^$all
 !+ NOT_OPTIMIZED
+||qeactxpoku-vcdjwovgs-762519757-681031268233-4dlrisvypj.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||qefwegthtweqqewrg-qewretyhtrweqw4rs3r.teemill.com^$all
 !+ NOT_OPTIMIZED
 ||qelxarivo.com^$all
-!+ NOT_OPTIMIZED
-||qenmero-mpt-fuzqelo-h4d9ka71.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||qhj39hfxqftr.clickfunnels.com^$all
 !+ NOT_OPTIMIZED
@@ -24863,8 +24657,6 @@
 !+ NOT_OPTIMIZED
 ||qrapp-dce00.web.app^$all
 !+ NOT_OPTIMIZED
-||qrqh5-d78-c3ln-lsjao-27-09-2026-hh.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||qrscansecure.com^$all
 !+ NOT_OPTIMIZED
 ||qrunlmtd.com^$all
@@ -24880,16 +24672,6 @@
 ||qtrlkh.web.app^$all
 !+ NOT_OPTIMIZED
 ||qu2cvb.webwave.dev^$all
-!+ NOT_OPTIMIZED
-||qualification-attainment-baee.s2446-8c1.workers.dev^$all
-!+ NOT_OPTIMIZED
-||qualification-criterion-64c4.s2446-8c1.workers.dev^$all
-!+ NOT_OPTIMIZED
-||qualification-excellence-a87f.s2447.workers.dev^$all
-!+ NOT_OPTIMIZED
-||qualification-merit-343b.s2447.workers.dev^$all
-!+ NOT_OPTIMIZED
-||qualification-prestige-45e2.s2447.workers.dev^$all
 !+ NOT_OPTIMIZED
 ||quanxinyin.com^$all
 !+ NOT_OPTIMIZED
@@ -24979,8 +24761,6 @@
 !+ NOT_OPTIMIZED
 ||qzbhja.webwave.dev^$all
 !+ NOT_OPTIMIZED
-||r-card-service.at^$all
-!+ NOT_OPTIMIZED
 ||r-web-2a3a9.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||r-web-2a3a9.web.app^$all
@@ -24994,8 +24774,6 @@
 ||r1r.954.mytemp.website^$all
 !+ NOT_OPTIMIZED
 ||r224.msdo.ch^$all
-!+ NOT_OPTIMIZED
-||r24ew.pics^$all
 !+ NOT_OPTIMIZED
 ||r4e5tw.pics^$all
 !+ NOT_OPTIMIZED
@@ -25117,6 +24895,8 @@
 !+ NOT_OPTIMIZED
 ||rbbtsn0w.gb.net^$all
 !+ NOT_OPTIMIZED
+||rbd-e4bnm-rjz-5li72-3nsl1.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||rbfcvn-vsa.icu^$all
 !+ NOT_OPTIMIZED
 ||rbshc.cn^$all
@@ -25171,8 +24951,6 @@
 !+ NOT_OPTIMIZED
 ||rdudeboygay.web.app^$all
 !+ NOT_OPTIMIZED
-||rdxn0-hcq-9yz1-yoscw-08-10-2026-aa.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||re-metaverify.start.page^$all
 !+ NOT_OPTIMIZED
 ||re-register-device.firebaseapp.com^$all
@@ -25214,8 +24992,6 @@
 ||realcrm365.com^$all
 !+ NOT_OPTIMIZED
 ||realistic-salmon-jcwrstgb.edgeone.app^$all
-!+ NOT_OPTIMIZED
-||realizar-plataforma-24horas.com^$all
 !+ NOT_OPTIMIZED
 ||realorigin.org^$all
 !+ NOT_OPTIMIZED
@@ -25443,6 +25219,8 @@
 !+ NOT_OPTIMIZED
 ||regentnegombo.lk^$all
 !+ NOT_OPTIMIZED
+||regis43pichin2026tbs11-17td6543.vercel.app^$all
+!+ NOT_OPTIMIZED
 ||register-yourdevice.com^$all
 !+ NOT_OPTIMIZED
 ||register.iqrealm.net^$all
@@ -25476,6 +25254,8 @@
 ||registro-digital-2026-ayrbm.cr-web.workers.dev^$all
 !+ NOT_OPTIMIZED
 ||registro-municipalidad-argtb-2026.cr-web.workers.dev^$all
+!+ NOT_OPTIMIZED
+||registro.financiamientoempresarialweb.click^$all
 !+ NOT_OPTIMIZED
 ||registroheca.com.ar^$all
 !+ NOT_OPTIMIZED
@@ -25529,11 +25309,11 @@
 !+ NOT_OPTIMIZED
 ||reload-page-manual-10097478233.web.app^$all
 !+ NOT_OPTIMIZED
+||remboursement-confirmation-vinted.bolt.host^$all
+!+ NOT_OPTIMIZED
 ||remede-1dc91.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||remede-1dc91.web.app^$all
-!+ NOT_OPTIMIZED
-||remittanceadvice-18g8-w59q2.w-l2bsgk.workers.dev^$all
 !+ NOT_OPTIMIZED
 ||remoinertunesole.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -25564,6 +25344,8 @@
 ||renouveler-mon-abonnement.xyz^$all
 !+ NOT_OPTIMIZED
 ||renouvelez-votre-espace.com^$all
+!+ NOT_OPTIMIZED
+||renouvellement-gestion-video.com^$all
 !+ NOT_OPTIMIZED
 ||renouvellement-pius.bolt.host^$all
 !+ NOT_OPTIMIZED
@@ -25701,6 +25483,8 @@
 !+ NOT_OPTIMIZED
 ||retractations-prime.com^$all
 !+ NOT_OPTIMIZED
+||retrait-colis-poste-suisse.bolt.host^$all
+!+ NOT_OPTIMIZED
 ||retrieve-2d6f3.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||retrieve-2d6f3.web.app^$all
@@ -25711,19 +25495,7 @@
 !+ NOT_OPTIMIZED
 ||returnersres.weebly.com^$all
 !+ NOT_OPTIMIZED
-||revalidate-consent-540b.s3344.workers.dev^$all
-!+ NOT_OPTIMIZED
-||revalidate-document-405a.s3346.workers.dev^$all
-!+ NOT_OPTIMIZED
-||revalidate-record-dc56.s3346.workers.dev^$all
-!+ NOT_OPTIMIZED
-||revalidate-status-3f51.s3346.workers.dev^$all
-!+ NOT_OPTIMIZED
 ||revenuetax-irsdocx.work.gd^$all
-!+ NOT_OPTIMIZED
-||reverification-precision-5f5d.s2469-d81.workers.dev^$all
-!+ NOT_OPTIMIZED
-||reverification-provenance-cdc3.s2467-05b.workers.dev^$all
 !+ NOT_OPTIMIZED
 ||reversemortgagesinbc.flywheelstaging.com^$all
 !+ NOT_OPTIMIZED
@@ -25803,8 +25575,6 @@
 !+ NOT_OPTIMIZED
 ||reviews-connect-cloudbeds-hotel-cbht.bolt.host^$all
 !+ NOT_OPTIMIZED
-||revision-2838--validar-info394.replit.app^$all
-!+ NOT_OPTIMIZED
 ||revistadecisiones.com^$all
 !+ NOT_OPTIMIZED
 ||revo-wallet.gitbook.io^$all
@@ -25865,6 +25635,8 @@
 !+ NOT_OPTIMIZED
 ||ribnxnholdlogen.gitbook.io^$all
 !+ NOT_OPTIMIZED
+||richm-dpi-9o83-47rjy-22-11-2026-aa.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||ridgewaykite.com^$all
 !+ NOT_OPTIMIZED
 ||rieliu.howtofixsocialsecurity.com^$all
@@ -25874,6 +25646,8 @@
 ||rihabpc.com^$all
 !+ NOT_OPTIMIZED
 ||ringkas.kemdikbud.go.id^$all
+!+ NOT_OPTIMIZED
+||rinnovare.arubagestione.cc^$all
 !+ NOT_OPTIMIZED
 ||rinnovare.arubagestione.com^$all
 !+ NOT_OPTIMIZED
@@ -25898,6 +25672,8 @@
 ||rjjohnson.net^$all
 !+ NOT_OPTIMIZED
 ||rjrsinc.com^$all
+!+ NOT_OPTIMIZED
+||rkbagrointl.com^$all
 !+ NOT_OPTIMIZED
 ||rkt.us^$all
 !+ NOT_OPTIMIZED
@@ -25981,11 +25757,11 @@
 !+ NOT_OPTIMIZED
 ||roblox.com.ge^$all
 !+ NOT_OPTIMIZED
-||roblox.com.kz^$all
+||roblox.com.ml^$all
 !+ NOT_OPTIMIZED
 ||roblox.com.py^$all
 !+ NOT_OPTIMIZED
-||roblox.com.ss^$all
+||roblox.com.sy^$all
 !+ NOT_OPTIMIZED
 ||roblox.com.ug^$all
 !+ NOT_OPTIMIZED
@@ -25993,11 +25769,9 @@
 !+ NOT_OPTIMIZED
 ||roblox.gs^$all
 !+ NOT_OPTIMIZED
-||roblox.rw^$all
-!+ NOT_OPTIMIZED
 ||roblox.so^$all
 !+ NOT_OPTIMIZED
-||roblox.ss^$all
+||roblox.zzzzhub.net^$all
 !+ NOT_OPTIMIZED
 ||robloxc.com.es^$all
 !+ NOT_OPTIMIZED
@@ -26012,6 +25786,8 @@
 ||rockycollado4403.myportfolio.com^$all
 !+ NOT_OPTIMIZED
 ||rodonaves-site3651947000187357-rastreamento-pacotes-87354.vercel.app^$all
+!+ NOT_OPTIMIZED
+||roe-h29e.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||roesmeraldas.com^$all
 !+ NOT_OPTIMIZED
@@ -26099,11 +25875,11 @@
 !+ NOT_OPTIMIZED
 ||rp3.mockplus.com^$all
 !+ NOT_OPTIMIZED
+||rpjuaa09x-121991589847-adngmjb-2480233056.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||rplg.co^$all
 !+ NOT_OPTIMIZED
 ||rpu4sc.webwave.dev^$all
-!+ NOT_OPTIMIZED
-||rqvxn8p63-5m2w7zt-9j4d1g-vk2831.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||rs-309.us-south.cf.appdomain.cloud^$all
 !+ NOT_OPTIMIZED
@@ -26137,9 +25913,13 @@
 !+ NOT_OPTIMIZED
 ||ruggedshells.com^$all
 !+ NOT_OPTIMIZED
+||rulvako-vazkelo-morkumo.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||rumania-5gangs.web.app^$all
 !+ NOT_OPTIMIZED
 ||rumaniake.web.app^$all
+!+ NOT_OPTIMIZED
+||rumkelo-vazmori-lurkumo.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||runanduseooo1.weebly.com^$all
 !+ NOT_OPTIMIZED
@@ -26179,6 +25959,8 @@
 !+ NOT_OPTIMIZED
 ||rwbpyjur.web.app^$all
 !+ NOT_OPTIMIZED
+||rwd-h29d.vercel.app^$all
+!+ NOT_OPTIMIZED
 ||rwidamouadohtm.com^$all
 !+ NOT_OPTIMIZED
 ||ryanml.github.io^$all
@@ -26212,6 +25994,8 @@
 ||s13.view.sfmc-marketing.com^$all
 !+ NOT_OPTIMIZED
 ||s1991067.pro^$all
+!+ NOT_OPTIMIZED
+||s1s27-3dv-dt2h-b2r41-23-11-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||s2w3wc.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -26341,8 +26125,6 @@
 !+ NOT_OPTIMIZED
 ||santhividyalayaicse.com^$all
 !+ NOT_OPTIMIZED
-||santmxpresta.webcindario.com^$all
-!+ NOT_OPTIMIZED
 ||santos-99117.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||santos-99117.web.app^$all
@@ -26397,8 +26179,6 @@
 !+ NOT_OPTIMIZED
 ||sbc-carid.vpass.smcbnokkiardia.com^$all
 !+ NOT_OPTIMIZED
-||sbc-verifier-sign-in-5383d9.webflow.io^$all
-!+ NOT_OPTIMIZED
 ||sbc-verifier-sign-in-62985d.webflow.io^$all
 !+ NOT_OPTIMIZED
 ||sbc-verifier-sign-in-9467a8.webflow.io^$all
@@ -26421,8 +26201,6 @@
 !+ NOT_OPTIMIZED
 ||sbi-sesh.cfd^$all
 !+ NOT_OPTIMIZED
-||sbi-sevcs.cfd^$all
-!+ NOT_OPTIMIZED
 ||sbi-srees.cfd^$all
 !+ NOT_OPTIMIZED
 ||sbofaeddprepaid.w3spaces.com^$all
@@ -26434,6 +26212,8 @@
 ||scans-qr.com^$all
 !+ NOT_OPTIMIZED
 ||scaof.com^$all
+!+ NOT_OPTIMIZED
+||scbi8.top^$all
 !+ NOT_OPTIMIZED
 ||scceure-well05access.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -26545,6 +26325,8 @@
 !+ NOT_OPTIMIZED
 ||secure-a-onlinenewpayee.com^$all
 !+ NOT_OPTIMIZED
+||secure-act-esl.cfd^$all
+!+ NOT_OPTIMIZED
 ||secure-anew-onlinepayee.com^$all
 !+ NOT_OPTIMIZED
 ||secure-attmail-link.pory.app^$all
@@ -26560,6 +26342,8 @@
 ||secure-login-09.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||secure-meta-business.start.page^$all
+!+ NOT_OPTIMIZED
+||secure-netcoins.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||secure-page-2023.start.page^$all
 !+ NOT_OPTIMIZED
@@ -26599,8 +26383,6 @@
 !+ NOT_OPTIMIZED
 ||secureaunthentificattion.w3spaces.com^$all
 !+ NOT_OPTIMIZED
-||secured-document-authenticator.bolt.host^$all
-!+ NOT_OPTIMIZED
 ||secured-pdf.s3.ca-central-1.amazonaws.com^$all
 !+ NOT_OPTIMIZED
 ||secured-prompt.pages.dev^$all
@@ -26631,6 +26413,8 @@
 !+ NOT_OPTIMIZED
 ||securinotice.start.page^$all
 !+ NOT_OPTIMIZED
+||securite-acces-espacepersonnel.bolt.host^$all
+!+ NOT_OPTIMIZED
 ||securite-universite-paris-saclay.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||security-app-payee.firebaseapp.com^$all
@@ -26660,6 +26444,8 @@
 ||security-server-stat-06oa.bolt.host^$all
 !+ NOT_OPTIMIZED
 ||security-server-stat-3gou.bolt.host^$all
+!+ NOT_OPTIMIZED
+||security-server-stat-g316.bolt.host^$all
 !+ NOT_OPTIMIZED
 ||security-server-stat-izjw.bolt.host^$all
 !+ NOT_OPTIMIZED
@@ -26705,22 +26491,6 @@
 !+ NOT_OPTIMIZED
 ||sekof-55b59.web.app^$all
 !+ NOT_OPTIMIZED
-||selliue-3ae-12.odakeegan74330j2.workers.dev^$all
-!+ NOT_OPTIMIZED
-||selliue-3ae-16.odakeegan74330j2.workers.dev^$all
-!+ NOT_OPTIMIZED
-||selliue-3ae-19.odakeegan74330j2.workers.dev^$all
-!+ NOT_OPTIMIZED
-||selliue-3ae-2.odakeegan74330j2.workers.dev^$all
-!+ NOT_OPTIMIZED
-||selliue-3ae-3.odakeegan74330j2.workers.dev^$all
-!+ NOT_OPTIMIZED
-||selliue-3ae-4.odakeegan74330j2.workers.dev^$all
-!+ NOT_OPTIMIZED
-||selliue-3ae-6.odakeegan74330j2.workers.dev^$all
-!+ NOT_OPTIMIZED
-||selliue-3ae-9.odakeegan74330j2.workers.dev^$all
-!+ NOT_OPTIMIZED
 ||selvamedic.com^$all
 !+ NOT_OPTIMIZED
 ||semolaysoyutsedfgdgrd-8510.twil.io^$all
@@ -26746,8 +26516,6 @@
 ||sentinelcontact.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||seosuperpoweragfr.firebaseapp.com^$all
-!+ NOT_OPTIMIZED
-||separate-apricot-hbdffwuz.edgeone.dev^$all
 !+ NOT_OPTIMIZED
 ||sepctrumupgradenow.weebly.com^$all
 !+ NOT_OPTIMIZED
@@ -26981,8 +26749,6 @@
 !+ NOT_OPTIMIZED
 ||sfonline43.weebly.com^$all
 !+ NOT_OPTIMIZED
-||sfopr.github.io^$all
-!+ NOT_OPTIMIZED
 ||sfr.hwf.temporary.site^$all
 !+ NOT_OPTIMIZED
 ||sfr.info^$all
@@ -27097,8 +26863,6 @@
 !+ NOT_OPTIMIZED
 ||shemalepornreview.com^$all
 !+ NOT_OPTIMIZED
-||shengfataoci.com^$all
-!+ NOT_OPTIMIZED
 ||shidiaodaxianging.icu^$all
 !+ NOT_OPTIMIZED
 ||shieldpoint.live^$all
@@ -27122,8 +26886,6 @@
 ||shopee-br.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||shopee-loja.vercel.app^$all
-!+ NOT_OPTIMIZED
-||shopeeapp.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||shopeebr.lovable.app^$all
 !+ NOT_OPTIMIZED
@@ -27162,8 +26924,6 @@
 ||shriramteleinfra.com^$all
 !+ NOT_OPTIMIZED
 ||shristingo.com^$all
-!+ NOT_OPTIMIZED
-||shrtknto.mom^$all
 !+ NOT_OPTIMIZED
 ||shtewi.ch^$all
 !+ NOT_OPTIMIZED
@@ -27243,6 +27003,8 @@
 !+ NOT_OPTIMIZED
 ||simple-security-page--aphroditesaless.replit.app^$all
 !+ NOT_OPTIMIZED
+||simplegrovepath.life^$all
+!+ NOT_OPTIMIZED
 ||simplescte.com^$all
 !+ NOT_OPTIMIZED
 ||simpleweb.vn^$all
@@ -27252,8 +27014,6 @@
 ||sinalizabr.com^$all
 !+ NOT_OPTIMIZED
 ||singingfiles.com^$all
-!+ NOT_OPTIMIZED
-||sinofair2008.com^$all
 !+ NOT_OPTIMIZED
 ||sinup.mir.quest^$all
 !+ NOT_OPTIMIZED
@@ -27343,6 +27103,8 @@
 !+ NOT_OPTIMIZED
 ||site235744746.fo.team^$all
 !+ NOT_OPTIMIZED
+||site54f9e71cq.kig0.com^$all
+!+ NOT_OPTIMIZED
 ||sitebildzdemoldd.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||sitebildzdemood.firebaseapp.com^$all
@@ -27362,6 +27124,8 @@
 ||sjfkeno.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||sjfkeno.web.app^$all
+!+ NOT_OPTIMIZED
+||sjh-o37ew1-xu7l9z-32yhgg.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||sjkhfdf.carrd.co^$all
 !+ NOT_OPTIMIZED
@@ -27520,6 +27284,8 @@
 ||smsorangesmsmessage.myfreesites.net^$all
 !+ NOT_OPTIMIZED
 ||smsrewarder.com^$all
+!+ NOT_OPTIMIZED
+||snapchat.academy^$all
 !+ NOT_OPTIMIZED
 ||snapchatunlocker1.weebly.com^$all
 !+ NOT_OPTIMIZED
@@ -27719,8 +27485,6 @@
 !+ NOT_OPTIMIZED
 ||sp10ct-rurek-biz8-folim-maven.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp10ct-valem-biz8-lurek-fodin.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||sp10ct-xorev-biz8-zurem-kalin.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||sp11ct-hesdok-biz8-pravor-lamvik.pages.dev^$all
@@ -27746,8 +27510,6 @@
 ||sp11ct-polnix-biz8-zarsel-havrek.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||sp11ct-quarsik-biz8-drelon-maxvir.pages.dev^$all
-!+ NOT_OPTIMIZED
-||sp11ct-renvik-biz8-kolmar-zefran.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||sp11ct-torzan-biz8-felkor-drunel.pages.dev^$all
 !+ NOT_OPTIMIZED
@@ -27787,11 +27549,11 @@
 !+ NOT_OPTIMIZED
 ||sp12ct-pramik-biz-zoldor-kersel.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp12ct-prasik-biz-zemnor-lovdek.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||sp12ct-vardor-biz-helsik-zamnor.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||sp12ct-varsor-biz-kendik-zolmar.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp12ct-versik-biz-holdem-pravlor.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||sp159778.sitebeat.crazydomains.com^$all
 !+ NOT_OPTIMIZED
@@ -27805,19 +27567,21 @@
 !+ NOT_OPTIMIZED
 ||sp19ct7-vurem-biz-salek-donis.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp1ct10-derval-biz-zumko-qerla.pages.dev^$all
+||sp1ct10-bunrek-biz-nemzo-pelti.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp1ct10-kurva-biz-zelto-mekni.pages.dev^$all
+||sp1ct10-bunval-biz-rumqi-zavto.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp1ct10-lurva-biz-kelno-zemti.pages.dev^$all
+||sp1ct10-derrek-biz-zurqi-nemto.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp1ct10-murva-biz-kelto-zavri.pages.dev^$all
+||sp1ct10-jelval-biz-qavzo-zemri.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp1ct10-nelva-biz-zurko-temvi.pages.dev^$all
+||sp1ct10-junrek-biz-lumzo-zavti.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp1ct10-ravro-biz-zunvi-kelma.pages.dev^$all
+||sp1ct10-nurvek-biz-telzo-qemri.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp1ct10-zemra-biz-vulko-norti.pages.dev^$all
+||sp1ct10-purval-biz-lumri-qento.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp20ct10-melviro-biz-tunako.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||sp211315.sitebeat.crazydomains.com^$all
 !+ NOT_OPTIMIZED
@@ -27829,23 +27593,7 @@
 !+ NOT_OPTIMIZED
 ||sp280715.sitebeat.crazydomains.com^$all
 !+ NOT_OPTIMIZED
-||sp28ct11-rumzilo-biz-kavmoro.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||sp29ct-lavqen-biz-forsik-merkal.pages.dev^$all
-!+ NOT_OPTIMIZED
-||sp30ct11-davlako-biz.pages.dev^$all
-!+ NOT_OPTIMIZED
-||sp30ct11-dulzelo-biz.pages.dev^$all
-!+ NOT_OPTIMIZED
-||sp30ct11-morzaro-biz.pages.dev^$all
-!+ NOT_OPTIMIZED
-||sp30ct11-zorkzuni-biz.pages.dev^$all
-!+ NOT_OPTIMIZED
-||sp30ct11-zulrako-biz.pages.dev^$all
-!+ NOT_OPTIMIZED
-||sp30ct11-zulvako-biz.pages.dev^$all
-!+ NOT_OPTIMIZED
-||sp33ct-nemaki-biz-dunaro-fudeki.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||sp36169.sitebeat.crazydomains.com^$all
 !+ NOT_OPTIMIZED
@@ -27869,59 +27617,117 @@
 !+ NOT_OPTIMIZED
 ||sp5108.craftum.io^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-delmaku-biz.pages.dev^$all
+||sp5ct12-davkori-biz-635.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-delmavo-biz.pages.dev^$all
+||sp5ct12-davkumo-biz-cne.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-dormavo-biz.pages.dev^$all
+||sp5ct12-davluno-biz.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-dulzari-biz.pages.dev^$all
+||sp5ct12-dazvako-biz-7xv.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-kavmero-biz.pages.dev^$all
+||sp5ct12-dazvumi-biz.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-kavzelo-biz.pages.dev^$all
+||sp5ct12-delmuko-biz-4tu.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-kavzumi-biz.pages.dev^$all
+||sp5ct12-dormavi-biz-6bq.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-kazvani-biz.pages.dev^$all
+||sp5ct12-dulmavo-biz.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-kormavi-biz.pages.dev^$all
+||sp5ct12-durmazo-biz.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-kurmero-biz.pages.dev^$all
+||sp5ct12-kazmero-biz-dc4.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-lermaku-biz.pages.dev^$all
+||sp5ct12-kelzumo-biz.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-lorkavo-biz.pages.dev^$all
+||sp5ct12-kormelo-biz-6zf.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-lurmeko-biz.pages.dev^$all
+||sp5ct12-kurvako-biz-5ue.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-luzkaro-biz.pages.dev^$all
+||sp5ct12-lavkaro-biz.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-melvako-biz.pages.dev^$all
+||sp5ct12-lavmori-biz.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-merkulo-biz.pages.dev^$all
+||sp5ct12-lavzako-biz.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-morkelo-biz.pages.dev^$all
+||sp5ct12-lomvani-biz.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-mulkelo-biz.pages.dev^$all
+||sp5ct12-lomzaro-biz.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-rumkavo-biz-7ij.pages.dev^$all
+||sp5ct12-lorkuni-biz-9xi.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-rumvelo-biz.pages.dev^$all
+||sp5ct12-lumvako-biz-10o.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-velmari-biz.pages.dev^$all
+||sp5ct12-lurmero-biz-1tl.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-vemrako-biz.pages.dev^$all
+||sp5ct12-mavkelo-biz-b8d.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-venkori-biz.pages.dev^$all
+||sp5ct12-mavkori-biz-cvh.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-zarkelo-biz.pages.dev^$all
+||sp5ct12-mavkumo-biz.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-zermaku-biz.pages.dev^$all
+||sp5ct12-mavzelo-biz-52e.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-zorkuni-biz-9xs.pages.dev^$all
+||sp5ct12-melvori-biz-5zf.pages.dev^$all
 !+ NOT_OPTIMIZED
-||sp5ct12-zurmelo-biz.pages.dev^$all
+||sp5ct12-mervaro-biz.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-mervelo-biz-5ry.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-morkelo-biz-a1c.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-morkuni-biz-caq.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-ravzuko-biz.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-ravzuni-biz-aui.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-rulvako-biz-cb4.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-rulzuko-biz.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-rumkori-biz-8s5.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-rumvori-biz-905.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-rumvori-biz-a8v.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-rumvuko-biz.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-varkmelo-biz.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-varkuni-biz-4ez.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-varkzelo-biz-aiv.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-vazlori-biz.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-vemkulo-biz.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-vemzelo-biz-axq.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-vemzumo-biz.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-vulkaro-biz-5tz.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-vulmero-biz-a3r.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-vulzari-biz-cl4.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-zalvuko-biz.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-zalvumi-biz.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-zankavo-biz-cne.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-zavkumo-biz-eel.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-zavlori-biz-3lf.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-zelvori-biz.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-zumkavi-biz.pages.dev^$all
+!+ NOT_OPTIMIZED
+||sp5ct12-zumzari-biz.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||sp624533.sitebeat.crazydomains.com^$all
 !+ NOT_OPTIMIZED
@@ -28015,9 +27821,13 @@
 !+ NOT_OPTIMIZED
 ||spectronelectronics.com^$all
 !+ NOT_OPTIMIZED
+||speedkit.de^$all
+!+ NOT_OPTIMIZED
 ||spemail5.online^$all
 !+ NOT_OPTIMIZED
 ||spf-finances-belgium.com^$all
+!+ NOT_OPTIMIZED
+||spf75.com^$all
 !+ NOT_OPTIMIZED
 ||spicegirls-collection.com^$all
 !+ NOT_OPTIMIZED
@@ -28125,8 +27935,6 @@
 !+ NOT_OPTIMIZED
 ||ssomyupholdscdn.wixstudio.com^$all
 !+ NOT_OPTIMIZED
-||ssomyusauppholdcdn.wixstudio.com^$all
-!+ NOT_OPTIMIZED
 ||ssos-ehess.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||ssostart-trezxr.wixstudio.com^$all
@@ -28203,6 +28011,8 @@
 !+ NOT_OPTIMIZED
 ||starteds-bridgecdn.wixstudio.com^$all
 !+ NOT_OPTIMIZED
+||starteled.iceiy.com^$all
+!+ NOT_OPTIMIZED
 ||startetrzer.wixstudio.com^$all
 !+ NOT_OPTIMIZED
 ||starthub.framer.website^$all
@@ -28245,8 +28055,6 @@
 !+ NOT_OPTIMIZED
 ||static-website-environment--docu-sign-auth.replit.app^$all
 !+ NOT_OPTIMIZED
-||stationnement-antai-gouv-infractions.cenyzubov.sk^$all
-!+ NOT_OPTIMIZED
 ||stationnement-antai-gouv-infractions.chp.nu^$all
 !+ NOT_OPTIMIZED
 ||stationnement-antai-gouv-infractions.g-stav.eu^$all
@@ -28280,8 +28088,6 @@
 ||step4-30f38.web.app^$all
 !+ NOT_OPTIMIZED
 ||step5-62e6a.firebaseapp.com^$all
-!+ NOT_OPTIMIZED
-||step5-62e6a.web.app^$all
 !+ NOT_OPTIMIZED
 ||stepp10-98e14.web.app^$all
 !+ NOT_OPTIMIZED
@@ -28375,13 +28181,9 @@
 !+ NOT_OPTIMIZED
 ||strewn-liquor.000webhostapp.com^$all
 !+ NOT_OPTIMIZED
-||strnmtks.scvhnhrhs.workers.dev^$all
-!+ NOT_OPTIMIZED
 ||strong-beige-owl.31-22-4-101.cpanel.site^$all
 !+ NOT_OPTIMIZED
 ||stroygeotrans.ru^$all
-!+ NOT_OPTIMIZED
-||strutsupportsystems.com^$all
 !+ NOT_OPTIMIZED
 ||sttrt-leddger-strt.webflow.io^$all
 !+ NOT_OPTIMIZED
@@ -28421,8 +28223,6 @@
 !+ NOT_OPTIMIZED
 ||submitted.formspark.io^$all
 !+ NOT_OPTIMIZED
-||substantiating-accuracy-7513.s2472-4ac.workers.dev^$all
-!+ NOT_OPTIMIZED
 ||succesjuissif.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||sucivegub.oinogd.click^$all
@@ -28438,8 +28238,6 @@
 ||sui-slush-dev.webflow.io^$all
 !+ NOT_OPTIMIZED
 ||suiteapp-trezrr.wixstudio.com^$all
-!+ NOT_OPTIMIZED
-||suiteapp-trxor.wixstudio.com^$all
 !+ NOT_OPTIMIZED
 ||suiteapps-faqs.wixstudio.com^$all
 !+ NOT_OPTIMIZED
@@ -28489,11 +28287,13 @@
 !+ NOT_OPTIMIZED
 ||sunrisemail456.flazio.online^$all
 !+ NOT_OPTIMIZED
-||sunshine-mirror-message.lovable.app^$all
+||sup-robertgaulin359.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||super-sim3.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||super-simm.vercel.app^$all
+!+ NOT_OPTIMIZED
+||superdack.se^$all
 !+ NOT_OPTIMIZED
 ||superimpose-empirical.task-tracker.live^$all
 !+ NOT_OPTIMIZED
@@ -28508,8 +28308,6 @@
 ||supfra.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||supfra.web.app^$all
-!+ NOT_OPTIMIZED
-||suportechat1.com^$all
 !+ NOT_OPTIMIZED
 ||suportedigitalnetpj.com^$all
 !+ NOT_OPTIMIZED
@@ -28533,13 +28331,7 @@
 !+ NOT_OPTIMIZED
 ||supp0rt-ovh.web.app^$all
 !+ NOT_OPTIMIZED
-||supplemental-steps-cf49.abubakari-kalinyi23.workers.dev^$all
-!+ NOT_OPTIMIZED
-||supplemental-topics-bc24.andrew-andrew23.workers.dev^$all
-!+ NOT_OPTIMIZED
 ||supplieradvisor.ciamlogin.com^$all
-!+ NOT_OPTIMIZED
-||supply-aided-ki4qd2e.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||suppors-metabusiness.pages.dev^$all
 !+ NOT_OPTIMIZED
@@ -28582,6 +28374,10 @@
 ||support-utilisateur-navig.com^$all
 !+ NOT_OPTIMIZED
 ||support.io-rb.fr^$all
+!+ NOT_OPTIMIZED
+||support074.agencyconnectnetwork.com^$all
+!+ NOT_OPTIMIZED
+||support088.agencyconnectnetwork.com^$all
 !+ NOT_OPTIMIZED
 ||support6518465.clickfunnels.com^$all
 !+ NOT_OPTIMIZED
@@ -28648,10 +28444,6 @@
 ||susimjk.de^$all
 !+ NOT_OPTIMIZED
 ||suspension-hollywood-criticism-mount.trycloudflare.com^$all
-!+ NOT_OPTIMIZED
-||sustain-guide-tzfwmow.pages.dev^$all
-!+ NOT_OPTIMIZED
-||sustain-uphold-k8k74jw.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||suyashtechnologies.com^$all
 !+ NOT_OPTIMIZED
@@ -28753,6 +28545,8 @@
 !+ NOT_OPTIMIZED
 ||symlmy.com^$all
 !+ NOT_OPTIMIZED
+||syn420nas.synology.me^$all
+!+ NOT_OPTIMIZED
 ||syneoshealthlondon.co.uk.admin-mcas.ms^$all
 !+ NOT_OPTIMIZED
 ||syneoshealthlondon.co.uk.mcas.ms^$all
@@ -28783,6 +28577,8 @@
 !+ NOT_OPTIMIZED
 ||szolgaltatasok-elektronikus.com^$all
 !+ NOT_OPTIMIZED
+||szonunraz-kn01l3tgdw-uniwammsdj-048709865332.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||t-bp-ceo.novopayment.net^$all
 !+ NOT_OPTIMIZED
 ||t-mobil-28c13.firebaseapp.com^$all
@@ -28790,8 +28586,6 @@
 ||t-mobil-28c13.web.app^$all
 !+ NOT_OPTIMIZED
 ||t-mobile.bhvao.shop^$all
-!+ NOT_OPTIMIZED
-||t-mobile.bhvar.shop^$all
 !+ NOT_OPTIMIZED
 ||t-mobile.bhvat.shop^$all
 !+ NOT_OPTIMIZED
@@ -28807,6 +28601,8 @@
 !+ NOT_OPTIMIZED
 ||t.yesware.com^$all
 !+ NOT_OPTIMIZED
+||t2dqni.top^$all
+!+ NOT_OPTIMIZED
 ||t3xglm.webwave.dev^$all
 !+ NOT_OPTIMIZED
 ||t645.weebly.com^$all
@@ -28818,6 +28614,8 @@
 ||t8hhn9.webwave.dev^$all
 !+ NOT_OPTIMIZED
 ||t8sx5sgl4uc1pn.pages.dev^$all
+!+ NOT_OPTIMIZED
+||t9pa4-qy7-dvwf-mrpb0-24-11-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||taamzaamsteamworkspace.myclickfunnels.com^$all
 !+ NOT_OPTIMIZED
@@ -28941,8 +28739,6 @@
 !+ NOT_OPTIMIZED
 ||teamdiary.web.app^$all
 !+ NOT_OPTIMIZED
-||teamliftss.com^$all
-!+ NOT_OPTIMIZED
 ||teams-turboleague.com^$all
 !+ NOT_OPTIMIZED
 ||teams.de-php.info^$all
@@ -28951,9 +28747,9 @@
 !+ NOT_OPTIMIZED
 ||teamweb45.weebly.com^$all
 !+ NOT_OPTIMIZED
-||tebit.oblg5783104.pro^$all
-!+ NOT_OPTIMIZED
 ||tec-brandschutz.de^$all
+!+ NOT_OPTIMIZED
+||tech-pkobp.pl^$all
 !+ NOT_OPTIMIZED
 ||tech.chickletsinthekitchen.com^$all
 !+ NOT_OPTIMIZED
@@ -29103,6 +28899,10 @@
 !+ NOT_OPTIMIZED
 ||thalumni.org^$all
 !+ NOT_OPTIMIZED
+||that2guitarguy.com^$all
+!+ NOT_OPTIMIZED
+||thavexolentarium-1biz1-morquazenthis-xelvadorium.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||thcompany.co.kr^$all
 !+ NOT_OPTIMIZED
 ||thczcmhfxw.firebaseapp.com^$all
@@ -29217,13 +29017,9 @@
 !+ NOT_OPTIMIZED
 ||timelinegifts.com^$all
 !+ NOT_OPTIMIZED
-||timgig.dpdns.org^$all
-!+ NOT_OPTIMIZED
 ||tino0908-ecount-dp78obhyuaqp.edgeone.dev^$all
 !+ NOT_OPTIMIZED
 ||tinu.be^$all
-!+ NOT_OPTIMIZED
-||tiny-band-25f7.s2464-1c5.workers.dev^$all
 !+ NOT_OPTIMIZED
 ||tiny1.org^$all
 !+ NOT_OPTIMIZED
@@ -29305,8 +29101,6 @@
 !+ NOT_OPTIMIZED
 ||tnlfinacialvoicesms-online.web.app^$all
 !+ NOT_OPTIMIZED
-||tnmgm-f58-bi0v-yzerc-15-11-2026-aa.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||to.lk^$all
 !+ NOT_OPTIMIZED
 ||toaconsulting.com^$all
@@ -29324,8 +29118,6 @@
 ||toithatbaicmnrhuhu.start.page^$all
 !+ NOT_OPTIMIZED
 ||tokenimnet-cdn-gw-hk27.cfd^$all
-!+ NOT_OPTIMIZED
-||tokenpocket-pro.web.app^$all
 !+ NOT_OPTIMIZED
 ||tokens.1inch.eth.limo^$all
 !+ NOT_OPTIMIZED
@@ -29397,7 +29189,7 @@
 !+ NOT_OPTIMIZED
 ||tonsquare-dapp.vercel.app^$all
 !+ NOT_OPTIMIZED
-||toolkit-collection-bec5.3512064.workers.dev^$all
+||top-maxis.my.id^$all
 !+ NOT_OPTIMIZED
 ||topambernames.com^$all
 !+ NOT_OPTIMIZED
@@ -29557,6 +29349,8 @@
 !+ NOT_OPTIMIZED
 ||transweool24.shop^$all
 !+ NOT_OPTIMIZED
+||trapursoul7.github.io^$all
+!+ NOT_OPTIMIZED
 ||trattoriagrata.com^$all
 !+ NOT_OPTIMIZED
 ||travel-guardians.firebaseapp.com^$all
@@ -29591,11 +29385,11 @@
 !+ NOT_OPTIMIZED
 ||trezio-appstarted.wixstudio.com^$all
 !+ NOT_OPTIMIZED
+||trezo-bridgg.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||trezoorr--thego.gitbook.io^$all
 !+ NOT_OPTIMIZED
 ||trezor-bridge-cdn.vercel.app^$all
-!+ NOT_OPTIMIZED
-||trezor-suite-start.zapier.app^$all
 !+ NOT_OPTIMIZED
 ||trezor-suittee.wixstudio.com^$all
 !+ NOT_OPTIMIZED
@@ -29672,8 +29466,6 @@
 ||trzobridg.zapier.app^$all
 !+ NOT_OPTIMIZED
 ||trzor-io-eng.wixstudio.com^$all
-!+ NOT_OPTIMIZED
-||trzor-walet-us.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||trzuosr.zapier.app^$all
 !+ NOT_OPTIMIZED
@@ -29753,8 +29545,6 @@
 !+ NOT_OPTIMIZED
 ||turadozub.z23.web.core.windows.net^$all
 !+ NOT_OPTIMIZED
-||turbifysjd.weebly.com^$all
-!+ NOT_OPTIMIZED
 ||turbizmail.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||turismomontalegre.pandodasilva.pt^$all
@@ -29804,6 +29594,8 @@
 ||twcv.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||tweb.octt.eu.org^$all
+!+ NOT_OPTIMIZED
+||twg-h29g.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||twinbridgecapitalpl.com^$all
 !+ NOT_OPTIMIZED
@@ -29871,8 +29663,6 @@
 !+ NOT_OPTIMIZED
 ||u3738.square.site^$all
 !+ NOT_OPTIMIZED
-||u4m8c1z.pics^$all
-!+ NOT_OPTIMIZED
 ||u52860.webwave.dev^$all
 !+ NOT_OPTIMIZED
 ||u53291690.ct.sendgrid.net^$all
@@ -29884,8 +29674,6 @@
 ||u58318934.ct.eu.sendgrid.net^$all
 !+ NOT_OPTIMIZED
 ||u7alxb.sbs^$all
-!+ NOT_OPTIMIZED
-||u7nwy-w8t-9z4h-qeosj-13-11-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||u7u83e.pics^$all
 !+ NOT_OPTIMIZED
@@ -29911,8 +29699,6 @@
 !+ NOT_OPTIMIZED
 ||ub16502.web.app^$all
 !+ NOT_OPTIMIZED
-||uba-eio.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||uboddemnne.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||ucboe.myportfolio.com^$all
@@ -29932,8 +29718,6 @@
 ||udusidieu.w3spaces.com^$all
 !+ NOT_OPTIMIZED
 ||uediak.webwave.dev^$all
-!+ NOT_OPTIMIZED
-||ueuik-qwz-key8-vjce5-27-09-2026-hh.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||uf2y5vnu.bgp04.sbs^$all
 !+ NOT_OPTIMIZED
@@ -29955,7 +29739,7 @@
 !+ NOT_OPTIMIZED
 ||uhyuyhfdgfsvndsaesde-asrtdf5rwedhjr6tdsd.teemill.com^$all
 !+ NOT_OPTIMIZED
-||uifi9-e60-4ati-ls1yj-27-09-2026-hh.pages.dev^$all
+||ui0n1-0cl-xb4u-82l52-12-10-2026-hh.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||uioasd-6f953.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -30000,8 +29784,6 @@
 ||umdworldup.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||ume.la^$all
-!+ NOT_OPTIMIZED
-||umerscloset.unaux.com^$all
 !+ NOT_OPTIMIZED
 ||umjihdtphxvfs.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -30095,6 +29877,8 @@
 !+ NOT_OPTIMIZED
 ||unusa.id^$all
 !+ NOT_OPTIMIZED
+||uo2yt-e02-n8rp-69o5o-23-11-2026-aa.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||uocc-gr.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||uoezrlwyvyqydmnblvqy.com^$all
@@ -30139,9 +29923,9 @@
 !+ NOT_OPTIMIZED
 ||upgradnewhlp.weebly.com^$all
 !+ NOT_OPTIMIZED
-||uphloll-xlugnm-io.godaddysites.com^$all
+||uphllodlogxn.gitbook.io^$all
 !+ NOT_OPTIMIZED
-||uphold-advise-xyxkjuo.pages.dev^$all
+||uphloll-xlugnm-io.godaddysites.com^$all
 !+ NOT_OPTIMIZED
 ||uphold-en.zapier.app^$all
 !+ NOT_OPTIMIZED
@@ -30170,8 +29954,6 @@
 ||uptoapp.com^$all
 !+ NOT_OPTIMIZED
 ||ur0.jp^$all
-!+ NOT_OPTIMIZED
-||urbancollectionoficial.com^$all
 !+ NOT_OPTIMIZED
 ||urgent-careonwheels.com^$all
 !+ NOT_OPTIMIZED
@@ -30389,6 +30171,8 @@
 !+ NOT_OPTIMIZED
 ||v0-portalsodresantoro.vercel.app^$all
 !+ NOT_OPTIMIZED
+||v0-rebrand-to-coinbase.vercel.app^$all
+!+ NOT_OPTIMIZED
 ||v0-superoddth2.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||v0-vendas-sodresantoro.vercel.app^$all
@@ -30439,6 +30223,8 @@
 !+ NOT_OPTIMIZED
 ||vancouver.129532.cc^$all
 !+ NOT_OPTIMIZED
+||vandrelquanthorium-1biz1-zelmoravexis-thavolentarium.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||vaneldangueldase.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||vaneldangueldase.web.app^$all
@@ -30455,6 +30241,10 @@
 !+ NOT_OPTIMIZED
 ||various-answers-059875.framer.app^$all
 !+ NOT_OPTIMIZED
+||varkelo-lazkumo-zemvari.pages.dev^$all
+!+ NOT_OPTIMIZED
+||varkumo-melzari-dazvori.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||varrogep.hu^$all
 !+ NOT_OPTIMIZED
 ||vasilybrabusterrinsulias.firebaseapp.com^$all
@@ -30466,6 +30256,10 @@
 ||vatstrading.com^$all
 !+ NOT_OPTIMIZED
 ||vaughn-trentcommunityservices.godaddysites.com^$all
+!+ NOT_OPTIMIZED
+||vazkumo-dorkavi-zermelo.pages.dev^$all
+!+ NOT_OPTIMIZED
+||vazmero-lurkavi-dazkelo.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||vazowin.com^$all
 !+ NOT_OPTIMIZED
@@ -30490,6 +30284,8 @@
 ||vbmdmwww.sampleco.ccrs.biz^$all
 !+ NOT_OPTIMIZED
 ||vbtconn-jb2w-jvhk.plskyline1.concreteserver.com^$all
+!+ NOT_OPTIMIZED
+||vc153-23x-o2ez-quh1r-12-10-2026-hh.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||vcbgh.weebly.com^$all
 !+ NOT_OPTIMIZED
@@ -30523,15 +30319,21 @@
 !+ NOT_OPTIMIZED
 ||veliqo.shop^$all
 !+ NOT_OPTIMIZED
-||velkor-jyrex-29n11.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||velrengtopitdown.info^$all
 !+ NOT_OPTIMIZED
 ||vemailie.weebly.com^$all
 !+ NOT_OPTIMIZED
+||vemkavi-zormelo-ravzuko.pages.dev^$all
+!+ NOT_OPTIMIZED
+||vemlori-mavzuko-zarkelo.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||vemniwaiaellet.webflow.io^$all
 !+ NOT_OPTIMIZED
+||vemqazi-mpt-rulqeno-p6d8me43.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||vemtasbobinaj.com^$all
+!+ NOT_OPTIMIZED
+||vemzari-ravzelo-kormari.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||vendasoboticario.vercel.app^$all
 !+ NOT_OPTIMIZED
@@ -30539,15 +30341,13 @@
 !+ NOT_OPTIMIZED
 ||venicecanoe.com^$all
 !+ NOT_OPTIMIZED
-||ventacase.it^$all
+||venquri-mpt-fanzaro-p5d9me73.pages.dev^$all
 !+ NOT_OPTIMIZED
-||venticr.site^$all
+||ventacase.it^$all
 !+ NOT_OPTIMIZED
 ||venturecombillingpagerupdate.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||venus-testnet.vercel.app^$all
-!+ NOT_OPTIMIZED
-||venzuri-mpt-qelfano-p4d9me81.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||veqsaghknh.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -30556,8 +30356,6 @@
 ||ver1fi3cat1on459.start.page^$all
 !+ NOT_OPTIMIZED
 ||verbindunginfo.de^$all
-!+ NOT_OPTIMIZED
-||verdura.urge5783404.pro^$all
 !+ NOT_OPTIMIZED
 ||verfddonecnbm.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -30763,8 +30561,6 @@
 !+ NOT_OPTIMIZED
 ||vieuxshack.com^$all
 !+ NOT_OPTIMIZED
-||view-lh1f3hae7.miambalasaret.sbs^$all
-!+ NOT_OPTIMIZED
 ||view.campanhasbradesco.com.br^$all
 !+ NOT_OPTIMIZED
 ||viewcompleteddocument.weebly.com^$all
@@ -30861,6 +30657,8 @@
 !+ NOT_OPTIMIZED
 ||viuonicoiscienic.web.app^$all
 !+ NOT_OPTIMIZED
+||viva-brasil-natal.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||vivadenatal2026.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||vivaloficial.vercel.app^$all
@@ -30901,6 +30699,10 @@
 !+ NOT_OPTIMIZED
 ||vmi3716826.contaboserver.net^$all
 !+ NOT_OPTIMIZED
+||vmi3784723.contaboserver.net^$all
+!+ NOT_OPTIMIZED
+||vmi3791835.contaboserver.net^$all
+!+ NOT_OPTIMIZED
 ||vmrecordingforyou.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||vmrecordingforyou.web.app^$all
@@ -30912,6 +30714,8 @@
 ||vocalitycommunitycunmv.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||vod-offre.com^$all
+!+ NOT_OPTIMIZED
+||voi-amexx-rl1f.vercel.app^$all
 !+ NOT_OPTIMIZED
 ||voice-attmail-secure.pory.app^$all
 !+ NOT_OPTIMIZED
@@ -30948,8 +30752,6 @@
 ||voprtipol12.start.page^$all
 !+ NOT_OPTIMIZED
 ||vormavi-gld-lormita-c4t2fq71.pages.dev^$all
-!+ NOT_OPTIMIZED
-||vormuni-mpt-zanqavi-a4x7ka51.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||vos-passages-autoroutes.com^$all
 !+ NOT_OPTIMIZED
@@ -30988,8 +30790,6 @@
 ||vr.securegoupdate.com^$all
 !+ NOT_OPTIMIZED
 ||vr.securehilfe.info^$all
-!+ NOT_OPTIMIZED
-||vr90q-2wu-6k6d-xlcs4-13-11-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||vraiduo.com^$all
 !+ NOT_OPTIMIZED
@@ -31045,7 +30845,11 @@
 !+ NOT_OPTIMIZED
 ||w-auth-wf.web.app^$all
 !+ NOT_OPTIMIZED
+||w15h1-e35-xp8w-t9fm7-23-11-2026-aa.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||w1e22dw.cyou^$all
+!+ NOT_OPTIMIZED
+||w1wjp-0f2-7z3v-noz9e-12-10-2026-hh.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||w2-geiuhsewhoictwuhetiuhwie.cloudd1.workers.dev^$all
 !+ NOT_OPTIMIZED
@@ -31114,6 +30918,8 @@
 ||walletthetatoken.org^$all
 !+ NOT_OPTIMIZED
 ||wallopku.vercel.app^$all
+!+ NOT_OPTIMIZED
+||wallpaperartisan.co.id^$all
 !+ NOT_OPTIMIZED
 ||wanpptv.com^$all
 !+ NOT_OPTIMIZED
@@ -31251,8 +31057,6 @@
 !+ NOT_OPTIMIZED
 ||webmail-asp-cz-it.weebly.com^$all
 !+ NOT_OPTIMIZED
-||webmail-atmc-net.weeblysite.com^$all
-!+ NOT_OPTIMIZED
 ||webmail-att-net-sign-on.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||webmail-cisco.firebaseapp.com^$all
@@ -31348,6 +31152,8 @@
 ||website-63477.convertflowpages.com^$all
 !+ NOT_OPTIMIZED
 ||website-development-x78k.bolt.host^$all
+!+ NOT_OPTIMIZED
+||website-development-y6qa.bolt.host^$all
 !+ NOT_OPTIMIZED
 ||website-krakenio.daftpage.com^$all
 !+ NOT_OPTIMIZED
@@ -31473,19 +31279,23 @@
 !+ NOT_OPTIMIZED
 ||wgcondominiums-detail.surge.sh^$all
 !+ NOT_OPTIMIZED
+||wgw-h29w.vercel.app^$all
+!+ NOT_OPTIMIZED
 ||wgy-df.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||wgy-df.web.app^$all
 !+ NOT_OPTIMIZED
 ||what-app.co^$all
 !+ NOT_OPTIMIZED
-||whats-me.app^$all
-!+ NOT_OPTIMIZED
 ||whatsapp-link-momxx.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||whatscsapp.com^$all
 !+ NOT_OPTIMIZED
+||whatsppgop.com^$all
+!+ NOT_OPTIMIZED
 ||whh.soundestlink.com^$all
+!+ NOT_OPTIMIZED
+||whistlingtree3.com^$all
 !+ NOT_OPTIMIZED
 ||white-ar.com^$all
 !+ NOT_OPTIMIZED
@@ -31512,10 +31322,6 @@
 ||whytd.com^$all
 !+ NOT_OPTIMIZED
 ||widadkamillah.github.io^$all
-!+ NOT_OPTIMIZED
-||widgets-media-c3ac.s2868.workers.dev^$all
-!+ NOT_OPTIMIZED
-||widgets-templates-428f.s2861.workers.dev^$all
 !+ NOT_OPTIMIZED
 ||wiercommercialconstruction.myportfolio.com^$all
 !+ NOT_OPTIMIZED
@@ -31569,10 +31375,6 @@
 !+ NOT_OPTIMIZED
 ||wiziftonyq.web.app^$all
 !+ NOT_OPTIMIZED
-||wkp5f5-zspbz2-0yb9-7qgk-7a0693.pages.dev^$all
-!+ NOT_OPTIMIZED
-||wmailzzkrzjkut5krr.weebly.com^$all
-!+ NOT_OPTIMIZED
 ||wmyblog.com^$all
 !+ NOT_OPTIMIZED
 ||wnxqspak.firebaseapp.com^$all
@@ -31580,8 +31382,6 @@
 ||wnxqspak.web.app^$all
 !+ NOT_OPTIMIZED
 ||wonderwallperu.com^$all
-!+ NOT_OPTIMIZED
-||wondrous-employees-526779.framer.app^$all
 !+ NOT_OPTIMIZED
 ||woodcountydd-a-auth.ml^$all
 !+ NOT_OPTIMIZED
@@ -31596,6 +31396,8 @@
 ||wordpress-1626849-6427663.cloudwaysapps.com^$all
 !+ NOT_OPTIMIZED
 ||wordpress-1687262-6777313.cloudwaysapps.com^$all
+!+ NOT_OPTIMIZED
+||wordpress-216241-lmnqikhyaroo.cloudclusters.net^$all
 !+ NOT_OPTIMIZED
 ||wordxreview.myportfolio.com^$all
 !+ NOT_OPTIMIZED
@@ -31685,8 +31487,6 @@
 !+ NOT_OPTIMIZED
 ||wuweizhe.com^$all
 !+ NOT_OPTIMIZED
-||wvjpi-tt7-rsb9-wmtqq-26-09-2026-hh.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||wvv2v224-pages-dev.translate.goog^$all
 !+ NOT_OPTIMIZED
 ||ww-lciuodcom.shop^$all
@@ -31696,8 +31496,6 @@
 ||ww.bdll5783488.pro^$all
 !+ NOT_OPTIMIZED
 ||ww.dire5783102.pro^$all
-!+ NOT_OPTIMIZED
-||ww.dire5783562.pro^$all
 !+ NOT_OPTIMIZED
 ||ww.direc461991.pro^$all
 !+ NOT_OPTIMIZED
@@ -31821,8 +31619,6 @@
 !+ NOT_OPTIMIZED
 ||x44k-vwzh-0bzb21-mtki-alkn.pages.dev^$all
 !+ NOT_OPTIMIZED
-||x4u0-xcupq-69rycm-5ivn-cu8vjc.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||x55u1.mjt.lu^$all
 !+ NOT_OPTIMIZED
 ||x5m1n9p.cyou^$all
@@ -31839,7 +31635,7 @@
 !+ NOT_OPTIMIZED
 ||xamsconect.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
-||xavzelo-mpt-vulqani-h5d9ka82.pages.dev^$all
+||xavqeni-mpt-zelvuro-h8x5ka71.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||xbiguateenligtzx.w3spaces.com^$all
 !+ NOT_OPTIMIZED
@@ -31877,13 +31673,13 @@
 !+ NOT_OPTIMIZED
 ||xefinity.weebly.com^$all
 !+ NOT_OPTIMIZED
+||xelfeni-mpt-vurmavo-h8d5ka71.pages.dev^$all
+!+ NOT_OPTIMIZED
+||xelfuro-mpt-vazqeni-p5d4ka87.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||xelmora-gld-lentela-r7t6fc41.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||xelquna-gld-lormeta-r8t6fc57.pages.dev^$all
-!+ NOT_OPTIMIZED
-||xenluro-mpt-qunzari-r5x7ka63.pages.dev^$all
-!+ NOT_OPTIMIZED
-||xenoflo.cfd^$all
 !+ NOT_OPTIMIZED
 ||xenoware.lol^$all
 !+ NOT_OPTIMIZED
@@ -31912,8 +31708,6 @@
 ||xfinity-com-auths.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||xfinity-restore.weebly.com^$all
-!+ NOT_OPTIMIZED
-||xfinity-voice-message.framer.website^$all
 !+ NOT_OPTIMIZED
 ||xfinitydesktoplogin.weebly.com^$all
 !+ NOT_OPTIMIZED
@@ -31949,7 +31743,7 @@
 !+ NOT_OPTIMIZED
 ||xfmobile-mail.weebly.com^$all
 !+ NOT_OPTIMIZED
-||xg7kv-x10-2kz9-lx76t-08-10-2026-aa.pages.dev^$all
+||xfxq0-0fb-8o01-soda8-23-11-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||xghdgf.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -31958,8 +31752,6 @@
 ||xhiguwdr7iet8iywdstu8odou-yivqt8oweyictwa8oiy.teemill.com^$all
 !+ NOT_OPTIMIZED
 ||xhm1w4.webwave.dev^$all
-!+ NOT_OPTIMIZED
-||xi7mxo.csb.app^$all
 !+ NOT_OPTIMIZED
 ||xiaai.net^$all
 !+ NOT_OPTIMIZED
@@ -31975,7 +31767,11 @@
 !+ NOT_OPTIMIZED
 ||xkaiwtf.cfd^$all
 !+ NOT_OPTIMIZED
+||xkmtv936-4p7w2zn-8j5d3g-rq6185.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||xl07yz.webwave.dev^$all
+!+ NOT_OPTIMIZED
+||xlky7-i57-9xpn-glhvo-23-11-2026-aa.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||xlzxsxh.com^$all
 !+ NOT_OPTIMIZED
@@ -32067,11 +31863,7 @@
 !+ NOT_OPTIMIZED
 ||xre10.pages.dev^$all
 !+ NOT_OPTIMIZED
-||xrj4t-zxl-mbjg-pg5lu-15-11-2026-aa.pages.dev^$all
-!+ NOT_OPTIMIZED
 ||xrytsukfyr6ygasfxcgjh-ryyzxsctuyjdvkytkdrsu6ytg.teemill.com^$all
-!+ NOT_OPTIMIZED
-||xs3ry-aqq-68my-je96w-27-09-2026-hh.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||xsdwlk.weebly.com^$all
 !+ NOT_OPTIMIZED
@@ -32103,9 +31895,9 @@
 !+ NOT_OPTIMIZED
 ||xwinistered.uk.com^$all
 !+ NOT_OPTIMIZED
-||xx6bfw.casa^$all
+||xwldg3a81vs-ncynfmja-7d6e3f-xwq14c.pages.dev^$all
 !+ NOT_OPTIMIZED
-||xxfinnityccomcast.weebly.com^$all
+||xx6bfw.casa^$all
 !+ NOT_OPTIMIZED
 ||xxudxwo.square.site^$all
 !+ NOT_OPTIMIZED
@@ -32118,6 +31910,8 @@
 ||xyfvvfyy.elementor.cloud^$all
 !+ NOT_OPTIMIZED
 ||xylem.ewebtel.com^$all
+!+ NOT_OPTIMIZED
+||xynwlttz-d1cyyz2emo-036341306050-drnarnlsil-vkqqzij.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||xyptscps.com^$all
 !+ NOT_OPTIMIZED
@@ -32183,6 +31977,10 @@
 !+ NOT_OPTIMIZED
 ||yedekparcamiz.com^$all
 !+ NOT_OPTIMIZED
+||yekb2-tqb-nj6c-m7h1s-23-11-2026-aa.pages.dev^$all
+!+ NOT_OPTIMIZED
+||yellow-fence.vercel.app^$all
+!+ NOT_OPTIMIZED
 ||yellow-frame-menagerie.lovable.app^$all
 !+ NOT_OPTIMIZED
 ||yemo.eu.cc^$all
@@ -32221,7 +32019,11 @@
 !+ NOT_OPTIMIZED
 ||yiklzx-bussiinneess8940-vrfyy.start.page^$all
 !+ NOT_OPTIMIZED
+||yilmazlarinox.com^$all
+!+ NOT_OPTIMIZED
 ||yimqj-bqo-w75-5qug-7u11vw.pages.dev^$all
+!+ NOT_OPTIMIZED
+||yinkming.top^$all
 !+ NOT_OPTIMIZED
 ||yirooo.com^$all
 !+ NOT_OPTIMIZED
@@ -32371,8 +32173,6 @@
 !+ NOT_OPTIMIZED
 ||z8v1c6p.pics^$all
 !+ NOT_OPTIMIZED
-||za3nfm.top^$all
-!+ NOT_OPTIMIZED
 ||zacharylipez.ghost.io^$all
 !+ NOT_OPTIMIZED
 ||zakomapoosnhhs.web.app^$all
@@ -32395,9 +32195,9 @@
 !+ NOT_OPTIMIZED
 ||zapost-id2981.web.app^$all
 !+ NOT_OPTIMIZED
-||zawqgvfcx.weebly.com^$all
+||zavkumo-durmari-ravzelo.pages.dev^$all
 !+ NOT_OPTIMIZED
-||zbw3mb1b.pages.dev^$all
+||zawqgvfcx.weebly.com^$all
 !+ NOT_OPTIMIZED
 ||zc8bec.top^$all
 !+ NOT_OPTIMIZED
@@ -32429,6 +32229,8 @@
 !+ NOT_OPTIMIZED
 ||zeitblick-online.click^$all
 !+ NOT_OPTIMIZED
+||zelmuri-mpt-qanfavo-p7d6ka85.pages.dev^$all
+!+ NOT_OPTIMIZED
 ||zemidaluitre.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
 ||zemidaluitre.web.app^$all
@@ -32439,7 +32241,7 @@
 !+ NOT_OPTIMIZED
 ||zerion-inc.webflow.io^$all
 !+ NOT_OPTIMIZED
-||zestsphere.online^$all
+||zermari-mavzumo-kormelo.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||zetalube.co.kr^$all
 !+ NOT_OPTIMIZED
@@ -32460,8 +32262,6 @@
 ||zharax-yulex.iceiy.com^$all
 !+ NOT_OPTIMIZED
 ||zhenjiang-group.com^$all
-!+ NOT_OPTIMIZED
-||zhidiands.com^$all
 !+ NOT_OPTIMIZED
 ||zhifachuanmei.com^$all
 !+ NOT_OPTIMIZED
@@ -32617,11 +32417,13 @@
 !+ NOT_OPTIMIZED
 ||ztyuilknhchkjkjachdsj-cgxrsyukwejrd6ujmbqwsdc.teemill.com^$all
 !+ NOT_OPTIMIZED
-||zu4wlo.cfd^$all
-!+ NOT_OPTIMIZED
 ||zu7013.craftum.io^$all
 !+ NOT_OPTIMIZED
 ||zuioeh887e.start.page^$all
+!+ NOT_OPTIMIZED
+||zulkelo-mavmero-ravlori.pages.dev^$all
+!+ NOT_OPTIMIZED
+||zunqeli-mpt-vafzuro-h8d6ka91.pages.dev^$all
 !+ NOT_OPTIMIZED
 ||zupymlllg.firebaseapp.com^$all
 !+ NOT_OPTIMIZED
@@ -32661,8 +32463,6 @@
 !+ NOT_OPTIMIZED
 ||zxz09m.webwave.dev^$all
 !+ NOT_OPTIMIZED
-||zylkex-de.online^$all
-!+ NOT_OPTIMIZED
 ||zyyj97.webwave.dev^$all
 !+ NOT_OPTIMIZED
 ||zzkaxun.com^$all
@@ -32692,6 +32492,34 @@
 ||1drv.ms/o/s!AsrwEI9NwHy6jU63V-_ckzm-SgF1?e=0hxLi6^$all
 !+ NOT_OPTIMIZED
 ||aachen-webdesign.de/verzet/indiv.php?lang=en&ID=879%22%2F%3E%3Cimg+src%3D%22https%3A%2F%2Fgoogle.com%2FvQhDoiwkyrFLTRH4.jpg%22+onerror%3D%22window.location%3DdecodeURIComponent%28atob%28%27Njg3NDc0NzA3MzNhMmYyZjczNzA3MjJkNzA3NTczNjgyZDc0MmQ2MTJkNmUyZTY5NmQyZjZmNmU2YzY5NmU2NTJm%27%29.replace%28%2F%28..%29%2Fg%2C+%27%25%241%27%29%29%3B%22%3E^$all
+!+ NOT_OPTIMIZED
+||abcsubmit.com/view/id_1ftb3gemh_1ogg?utm=abcsubmit^$all
+!+ NOT_OPTIMIZED
+||abcsubmit.com/view/id_1ftb7k8ik_11di?utm=abcsubmit^$all
+!+ NOT_OPTIMIZED
+||abcsubmit.com/view/id_1i4hljp4h_1kkd?utm=abcsubmit^$all
+!+ NOT_OPTIMIZED
+||abcsubmit.com/view/id_1i4lunbtu_1fth?utm=abcsubmit^$all
+!+ NOT_OPTIMIZED
+||abcsubmit.com/view/id_1i4mpnaja_1r2m?utm=abcsubmit^$all
+!+ NOT_OPTIMIZED
+||abcsubmit.com/view/id_1i4rkfde8_g3e?utm=abcsubmit^$all
+!+ NOT_OPTIMIZED
+||abcsubmit.com/view/id_1i687dc3n_q8f?utm=abcsubmit^$all
+!+ NOT_OPTIMIZED
+||abcsubmit.com/view/id_1i7vt3p9s_sbu?utm=abcsubmit^$all
+!+ NOT_OPTIMIZED
+||abcsubmit.com/view/id_1i87lblki_1qih?utm=abcsubmit^$all
+!+ NOT_OPTIMIZED
+||abcsubmit.com/view/id_1i9a2het0_log?utm=abcsubmit^$all
+!+ NOT_OPTIMIZED
+||abcsubmit.com/view/id_1i9i536in_1lc7?utm=abcsubmit^$all
+!+ NOT_OPTIMIZED
+||abcsubmit.com/view/id_1i9otmckk_12dn?utm=abcsubmit^$all
+!+ NOT_OPTIMIZED
+||abcsubmit.com/view/id_1ia8licrl_1cq1?utm=abcsubmit^$all
+!+ NOT_OPTIMIZED
+||abcsubmit.com/view/id_1ibbot5rm_1s3q?utm=abcsubmit^$all
 !+ NOT_OPTIMIZED
 ||about.me/thewordytog^$all
 !+ NOT_OPTIMIZED
@@ -34867,8 +34695,6 @@
 !+ NOT_OPTIMIZED
 ||bit.ly/48OMyXQ^$all
 !+ NOT_OPTIMIZED
-||bit.ly/48OuTja^$all
-!+ NOT_OPTIMIZED
 ||bit.ly/48P3wFn^$all
 !+ NOT_OPTIMIZED
 ||bit.ly/48QT1Sc^$all
@@ -36423,8 +36249,6 @@
 !+ NOT_OPTIMIZED
 ||cmp.cws.xfinity.com/utility/tracking/tracking/ClickedUrl?targetUrl=https://www.google.com/amp/qrco.de/ysdo6hCa8ZfseVYA7X9Ja4yWAy08TYIq^$all
 !+ NOT_OPTIMIZED
-||cmp.cws.xfinity.com/utility/tracking/tracking/ClickedUrl?targetUrl=https://www.google.com/amp/qrco.de/zcWhS2yYv5qGjkole7c2iCONHEE3bDLiKBgJaoaam0ONXIeEzLUtdHfCzoU9QsSY^$all
-!+ NOT_OPTIMIZED
 ||coda.io/d/My-first-Coda-doc_dIhsHJe6iB8/Secured-Document-Shared_suiajCfQ^$all
 !+ NOT_OPTIMIZED
 ||cognitoforms.com/Agt12/OUTLOOK^$all
@@ -36456,6 +36280,14 @@
 ||cognitoforms.com/Xyr3qdvhdetryzwyfx/SignInToCurrentlyATT^$all
 !+ NOT_OPTIMIZED
 ||confirmsubscription.com/h/y/B6733BEC265EB698^$all
+!+ NOT_OPTIMIZED
+||consent.orange.fr/global-cookies.166d8bd5d06f8cfc9dc3559ef2bc012dbfd5134a.html^$all
+!+ NOT_OPTIMIZED
+||consent.orange.fr/global-cookies/1ede4bb66a8455a4eb47892198bd0d2344f0602d/global-cookies.1ede4bb66a8455a4eb47892198bd0d2344f0602d.html^$all
+!+ NOT_OPTIMIZED
+||consent.orange.fr/global-cookies/8dec7fbb0c125663851c77c545cca3e85ca43e04/global-cookies.8dec7fbb0c125663851c77c545cca3e85ca43e04.html^$all
+!+ NOT_OPTIMIZED
+||consent.orange.fr/global-cookies/968d93d203bbb936b692a6213de9ec26fd6b2bde/global-cookies.968d93d203bbb936b692a6213de9ec26fd6b2bde.html^$all
 !+ NOT_OPTIMIZED
 ||conta.cc/4fXI0QJ^$all
 !+ NOT_OPTIMIZED
@@ -36779,8 +36611,6 @@
 !+ NOT_OPTIMIZED
 ||docs.google.com/drawings/d/19GMYB4hR8L4p9nEeTm1wXFNKg9MvyQDO8aIqbbbRQD8/edit^$all
 !+ NOT_OPTIMIZED
-||docs.google.com/drawings/d/19Oe6aUCID-9LrKnO5uSMwYagwUlWqjb3zGHbfroBvEA/edit^$all
-!+ NOT_OPTIMIZED
 ||docs.google.com/drawings/d/19sxWw85Kj1zvJEGW9g94k7jCPvJfMOiiPGSFbI5Icx0/edit^$all
 !+ NOT_OPTIMIZED
 ||docs.google.com/drawings/d/19uhCjIK_h1TU6T00IWUHtA9JpZT3WKLXVNuNNQ5sqyQ/preview^$all
@@ -36987,8 +36817,6 @@
 !+ NOT_OPTIMIZED
 ||docs.google.com/drawings/d/1tOWrwFamd-I7SYE6VZ3L56Qik5S178hXxZeTexgNihA/edit^$all
 !+ NOT_OPTIMIZED
-||docs.google.com/drawings/d/1t_2fWUG5TMY8_yYcwwJRu73oOy6bVtnkcwUu4j8ZqKs/edit^$all
-!+ NOT_OPTIMIZED
 ||docs.google.com/drawings/d/1t_hv24yHdlgU_SGWg8Xhfaew67_TZDRY6LcayuubSmo/edit^$all
 !+ NOT_OPTIMIZED
 ||docs.google.com/drawings/d/1vFBeE-p4QuTsg8gYfrCGMSdkT0_CkYo2qW-IL0TgKC4/edit^$all
@@ -37184,8 +37012,6 @@
 ||docs.google.com/forms/d/e/1FAIpQLSesYgdZQOMMwJfZw3qTjoWjjH5aV4SNg40SqFEc5sgmcLNVJQ/viewform?usp=send_form^$all
 !+ NOT_OPTIMIZED
 ||docs.google.com/forms/d/e/1FAIpQLSetPTLFjAkpe9Ei0MPTr4fS5FLJEOjbBGUkGtIfmLcxWMYpQQ/viewform^$all
-!+ NOT_OPTIMIZED
-||docs.google.com/forms/d/e/1FAIpQLSetPTLFjAkpe9Ei0MPTr4fS5FLJEOjbBGUkGtIfmLcxWMYpQQ/viewform?usp=send_form^$all
 !+ NOT_OPTIMIZED
 ||docs.google.com/forms/d/e/1FAIpQLSetmJFuIXrHQ7Ti39-sV-5zxn2yBW6dUX5s69sH9jP62PAFpg/viewform^$all
 !+ NOT_OPTIMIZED
@@ -37425,8 +37251,6 @@
 !+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/1CesbL7fEiaQzP2G_DzRsBxC-bDRYxQ7q6_Fp9aaC6L0/pub?start=false&loop=false&delayms=3000&slide=id.p^$all
 !+ NOT_OPTIMIZED
-||docs.google.com/presentation/d/1CgYIFyTIVvrSK0P7S0_Pn5YDKBzmod8vGhlIGT-67oo/pub?start=false&amp;loop=false&amp;delayms=3000^$all
-!+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/1Ct2XyanSid7lWz6R8eBgryRwoj0stqayV7wIwmuEsc0/pub?start=false&amp;loop=false&amp;delayms=3000^$all
 !+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/1D3fTS6XAvXk8cJU2RP2Y7WV8L67jzPUk_SotkHAIuyA/pub?start=false&amp;loop=false&amp;delayms=3000&amp;slide=id.p^$all
@@ -37536,8 +37360,6 @@
 ||docs.google.com/presentation/d/1LDBEkraSyF381GMbkrbAoMb73CU8ZRcw6R8O73ioRwU/pub?start=true&amp;loop=true&amp;delayms=3000^$all
 !+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/1MA0EXPXZ_b8mxIAXWqEaRlw4BoTpwj6NC09zCrVRZGU/pub?start=false&amp;loop=false&amp;delayms=3000^$all
-!+ NOT_OPTIMIZED
-||docs.google.com/presentation/d/1MZ9wijUt-Td_EzMY7dQnAF6w12KyH8G5QAWKKded7Yg/pub?start=false&amp;loop=false&amp;delayms=3000&amp;pli=1&amp;slide=id.p^$all
 !+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/1MZ9wijUt-Td_EzMY7dQnAF6w12KyH8G5QAWKKded7Yg/pub?start=false&loop=false&delayms=3000&pli=1&slide=id.p%3E^$all
 !+ NOT_OPTIMIZED
@@ -38105,8 +37927,6 @@
 !+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/e/2PACX-1vQ6crfDQAP-P3wMBg8N8kO_eNqbIEZKxO7lihXSbZcCPj_BdTl6LMvMapxnlmIjZ6T506PBiR6LGcy-/pub?start=false&amp;loop=false&amp;delayms=3000^$all
 !+ NOT_OPTIMIZED
-||docs.google.com/presentation/d/e/2PACX-1vQ6jeUZKptkIw-aUCGm41Th6v1-_dCqIYFkR_1NQZ9WCjQ_DxpYnJGN_Xpj4WpYzpc022EKvKg-5CnL/pub?start=false&amp;loop=false&amp;delayms=3000^$all
-!+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/e/2PACX-1vQ6mOrxLQzJpRvBCMTkIVFfpg0-P7dncgW7G7qLonlw0kjepkKlxkkr89ZBdtTK0ol-IfR8l6ezN7Wu/pub?start=false&amp;loop=false&amp;delayms=3000^$all
 !+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/e/2PACX-1vQ6oV6sp1E8a3QL6KRoek_lPP34JzJIkCDYXOXJ40GluftobdUWyAdJTQ865ezFD4f1BW83jU-E4T71/pub?start=false&amp;loop=false&amp;delayms=3000^$all
@@ -38156,8 +37976,6 @@
 ||docs.google.com/presentation/d/e/2PACX-1vQAIrIBm2DvyJ8UKBRA0R9HUSDFf1iLXyYsY-qqZ-vLMrjSvOTX9uYC_8KNzS1HsNyvBwA2ef8Y3h2M/pub?start=false&amp;loop=false&amp;delayms=3000^$all
 !+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/e/2PACX-1vQAIzBkf9XH8ENgX-NeHPGpUH7WB6g19QHwL-IFog9UinLTLR28OHBx37rHcc9tnQluYzyIfZfcCoDI/pub?start=false&amp;loop=false&amp;delayms=3000^$all
-!+ NOT_OPTIMIZED
-||docs.google.com/presentation/d/e/2PACX-1vQAMlWvBHfhqlKaDFTJbaeLR75m3L2MuD4FR6knIGNylhPXmdPyxQlwVTnDxaJ-hKV13DaC3Qx2vtkW/pub?start=false&amp;loop=false&amp;delayms=3000^$all
 !+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/e/2PACX-1vQA_7Q2Q7iC3IL3GNuHmsBEld_2Lr3cytS_VkKyU1ZQOQipjZRX-0DW2TMxCAELyvuAvd7mD30GZfnf/pub?start=false&amp;loop=false&amp;delayms=3000^$all
 !+ NOT_OPTIMIZED
@@ -38372,8 +38190,6 @@
 ||docs.google.com/presentation/d/e/2PACX-1vQHiAEy6_Rl_hnwAm10MryMQ0tmPznjhpKg0k7W4x5BHco15_CjgRtsl6gGlxvRbM2LuJj6nLYJnG5X/pub?start=false&amp;loop=false&amp;delayms=3000^$all
 !+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/e/2PACX-1vQHqvVOKj2m_-b3Utxa-Wj8wXQ63kziSP8zka63JyQUSsqNRBTKUFp7CX0Uq-1rKvRL5dqHHAJ1BsGZ/pub?start=true&loop=false&delayms=3000^$all
-!+ NOT_OPTIMIZED
-||docs.google.com/presentation/d/e/2PACX-1vQI2gtM2zgQVOVWUy3P0jekinIKvjEHwluihIeVCpn0MDx4U2SRZIb_ACAfqBRwRslcgC868RbQjlMz/pub?start=false&amp;loop=false&amp;delayms=3000^$all
 !+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/e/2PACX-1vQI916vESiX_Ji49cutoOy65YNDIF2Pc4oXKToJ8LfWlTwzT-dJQe-fYe0e4XSPN1-SDjuPn3czuaAF/pub?start=true&amp;loop=false&amp;delayms=3000^$all
 !+ NOT_OPTIMIZED
@@ -39303,8 +39119,6 @@
 !+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/e/2PACX-1vQs4p6IInZY7wJhUt7Mu6xvXHCnr7MNl_ffWecymnc_0fLC-qS8P3J1jtcLdYUZc3770G833odmpsKB/pub?start=false^$all
 !+ NOT_OPTIMIZED
-||docs.google.com/presentation/d/e/2PACX-1vQs5ullJNfMp2DAphg5c74zeo2tgbBq0NmVjwg43BqgDjYQAgovd55see0DYFdqavwD--xFZMzlFdfO/pub?start=false&amp;loop=false&amp;delayms=3000^$all
-!+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/e/2PACX-1vQs6TRpZRW24j64yOS11esbCFNs0ABycf0BYoxsPSWdc5_giRKx-jx6cZkPuNL2iAFnkoPqGHLUEc6M/pub?start=false&loop=false&delayms=3000^$all
 !+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/e/2PACX-1vQs7hW_BfBBLcpRDPvVYgnb-OZlhJ5EZ06dk8JVRj0JWveMqkDhEP9igvHOFZhjSLCSUjY4_xnpc8LG/pub?start=false&amp;loop=false&amp;delayms=3000^$all
@@ -39739,8 +39553,6 @@
 !+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/e/2PACX-1vRAAdoApBnWBtjCZuuA5P3tH6EKDvwFu8DTrGtFHWBbOTEwwtYcDaD-iuXpgzaPwNGPQsVyNzT2omfZ/pub?start=false&loop=false&delayms=3000&slide=id.g2d673bda738_0_3^$all
 !+ NOT_OPTIMIZED
-||docs.google.com/presentation/d/e/2PACX-1vRAJ6pANiiXwiMhKrC1dAXOu6ooXaQpKvqFXN5WzwmuprHU55o_xJv1npG-F9yAr3MP5rWFRZsY1Zc6/pub?start=false&amp;loop=false&amp;delayms=3000^$all
-!+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/e/2PACX-1vRASEvMAKrC9TCrAf8rVGayOdhr-D5xIZkOg70JEWP2KOt3tYZhlYdDCiVeToa4G3oWOJocQqidhPk8/pub?start=false&amp;loop=false&amp;delayms=3000&amp;slide=id.p^$all
 !+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/e/2PACX-1vRASEvMAKrC9TCrAf8rVGayOdhr-D5xIZkOg70JEWP2KOt3tYZhlYdDCiVeToa4G3oWOJocQqidhPk8/pub?start=false&loop=false&delayms=3000&slide=id.p^$all
@@ -39856,8 +39668,6 @@
 ||docs.google.com/presentation/d/e/2PACX-1vRFCNZPqSsul_dPFmITtNXGh1M9eTm2dVYVSHmjPUFpE1AHymoSXl2Y3MjZhRcAO4smLiPQhj9NqccW/pub?start=false&amp;loop=false&amp;delayms=3000^$all
 !+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/e/2PACX-1vRFKzbSLcdYxuR_C0CVMvuvXTYX69QNtjF5hEHo1dO4TKKHqcYpsCM4EE19aQJ6kLoNQJNAIOwK_YUp/pub?start=false&amp;loop=false&amp;delayms=3000^$all
-!+ NOT_OPTIMIZED
-||docs.google.com/presentation/d/e/2PACX-1vRFOGIdPFrMuIRgE9iyV5288QypYxVLyuoaTgnmIsm7jXcDWDE22E0q0x2mcqaovSsnkIEDfyGM7Wap/pub?start=true&amp;loop=true&amp;delayms=3000^$all
 !+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/e/2PACX-1vRFS_UZa0neeSVP-4UPHFtZgRsq7vMhcI1cfKL8c3n13-5__AkCL9hvRg8H8Te8koAapfOKmKakCjCy/pub?start=false&amp;loop=false&amp;delayms=3000^$all
 !+ NOT_OPTIMIZED
@@ -41833,8 +41643,6 @@
 !+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/e/2PACX-1vSXMtyHgp9ND-hyI9jJnipaxAThO5G-xjZsaxaNFnCODTud24WDfV9lsPT3aLbID1t4hfYev-3k1lSA/pub?start=false&amp;amp;loop=false&amp;amp;delayms=3000^$all
 !+ NOT_OPTIMIZED
-||docs.google.com/presentation/d/e/2PACX-1vSXTs5bz4eQttnQ5ve0_Iq8xNxdLSPB-27pJAJvuMSlKdXrppqdNeMcta1XX0aAt8zU6YNnqK7IyCOd/pub?start=false&amp;loop=false&amp;delayms=3000&amp;slide=id.p^$all
-!+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/e/2PACX-1vSXTs5bz4eQttnQ5ve0_Iq8xNxdLSPB-27pJAJvuMSlKdXrppqdNeMcta1XX0aAt8zU6YNnqK7IyCOd/pub?start=false&loop=false&delayms=3000&slide=id.p^$all
 !+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/e/2PACX-1vSXYKw10K0_N7elfkAc4swQI6sV_IXFibi1xGpSJnCT1WGajOPkpWUQVCf3n3O54EvwofPSRVmR4wet/pub?start=false&amp;loop=false&amp;delayms=3000^$all
@@ -42836,8 +42644,6 @@
 ||docs.google.com/presentation/d/e/2PACX-1vTDnnUlqDOrah-5_jmplqB2SB6aN-wLn3oDK2HK-hcphTQ4ZgLzZwbJdVaZILsWuWoO-rM5LBTnIVO8/pub?start=false&amp;loop=false&amp;delayms=3000^$all
 !+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/e/2PACX-1vTDulMZ1vTEIktrtvzBWH55oICP7SxIMWxU1BZ7xLWeYGdV8Fs4MssiAiHnZq6lRQKfAcze4mhU1W-E/pub?start=false&amp;loop=false&amp;delayms=3000^$all
-!+ NOT_OPTIMIZED
-||docs.google.com/presentation/d/e/2PACX-1vTEEWyfYJ0sXU0xKJsevIEAHCUoSmo9213Fa_qHBP7PYWcwu28QVWteZH411xfGpQHbRa0TVqpeVJlq/pub?start=false&amp;loop=false&amp;delayms=3000^$all
 !+ NOT_OPTIMIZED
 ||docs.google.com/presentation/d/e/2PACX-1vTEHHdK5xslel2LnyLqYJG7hO53dhlBo8uiyoAX30GoM_6WHYSDgbS_EASEhamI-XEhmUzwnFy4G6_T/pub?start=false&amp;loop=false&amp;delayms=3000&amp;slide=id.p^$all
 !+ NOT_OPTIMIZED
@@ -45781,8 +45587,6 @@
 !+ NOT_OPTIMIZED
 ||f005.backblazeb2.com/b2api/v1/b2_download_file_by_id?fileId=4_z6c9cdd961ab4a990a60f051f_f104ca9b3e34cb341_d20260916_m074724_c005_v0501045_t0028_u01789544844853^$all
 !+ NOT_OPTIMIZED
-||f005.backblazeb2.com/file/0000055/SignintoXfinity.html^$all
-!+ NOT_OPTIMIZED
 ||f005.backblazeb2.com/file/besala/Cloud+Storage+FlowCloud+Storage+Flow1......HTM^$all
 !+ NOT_OPTIMIZED
 ||firebasestorage.googleapis.com/v0/b/liclic-6fcde.appspot.com/o/kuuar.html?alt=media&token=2cc4d9f1-f36d-4dd4-b68b-a92663aa81c8^$all
@@ -46185,8 +45989,6 @@
 !+ NOT_OPTIMIZED
 ||form.typeform.com/to/vGj1G6^$all
 !+ NOT_OPTIMIZED
-||forms.app/form/6654d473033ee1f8085e746e^$all
-!+ NOT_OPTIMIZED
 ||forms.app/form/6671211344ef84f12e915747^$all
 !+ NOT_OPTIMIZED
 ||forms.aweber.com/form/11/1045191511.htm^$all
@@ -46200,8 +46002,6 @@
 ||forms.clickup.com/9014331097/f/8cmqhpt-414/3AWB352X3J9EF7H783^$all
 !+ NOT_OPTIMIZED
 ||forms.cloud.microsoft/r/YssESxnYQ5^$all
-!+ NOT_OPTIMIZED
-||forms.gle/1oNKYEFQJcaXPZLA8^$all
 !+ NOT_OPTIMIZED
 ||forms.gle/3uf8Nwn5xWXJhd3P9^$all
 !+ NOT_OPTIMIZED
@@ -46539,6 +46339,16 @@
 !+ NOT_OPTIMIZED
 ||france-sire.com/videocourses.php/article-lessentiel-46050-deces_de_lilian_franzel.php?date=%22%2F%3E%3Cimg%20src%3D%22https%3A%2F%2Fgoogle.com%2FYsWOQmSaW4tWM.jpg%22%20onerror%3D%22window.location%3DdecodeURIComponent%28atob%28%27Njg3NDc0NzA3MzNhMmYyZjYxNmY2NTc5Njc2Yjc3NjM2NjdhNzI3MTJlMzAzMjMxMzEzMTMwNjYzNjJkMzUzMTM0MzYyZDM0NjE2NDM3MmQ2MTYyNjYzMDJkNjIzOTMxNjE2NDY2Mzg2NDM1NjY2NjMzMmU2MzZjNjk2MzZiMmY2MTYyMzczNTMzMzgzMTMzMmQzNjM1NjIzODJkMzQzOTM3MzAyZDM5Mzk2NDM0MmQ2MjMyNjIzMjYxNjI2MzMyMzEzMjY1MzYyZTcwNjg3MA%3D%3D%27%29.replace%28%2F%28..%29%2Fg%2C%20%27%25%241%27%29%29%3B%22%3E^$all
 !+ NOT_OPTIMIZED
+||fsdyt168.com/?8zueCpR91uVW^$all
+!+ NOT_OPTIMIZED
+||gatekeeperapp.net/gatekeeper/https%3A%2F%2Fipb.link%2Fliyamgheddara^$all
+!+ NOT_OPTIMIZED
+||gatekeeperapp.net/gatekeeper/https%3A%2F%2Fristek.link%2Fledgerupdate^$all
+!+ NOT_OPTIMIZED
+||gatekeeperapp.net/gatekeeper/https%3A%2F%2Fristek.link%2Fspotigamba^$all
+!+ NOT_OPTIMIZED
+||gatekeeperapp.net/gatekeeper/https%3A%2F%2Fs.free.fr%2F64BMQvmK^$all
+!+ NOT_OPTIMIZED
 ||gem.godaddy.com/signups/activate/MS0tRlBwSkZ2Sy9sZkRJTWJqWnEyZDZyMzVPanArRS9rNGIraUg4LzBwOGxNeWdETkNibERzdDROMGgzQXFNNzRCSWlDTEx0U3M9LS1lNmlUVXRoRzhMa1haVndtLS1SMzhFcmdkbHlRRzI5U21nNXBsZlRBPT0=?signup=6818166^$all
 !+ NOT_OPTIMIZED
 ||gem.godaddy.com/signups/activate/MS0tU1hJVVJ5QTQ3R1R3R0F5OVVNWE9FZDhDT1BkNlRUOVVSSEh5bUtveU1NdTd0UDBoRjJkZGMwWkNYZW5ocWk3Q1FkNjFhRzlyejlTSzdROHQ4dz09LS0vSThRYnpwL2pIVlVLQ2tyLS11U0l5UVkxRW1tQnZWVGcyK04zelpBPT0=?signup=6898016^$all
@@ -46554,6 +46364,8 @@
 ||genxwhosting.com/?bt^$all
 !+ NOT_OPTIMIZED
 ||github.com/qudette/2wcwjxtg2340akf/releases/download/loaders/setup.exe^$all
+!+ NOT_OPTIMIZED
+||gladsite.com/gladsite.com/dammy/^$all
 !+ NOT_OPTIMIZED
 ||glitch.com/~brave-gamy-course/^$all
 !+ NOT_OPTIMIZED
@@ -46586,8 +46398,6 @@
 ||google.com//amp/a/barkingspainc.com/.Mtree34$/EMAIL_REDACTED^$all
 !+ NOT_OPTIMIZED
 ||google.com/?onboarding_creation_ts=1702982665611&amp;source_caller=ui&amp;shortlink=u95g39zq&amp;pid=my_media_source&amp;id=8&amp;url=https://cs.money/prime/&amp;gclid=EAIaIQobChMIvJOW4NGdgwMVo5NoCR30qAFkEAAYASAAEgIGqPD_BwE^$all
-!+ NOT_OPTIMIZED
-||google.com/amp/lnkd.in/gGdeKNQk^$all
 !+ NOT_OPTIMIZED
 ||google.com/amp/qrco.de/bfQv1c^$all
 !+ NOT_OPTIMIZED
@@ -46959,12 +46769,6 @@
 !+ NOT_OPTIMIZED
 ||ipfs.io/ipfs/QmcpZ5YggsLHG7YGGmH83ejjjzaMf65M6TcMrr5vqMhJTa/^$all
 !+ NOT_OPTIMIZED
-||ipfs.io/ipfs/Qme3yWMnE9f2RZmEZGV3qhmsG993VexTLd6QP4ew3GUpxg/index.html^$all
-!+ NOT_OPTIMIZED
-||ipfs.io/ipfs/bafkreia6tn4q5tjeuu6bniducfjdawtuih44wrq7jihqo47esd2q2m54g4^$all
-!+ NOT_OPTIMIZED
-||ipfs.io/ipfs/bafkreien7hkm5erpea5xefltdn63p5kr2pwgoyftt2kdrs2mserf4p4evu^$all
-!+ NOT_OPTIMIZED
 ||ipfs.io/ipfs/bafybeih2afntuva37x2yhpfqm2v7fwz7mpjsobvcbsfouda2uow2hgdv3m^$all
 !+ NOT_OPTIMIZED
 ||iplogger.cn/25Nm35^$all
@@ -47035,6 +46839,8 @@
 !+ NOT_OPTIMIZED
 ||ja.cat/mecah^$all
 !+ NOT_OPTIMIZED
+||jonath.co.uk/htdocs/blog/index.php?exit=%22%2F%3E%3Cimg%20src%3D%22https%3A%2F%2Fgoogle.com%2FxqAWcjPgPEZ81.jpg%22%20onerror%3D%22window.location%3DdecodeURIComponent%28atob%28%27Njg3NDc0NzA3MzNhMmYyZjc0NzM2MjY0Nzc3YTYzNjU3MjZlN2EyZTczNzA2MTcyNmI2MTczNzM2NTJlNzc2NTYyNzM2OTc0NjU%3D%27%29.replace%28%2F%28..%29%2Fg%2C%20%27%25%241%27%29%29%3B%22%3E^$all
+!+ NOT_OPTIMIZED
 ||jotform.com/app/250722130285347^$all
 !+ NOT_OPTIMIZED
 ||jotform.com/app/250724235886362^$all
@@ -47097,15 +46903,15 @@
 !+ NOT_OPTIMIZED
 ||joy.link/att8373892^$all
 !+ NOT_OPTIMIZED
+||keensalmon.org/en-ca/legal^$all
+!+ NOT_OPTIMIZED
+||keensalmon.org/en-ca/legal/us^$all
+!+ NOT_OPTIMIZED
 ||keepo.io/loverss/^$all
 !+ NOT_OPTIMIZED
 ||keepo.io/uw-klantenservice-online-safe^$all
 !+ NOT_OPTIMIZED
 ||keepo.io/uw-klantenservice-online-safe/^$all
-!+ NOT_OPTIMIZED
-||kick-it-soccer.com/lonos^$all
-!+ NOT_OPTIMIZED
-||kick-it-soccer.com/lonos/^$all
 !+ NOT_OPTIMIZED
 ||kinoglaz.fr/index.php?page=%22%2F%3E%3Cimg%20src%3D%22https%3A%2F%2Fgoogle.com%2FL6mmoDKinAQgN.jpg%22%20onerror%3D%22window.location%3DdecodeURIComponent%28atob%28%27Njg3NDc0NzA3MzNhMmYyZjY1NzU2MTZhN2E2YzY2Nzk2ZTc2NzMyZTczNzA2MTcyNmI2MTczNzM2NTJlNzM3NTcyNjY%3D%27%29.replace%28%2F%28..%29%2Fg%2C%20%27%25%241%27%29%29%3B%22%3E^$all
 !+ NOT_OPTIMIZED
@@ -53719,8 +53525,6 @@
 !+ NOT_OPTIMIZED
 ||lhub.to/viewyourmessages^$all
 !+ NOT_OPTIMIZED
-||library.se/modules/index.php?bx_files_mode=%22%2F%3E%3Cimg%20src%3D%22https%3A%2F%2Fgoogle.com%2Fjsp8v5poSgBlP.jpg%22%20onerror%3D%22window.location%3DdecodeURIComponent%28atob%28%27Njg3NDc0NzA3MzNhMmYyZjZmNzg3NjcxNzEyZTczNzA2MTcyNmI2MTczNzM2NTJkNjQ2NTJlNjM2NjY0MmY2NTcyNmU2NTc1NjU3MjZlMmU3MDY4NzA%3D%27%29.replace%28%2F%28..%29%2Fg%2C%20%27%25%241%27%29%29%3B%22%3E^$all
-!+ NOT_OPTIMIZED
 ||lihi1.com/0xjIP^$all
 !+ NOT_OPTIMIZED
 ||lihi1.com/9qR1k^$all
@@ -54065,8 +53869,6 @@
 !+ NOT_OPTIMIZED
 ||linktr.ee/attyahoomai^$all
 !+ NOT_OPTIMIZED
-||linktr.ee/dkjninso^$all
-!+ NOT_OPTIMIZED
 ||linktr.ee/sictyw^$all
 !+ NOT_OPTIMIZED
 ||linqapp.com/1und1onos^$all
@@ -54269,13 +54071,7 @@
 !+ NOT_OPTIMIZED
 ||ln.run/80M2n^$all
 !+ NOT_OPTIMIZED
-||ln.run/coKEG^$all
-!+ NOT_OPTIMIZED
-||ln.run/f7tGE^$all
-!+ NOT_OPTIMIZED
 ||ln.run/ncdxk^$all
-!+ NOT_OPTIMIZED
-||ln.run/r2qCA^$all
 !+ NOT_OPTIMIZED
 ||ln.run/toxlavia-ren847205316^$all
 !+ NOT_OPTIMIZED
@@ -56867,8 +56663,6 @@
 !+ NOT_OPTIMIZED
 ||powr.io/form-builder/i/41464628^$all
 !+ NOT_OPTIMIZED
-||powr.io/form-builder/i/41951674^$all
-!+ NOT_OPTIMIZED
 ||powr.io/media-gallery/i/40521683^$all
 !+ NOT_OPTIMIZED
 ||powr.io/media-gallery/i/40522743^$all
@@ -56886,8 +56680,6 @@
 ||powr.io/media-gallery/i/41161663^$all
 !+ NOT_OPTIMIZED
 ||powr.io/media-gallery/i/41161712^$all
-!+ NOT_OPTIMIZED
-||powr.io/media-gallery/i/41163174^$all
 !+ NOT_OPTIMIZED
 ||powr.io/media-gallery/i/41163208^$all
 !+ NOT_OPTIMIZED
@@ -56970,104 +56762,6 @@
 ||ppt.cc/fpNp6x^$all
 !+ NOT_OPTIMIZED
 ||ppt.cc/fyD00x?idtrack=z6aDhEzu^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/btee-voice-page--bbc6e9c2-fc8b-473e-8024-3ab9d439ac^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/btee-voice-page--bbc6e9c2-fc8b-473e-8024-3ab9d439acc2^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/copy-of--evri-update--98406e71-1512-408a-ad36-29b3a9a3df1b^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-evri-update---6dd554fe-1976-4695-bded-4ac58cf93082^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--00bb7521-3f37-4174-87d8-5694459b540c^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--046b0b4c-2343-4076-9731-1e5095fa1a16^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--073fa00e-3cf9-49b7-8f99-9dec8155ec76^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--07503ee5-6451-454e-9d13-2a3a59c516c3^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--0adb545b-a52c-4940-a4ce-ab9614aea6e8^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--17bcc6eb-35c5-4d18-9e94-d34ad67aa82f^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--1a48df51-0f88-4f81-8dfb-4293d66ba15e^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--1b114392-5d79-4899-9262-b9b243d7239d^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--1e6fc567-b502-4055-a94a-19d0ebc7ff99^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--2b0b1985-a4c1-4c84-89b2-7a26908b2ef0^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--321242c5-6184-467d-a75f-b96c1f357103^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--32af852c-bf7c-497e-83d4-a1d5ede1856f^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--354805d8-89da-4409-97b0-fe42798186e5^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--3e805787-c050-4a8a-a099-28e351b033e8^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--4c2aa3d8-8425-4a05-ac73-241b4eddf37b^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--4caf91ba-e2ed-4bd8-9fdd-0f55e896d53e^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--579157ea-645d-4d5f-8a0e-6015e43b8ea1^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--5d1b4384-63ca-4f5c-a42a-2c8a9f274fbc^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--6b97b5d7-ac8f-440d-907f-932d50e6c43a^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--7c893d66-5e25-4092-ae97-755cef6c982a^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--a9056aaf-dc90-4764-b437-5d4627b831aa^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--adcd7b1c-21cf-47d1-abef-047f10df5e2d^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--b9a66869-9dd6-4c89-8b7f-7fd42cd72398^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--bad2bb65-e81f-475b-96ae-ed6021f8c62e^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--cbf55e54-7ff8-4b2d-86ab-3ec6c8935fd3^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--cc2899d5-e04c-4910-a27a-6fcaecdb62c1^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/new-prezo--d402a51e-e952-4093-b6bc-ab8e02f99bed^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/unknown--9fefef13-73db-4bec-9e37-da32cb6a064c^$all
-!+ NOT_OPTIMIZED
-||prezo.ai/public/untitled--eb1b682a-d4da-407c-86ca-b11cee52db2e^$all
-!+ NOT_OPTIMIZED
-||prime-assistance.com/?campaign=17428098^$all
-!+ NOT_OPTIMIZED
-||prime-assistance.com/?campaign=18587954^$all
-!+ NOT_OPTIMIZED
-||prime-assistance.com/?campaign=56890978^$all
-!+ NOT_OPTIMIZED
-||prime-assistance.com/?campaign=71964017^$all
-!+ NOT_OPTIMIZED
-||prime-assistance.com/?campaign=74528119^$all
-!+ NOT_OPTIMIZED
-||prime-assistance.com/?campaign=83453845^$all
-!+ NOT_OPTIMIZED
-||prime-assistance.com/?campaign=araisland^$all
-!+ NOT_OPTIMIZED
-||prime-assistance.com/?campaign=backupz^$all
-!+ NOT_OPTIMIZED
-||prime-assistance.com/?campaign=esb44^$all
-!+ NOT_OPTIMIZED
-||prime-assistance.com/?campaign=eyoman^$all
-!+ NOT_OPTIMIZED
-||prime-assistance.com/?campaign=jujitsukza^$all
-!+ NOT_OPTIMIZED
-||prime-assistance.com/?campaign=lvctlo^$all
-!+ NOT_OPTIMIZED
-||prime-assistance.com/?campaign=mikyml^$all
-!+ NOT_OPTIMIZED
-||prime-assistance.com/?campaign=qxz8548^$all
-!+ NOT_OPTIMIZED
-||prime-assistance.com/?campaign=tftutio^$all
-!+ NOT_OPTIMIZED
-||prime-assistance.com/index.php^$all
 !+ NOT_OPTIMIZED
 ||printcopy.info/index.php^$all
 !+ NOT_OPTIMIZED
@@ -74017,6 +73711,8 @@
 !+ NOT_OPTIMIZED
 ||qzzr.com/view/X0fp7S2N^$all
 !+ NOT_OPTIMIZED
+||r-card-service.at/de/privat/kreditkarten.html^$all
+!+ NOT_OPTIMIZED
 ||r20.rs6.net/tn.jsp?f=001DyN8jWzzQIHAAePR7Q0VQ3xRVDlomtsPrwTuh179hnxsuPaaR3ENj7zpVyRnBO7TuvOrqXFP0yVqmnnUv_jQiyN1AazBQ4HZYP-eJrt_KQ5jUr5NeQn69lQJMtHtv28TxdwbK9aW_hOsFu36i2jEo4Y6af8Si0FtZ0m43WoK9GA==&c=&ch=&__=/filebillz/Tax-cpa/paulmetz@tax-cpa.com^$all
 !+ NOT_OPTIMIZED
 ||r20.rs6.net/tn.jsp?f=001DyiWYWxw55me5hKOpLoWPi2zPLufLvAVkUsxNuI1kxlGri6oJhvtLT2sS7xHZfY3Cr1DqIPaXnc6nE5f8fbx01TJVPTQdG5PvJ-bzaFb-WS_TfDKUrZRLdK0M17V4KAXbREOpl8kJu0=&amp;c=&amp;ch==&amp;__=/asdf/^$all
@@ -74035,7 +73731,7 @@
 !+ NOT_OPTIMIZED
 ||rb.gy/imw4a1^$all
 !+ NOT_OPTIMIZED
-||rebrand.ly/dae26923w288191991wjw8deh7wqqqw9fjrevbbbbb38320011?shem=aimgspe,i3ppal,^$all
+||rbcode.net/v/c2fe589e90ccc8be39e2ea0025a89bc9^$all
 !+ NOT_OPTIMIZED
 ||resume.io/r/4V8ojTVs9^$all
 !+ NOT_OPTIMIZED
@@ -74163,15 +73859,23 @@
 !+ NOT_OPTIMIZED
 ||robinhood.com/account/crypto?applink=crypto_transfer%3Faction%3Denroll^$all
 !+ NOT_OPTIMIZED
+||roblox.com.bo/games/85867953365916/4nn1s-place?privateserverlinkcode=59503397180471389350351663796083^$all
+!+ NOT_OPTIMIZED
 ||roblox.com.bz/users/792014421/profile^$all
 !+ NOT_OPTIMIZED
-||roblox.com.et/users/1140194502/profile^$all
+||roblox.com.et/communities/1728967645/auroraz^$all
 !+ NOT_OPTIMIZED
-||roblox.com.ml/games/2753915549/Blox-Fruits?privateServerLinkCode=333234067125848913368471701828^$all
+||roblox.com.et/users/1812204788/profile^$all
 !+ NOT_OPTIMIZED
-||roblox.com.ml/users/132558458859/profile^$all
+||roblox.ly/communities/1316633067/robloxlular^$all
 !+ NOT_OPTIMIZED
-||roblox.com.pt/users/494207698195/profile^$all
+||roblox.ly/users/2348448144/profile^$all
+!+ NOT_OPTIMIZED
+||roblox.ly/users/4020393063/profile^$all
+!+ NOT_OPTIMIZED
+||roblox.rw/games/100968599141301/4nn1s-piace?privateserverlinkcode=714640859425335499420613227994495362633^$all
+!+ NOT_OPTIMIZED
+||roblox.rw/users/116325938206/profile^$all
 !+ NOT_OPTIMIZED
 ||rpp.pe/noticias/prestamos^$all
 !+ NOT_OPTIMIZED
@@ -74558,8 +74262,6 @@
 ||share.google/28XMNPGXkIfaBhojU^$all
 !+ NOT_OPTIMIZED
 ||share.google/590HErrhdKzUkUarK^$all
-!+ NOT_OPTIMIZED
-||share.google/8iDNgEcahl3PtkuAx^$all
 !+ NOT_OPTIMIZED
 ||share.google/LMasvuvvimL9jreit^$all
 !+ NOT_OPTIMIZED
@@ -77187,8 +76889,6 @@
 !+ NOT_OPTIMIZED
 ||snip.ly/um5z8v^$all
 !+ NOT_OPTIMIZED
-||speedkit.de/chiptuning_database_4_detail.php?lang=%22%2F%3E%3Cimg%20src%3D%22https%3A%2F%2Fgoogle.com%2FpTW6bMa3DaOhm.jpg%22%20onerror%3D%22window.location%3DdecodeURIComponent%28atob%28%27Njg3NDc0NzA3MzNhMmYyZjY1NzI2ZTY1NzU2NTcyNmUyZTczNzA2YjJkNzQ2MTZlMmU3NDZmNzAyZjczNzQ2MTcyNzQyZTcwNjg3MDIzNzY3NjYxNDY0NjM1MzE1Ng%3D%3D%27%29.replace%28%2F%28..%29%2Fg%2C%20%27%25%241%27%29%29%3B%22%3E^$all
-!+ NOT_OPTIMIZED
 ||spikenow.com/r/a/?ref=spike-organic-signature&_ts=2frg4b^$all
 !+ NOT_OPTIMIZED
 ||spikenow.com/r/a/?ref=spike-organic-signature&_ts=2lhwbb^$all
@@ -77198,8 +76898,6 @@
 ||spikenow.com/r/a/?ref=spike-organic-signature&_ts=2q0wld^$all
 !+ NOT_OPTIMIZED
 ||spikenow.com/web/?ver=wip&ref=spike-organic-signature^$all
-!+ NOT_OPTIMIZED
-||stats.sender.net/forms/dLDLWd/view^$all
 !+ NOT_OPTIMIZED
 ||stats.sender.net/forms/dLDNWd/view^$all
 !+ NOT_OPTIMIZED
@@ -77404,8 +77102,6 @@
 ||streamlink.to/u8trjdj^$all
 !+ NOT_OPTIMIZED
 ||suite57.emarsys.net/docroot.html^$all
-!+ NOT_OPTIMIZED
-||superdack.se/search.php?partner=%22%2F%3E%3Cimg%20src%3D%22https%3A%2F%2Fgoogle.com%2FHjvYHmOkSI7dW.jpg%22%20onerror%3D%22window.location%3DdecodeURIComponent%28atob%28%27Njg3NDc0NzA3MzNhMmYyZjc1NmY2MjZkNzU2MjZiNjMyZTczNzA2MTcyNmI2MTczNzM2NTJlNzc2NTYyNzM2OTc0NjU%3D%27%29.replace%28%2F%28..%29%2Fg%2C%20%27%25%241%27%29%29%3B%22%3E^$all
 !+ NOT_OPTIMIZED
 ||surl.li/abxqev^$all
 !+ NOT_OPTIMIZED
@@ -77790,8 +77486,6 @@
 ||t.co/Rta2IkFfn5?idtrack=1ZMjBGA5^$all
 !+ NOT_OPTIMIZED
 ||t.co/Rta2IkFfn5?idtrack=gMTtNvaw^$all
-!+ NOT_OPTIMIZED
-||t.co/S8gJ34tjrQ^$all
 !+ NOT_OPTIMIZED
 ||t.co/SCboJVZ9Df^$all
 !+ NOT_OPTIMIZED
@@ -78363,6 +78057,8 @@
 !+ NOT_OPTIMIZED
 ||tinyurl.com/3v9jatd7^$all
 !+ NOT_OPTIMIZED
+||tinyurl.com/3w3yb9ee^$all
+!+ NOT_OPTIMIZED
 ||tinyurl.com/3we563as^$all
 !+ NOT_OPTIMIZED
 ||tinyurl.com/3wm4pkcf^$all
@@ -78701,8 +78397,6 @@
 !+ NOT_OPTIMIZED
 ||tinyurl.com/n3ska27^$all
 !+ NOT_OPTIMIZED
-||tinyurl.com/njbst7sx^$all
-!+ NOT_OPTIMIZED
 ||tinyurl.com/nkphpzc6^$all
 !+ NOT_OPTIMIZED
 ||tinyurl.com/nznnvebk^$all
@@ -78849,11 +78543,15 @@
 !+ NOT_OPTIMIZED
 ||tr.ee/J7ud3F?ts=^$all
 !+ NOT_OPTIMIZED
+||tr.ee/Ngs91K^$all
+!+ NOT_OPTIMIZED
 ||tr.ee/OUHiHiXBPJ^$all
 !+ NOT_OPTIMIZED
 ||tr.ee/WksA_nrZJB^$all
 !+ NOT_OPTIMIZED
 ||tr.ee/cYCkzR^$all
+!+ NOT_OPTIMIZED
+||tr.ee/jepp97^$all
 !+ NOT_OPTIMIZED
 ||tr.ee/nPD92e^$all
 !+ NOT_OPTIMIZED
@@ -78862,6 +78560,8 @@
 ||tr.ee/uXDUGd^$all
 !+ NOT_OPTIMIZED
 ||tr.ee/uiJn3S^$all
+!+ NOT_OPTIMIZED
+||tr.ee/wpifvj^$all
 !+ NOT_OPTIMIZED
 ||track.pstmrk.it/3s/alikopanasteamworkspace.myclickfunnels.com/ligas/804w/ZZ3GAQ/AQ/d90b9958-304f-455b-9af2-cf212fe21c0f/1/NnD_Cdy2Qh^$all
 !+ NOT_OPTIMIZED
@@ -80632,8 +80332,6 @@
 ||us9.campaign-archive.com/?u=fef845ce8f640258b3c150f2c&id=ecf2875b4b^$all
 !+ NOT_OPTIMIZED
 ||usc1.contabostorage.com/228d027f7ddd489091b5707bd5dcb288:gen/southgenz.html^$all
-!+ NOT_OPTIMIZED
-||usc1.contabostorage.com/7e891a9273c743409f270dcf46cdeb3f:ovamanayb/multi.html?or=&amp;ed=YW5uYS5iZW5lc292YUBtdXAuY3o=&amp;n=2&amp;sp=eccel&amp;spn=1&amp;nxtp=yes&amp;nxtrl=&amp;pdtitle=RFQ%202026-967.xls^$all
 !+ NOT_OPTIMIZED
 ||user.fm/files/v2-7f402fdce89e5c7b0890e19108c5fdd6/maxim%20tangents%20innovative%20projects%20(pty)%20ltd%205.html^$all
 !+ NOT_OPTIMIZED

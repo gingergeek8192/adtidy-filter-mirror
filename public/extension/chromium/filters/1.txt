@@ -1,9 +1,9 @@
-! Checksum: wD1CsO0CXn+Gsa2uFD6hTw
-! Diff-Path: ../patches/1/1-s-1796004894-3600.patch
+! Checksum: QEWSPwOlPoA4cIOn2MAYqQ
+! Diff-Path: ../patches/1/1-s-1796037084-3600.patch
 ! Title: AdGuard Russian filter
 ! Description: Filter that enables ad blocking on websites in Russian language.
-! Version: 2.1.9.88
-! TimeUpdated: 2026-11-30T02:10:53+00:00
+! Version: 2.1.9.90
+! TimeUpdated: 2026-11-30T11:07:58+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -137,6 +137,7 @@
 /jquery-2.3.1.min.js?ref=*&pef=
 ! uCoz/Clan.su ads
 ! adb detect
+/.s/src/adv_scripts/*
 /.s/src/crit_image.js
 /.s/src/aw3bg1vw57wwpi.js
 /.s/src/5bs387qwpyw73.js
@@ -146,6 +147,7 @@
 ||ucoz.*/cgi/uutils.fcg?*&r=
 ! For popups. + scriptlet in 'general_extensions.txt'
 /\.s\/src\/[a-z0-9]*.js/$domain=plasma.3dn.ru
+/\.ucoz\.[a-z]+\/\?[a-zA-Z0-9%]+$/$script,subdocument,~third-party,domain=ucoz.net|ucoz.org|ucoz.ru|ucoz.com|ucoz.ua
 /ucoz\.(net|org|ru|com|ua)\/[A-Za-z0-9_%]{3,12}\?[A-Za-z0-9%]{70,100}$/$script,domain=ucoz.net|ucoz.org|ucoz.ru|ucoz.com|ucoz.ua
 /ucoz\.(net|org|ru|com|ua)\/[A-Za-z0-9_%]{3,12}\/.*\?[A-Za-z0-9%]{70,100}$/$script,domain=ucoz.net|ucoz.org|ucoz.ru|ucoz.com|ucoz.ua
 /usite\.(pro|org|ru|com|ua)\/[A-Za-z0-9_%]{3,12}\/.*\?[A-Za-z0-9%]{70,100}$/$script,domain=usite.pro
@@ -7169,6 +7171,7 @@ sport-express.ru,gorod24.online,vedomosti.ru,kommersant.ru,rg.ru,glavbukh.ru,che
 !
 ! NOTE: Specific rules
 !
+bananastreet.ru#%#//scriptlet('prevent-fetch', '/audio-ads/manifest')
 ||campaigns.computerra.ru/uploads/
 computerra.ru##.banner-top--ads
 fastpic.org#%#//scriptlet('trusted-click-element', '#mainContainer > div.text-center > p[style] > a[href^="https://fastpic.org/view/"]')

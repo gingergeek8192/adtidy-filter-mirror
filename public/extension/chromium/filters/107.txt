@@ -1,16 +1,16 @@
-! Checksum: huNlf2suWOjrlQzjmdqfwA
-! Diff-Path: ../patches/107/107-s-1795811856-14400.patch
+! Checksum: cNq82IuGOqgQWY8S5hQExA
+! Diff-Path: ../patches/107/107-s-1796087358-14400.patch
 ! Title: EasyList Germany
 ! Description: Additional filter list for websites in German. Already included in AdGuard German filter.
-! Version: 2.0.18.28
-! TimeUpdated: 2026-11-27T20:35:03+00:00
+! Version: 2.0.18.30
+! TimeUpdated: 2026-12-01T01:06:53+00:00
 ! Expires: 10 days (update frequency)
 !
-! OriginalVersion: 202611271719
+! OriginalVersion: 202611302215
 ! Title: EasyList Germany
-! Last modified: 27 Nov 2026 17:19 UTC
+! Last modified: 30 Nov 2026 22:15 UTC
 ! Expires: 1 days (update frequency)
-! Commit: 4793359d085e72101797fda8a294a70b93413cfd
+! Commit: 2c8ba6e582f47de7f3aa19a10411a16df3752710
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
 !
@@ -675,7 +675,6 @@ wetter.com#@#div[id^="div-gpt-"]
 ||affiliates.de^$third-party
 ||affilimatch.de^$third-party
 ||affiliwelt.net^$third-party
-||affilixxl.de^$third-party
 ||agaso.de^$third-party
 ||alphaads.de^$third-party
 ||amunx.de^$third-party
@@ -3556,7 +3555,6 @@ fitbook.de,myhomebook.de,stylebook.de,techbook.de,travelbook.de##.affiliate-tink
 pcgames.de##.affiliateBelowArticle
 hd-source.to##.afl
 achgut.com##.ag-wrapper
-radiodeutsch.com##.ai-placement
 nachbelichtet.com##.ai-track
 genialetricks.de,leckerschmecker.me,veggieboom.com##.ai-viewport-1
 blitzrechner.de##.ai_widget
@@ -4798,7 +4796,6 @@ regensburg-digital.de##.wk-slideshow
 ariva.de##.woBannerHeader
 ariva.de##.wo_news_top_banner
 hoga.careers##.wpadverts-widget-recent
-xvideos-deutsch.com##.wps-player__happy-inside
 technic3d.com##.wrap > footer[style="bottom: -260px;"]:last-child > div:first-child
 fkk24.de##.wrapper-banner
 come-on.de,fnp.de,fr.de,merkur.de,soester-anzeiger.de,tz.de,wa.de##.wv_story_el_billboard
@@ -5584,6 +5581,7 @@ golem.de##.go-info-box-container:has(.go-info-box__ad-label)
 golem.de##.go-ticker-teaser:has(.go-label--sponsored)
 allround-pc.com##.grid-full-width:has(iframe[src^="https://www.allround-pc.com/wp-json/"])
 fressnapf.de##.grid-item--product:has(> [data-qa-id="sponsored"])
+computerbild.de##.gridArea__teaserM:has(.mrecBtfContainer)
 mobiflip.de##.infinite-post:has(.adsbygoogle)
 onmeda.de##.inlinemod-item:has(.on-ad)
 aktiengram.de##.inside-right-sidebar > .gb-container:has(a[href^="https://aktiengram.de/out/"]:not(a[href="https://aktiengram.de/out/buch/"]))
