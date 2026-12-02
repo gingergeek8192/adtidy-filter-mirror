@@ -1,15 +1,15 @@
-! Checksum: QFNqgTZlZufcR2Q62P3oDw
-! Diff-Path: ../patches/246/246-s-1796087360-14400.patch
+! Checksum: /r7RdRXPoyOVtb/z68mD0g
+! Diff-Path: ../patches/246/246-s-1796173547-14400.patch
 ! Title: EasyList Polish
 ! Description: Additional filter list for websites in Polish.
-! Version: 2.1.98.15
-! TimeUpdated: 2026-12-01T01:07:36+00:00
+! Version: 2.1.98.21
+! TimeUpdated: 2026-12-02T01:03:33+00:00
 ! Expires: 10 days (update frequency)
 !
-! Checksum: U/begdB5TJCzVtULksPkMA
-! OriginalVersion: 202612010044
+! Checksum: 5VhszdhTAcqUuwZS2PxDCA
+! OriginalVersion: 202612020052
 ! Title: EasyList Polish
-! Last modified: 01 Dec 2026 00:44 UTC
+! Last modified: 02 Dec 2026 00:52 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -2715,6 +2715,7 @@ buzz.give5.pl##a[href="https://give5.pl/u/cMq5V"]
 buzz.give5.pl##a[href="https://give5.pl/u/k0Ay7"]
 buzz.give5.pl##a[href="https://give5.pl/u/pJzM4"]
 buzz.give5.pl##a[href="https://give5.pl/u/rpJ9I"]
+pultusk24.pl##a[href="https://glazbud.com/"]
 gpd24.pl##a[href="https://gpd24.pl"]
 gazetatrybunalska.info##a[href="https://graffiti24.pl/"]
 fresh-market.pl##a[href="https://greensolutions.eu/"]

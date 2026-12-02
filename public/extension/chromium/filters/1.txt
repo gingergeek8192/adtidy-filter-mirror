@@ -1,9 +1,9 @@
-! Checksum: QEWSPwOlPoA4cIOn2MAYqQ
-! Diff-Path: ../patches/1/1-s-1796037084-3600.patch
+! Checksum: jQmsph1F4oQMpeBJ6TiesA
+! Diff-Path: ../patches/1/1-s-1796141715-3600.patch
 ! Title: AdGuard Russian filter
 ! Description: Filter that enables ad blocking on websites in Russian language.
-! Version: 2.1.9.90
-! TimeUpdated: 2026-11-30T11:07:58+00:00
+! Version: 2.1.9.93
+! TimeUpdated: 2026-12-01T16:11:33+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -4637,6 +4637,7 @@ $cookie=/blcrm|bltsr|zmFQeXtI|JPIqApiY|computer/,domain=dzen.ru|baby.ru|business
 dzen.ru#%#//scriptlet('remove-cookie', '/blcrm|bltsr|zmFQeXtI|JPIqApiY|computer/')
 !
 ! Dzen main page
+dzen.ru##div[class^="news-"] > div[id*="_R-E-"]
 dzen.ru#%#//scriptlet('abort-on-property-read', 'yaads')
 dzen.ru##div[class^="dzen-desktop--desktop-skeleton__"]
 dzen.ru##div[class^="dzen-desktop--horizontal-article-skeleton__"]
@@ -4649,6 +4650,12 @@ dzen.ru##div[class^="dzen-desktop__widgetContainer-"] div[class*=" dzen-desktop_
 ! Under the search
 dzen.ru##div[id*="MicroRoot"] > div[style] div[id][class] > div[style*="position: relative; height:"]
 ! Banners in the feed
+!
+! SportDzen
+sportsdzen.ru#%#//scriptlet('abort-on-property-read', 'MRGtag')
+sportsdzen.ru##a[href*="winline.ru"]
+sportsdzen.ru##div[class^="news-"] > div[id*="_R-E-"]
+sportsdzen.ru##div[style*="static-onecloud.dzeninfra.ru/s3/zen-spec-ads/"]
 !
 ! Dzen News
 dzen.ru##div[class^="BrandingAdvert"]
@@ -6783,6 +6790,7 @@ avtocod.ru,love.ngs.ru,mmo13.ru,altapress.ru,gastronom.ru,eg.ru,newsmaker.md,del
 !
 ! NOTE: Specific rules
 !
+||vgtimes.*/d/s?zones=
 shtampik.com##.sidebar > a[target="_blank"] > img
 048.ua##.row > div.card-wrapper:has(> amp-ad)
 ||ya.ru/ads/adfox/
@@ -7171,6 +7179,7 @@ sport-express.ru,gorod24.online,vedomosti.ru,kommersant.ru,rg.ru,glavbukh.ru,che
 !
 ! NOTE: Specific rules
 !
+receipts.ru##.floct-wrapper
 bananastreet.ru#%#//scriptlet('prevent-fetch', '/audio-ads/manifest')
 ||campaigns.computerra.ru/uploads/
 computerra.ru##.banner-top--ads

@@ -1,15 +1,15 @@
-! Checksum: ruAm9tiMAMcEje1HDAp5Mg
-! Diff-Path: ../patches/212/212-s-1796087359-14400.patch
+! Checksum: /1QL7y5UQf3r+7WBXNXI2A
+! Diff-Path: ../patches/212/212-s-1796173546-14400.patch
 ! Title: RU AdList: Counters
 ! Description: RU AdList supplement for trackers blocking.
-! Version: 2.2.1.35
-! TimeUpdated: 2026-12-01T01:07:18+00:00
+! Version: 2.2.1.41
+! TimeUpdated: 2026-12-02T01:03:10+00:00
 ! Expires: 10 days (update frequency)
 !
-! Checksum: 7kKi0rKemAkaLKdm4YBaYQ
-! OriginalVersion: 202612010044
+! Checksum: y04HPGptMoszsg5i9O7bWA
+! OriginalVersion: 202612020052
 ! Title: RU AdList: Counters
-! Last modified: 01 Dec 2026 00:44 UTC
+! Last modified: 02 Dec 2026 00:52 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !

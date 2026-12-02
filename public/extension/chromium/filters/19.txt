@@ -1,9 +1,9 @@
-! Checksum: yu0ehlb6M0q2BQrYpmfc6A
-! Diff-Path: ../patches/19/19-s-1796058613-3600.patch
+! Checksum: 91rbiaRHFWnX3knM0EZcNw
+! Diff-Path: ../patches/19/19-s-1796177823-3600.patch
 ! Title: AdGuard Popups filter
 ! Description: Blocks all kinds of pop-ups that are not necessary for websites' operation according to our Filter policy.
-! Version: 2.0.88.90
-! TimeUpdated: 2026-11-30T17:08:06+00:00
+! Version: 2.0.88.97
+! TimeUpdated: 2026-12-02T02:14:43+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2765,7 +2765,6 @@ wvgazettemail.com#@#.adSense
 @@||notebookcheck*/ads.js
 @@||noz-cdn.de/version-*/assets/ads.js
 @@||nu.nl/static/js/advertising.js
-@@||nulledteam.com/js/SvgAdblockDetected/advertising.js
 @@||numerama.com/ads.js
 @@||nytimes.com/ads/google/adsbygoogle.js
 @@||odl.one/oc-content/plugins/deductor/advertisement.js
@@ -3492,6 +3491,9 @@ sport-express.ru,pikabu.ru##iframe[src^="https://autofill.yandex.ru/suggest?"]
 !
 ! SECTION: Popups - Regular rules
 !
+patient.info##._themeProvider_iiiob_131
+zhihu.com##.CornerButtonsGroup
+portwatch-vi.xyz##.lab-intro
 mixcloud.com#%#//scriptlet('set-local-storage-item', 'signupPromptShown:profile', 'true')
 hayatpay.com.tr###qr-modal
 hayatpay.com.tr##button[aria-controls="qr-modal"]
@@ -13190,6 +13192,14 @@ lastwordonsports.com,barcelonasecreta.com,wiwo.de,rocket-boys.co.jp,autonews.com
 !
 ! SECTION: Subscriptions - Regular rules
 !
+teleport.jp##.su-end-wrap
+outputlag.com##aside[aria-label="Newsletter"]
+outputlag.com##aside[aria-label="From Output Lag"]
+moneycrashers.com#$#body.kt-modal-open { overflow: auto !important; }
+moneycrashers.com#$##subscribebox { display: none !important; }
+moneycrashers.com##.mc-newsletter-box
+moneycrashers.com##.sidebar-inner-wrap > .widget_block:has(.mc-lm-box[data-mc-lm="101-essential-money-tips"])
+addmotor.com##.float_mark
 mako.co.il##div[class^="FollowUsDiscoverButton_"]
 windowspower.de##.a-wrap:has(> .wp-preferred-source)
 windowspower.de##.a-wrap:has(> .wa-source-card)
@@ -15774,8 +15784,8 @@ getstronganimals.com#%#//scriptlet('set-session-storage-item', 'freeshippingShow
 publicapis.io##.bottom-newsletter-form
 potensic.com#%#//scriptlet('set-cookie', 'cookie_time', '1')
 ||email.2ndswing.com/resources/sharing/popoverv2.js
-kangol.com,turbogruen.de,denimfy.de,myhixel.com,orthofeet.com,dreo.com,relentlessgrooming.com,store.twloha.com,carved.com#$#body.klaviyo-prevent-body-scrolling { overflow: auto !important; }
-kangol.com,turbogruen.de,denimfy.de,myhixel.com,orthofeet.com,dreo.com,relentlessgrooming.com,store.twloha.com,carved.com#$#div[aria-label="POPUP Form"] { display: none !important; }
+brooklynbedding.com,kangol.com,turbogruen.de,denimfy.de,myhixel.com,orthofeet.com,dreo.com,relentlessgrooming.com,store.twloha.com,carved.com#$#body.klaviyo-prevent-body-scrolling { overflow: auto !important; }
+brooklynbedding.com,kangol.com,turbogruen.de,denimfy.de,myhixel.com,orthofeet.com,dreo.com,relentlessgrooming.com,store.twloha.com,carved.com#$#div[aria-label="POPUP Form"] { display: none !important; }
 thepage.ua##.subscription-section
 express.co.uk##.whatsapp-group
 axios.com#%#//scriptlet('set-cookie', '_pc_bypass_subwall', 'true')

@@ -1,9 +1,9 @@
-! Checksum: ljkdiABQ8ZqvjqJO13dlhw
-! Diff-Path: ../patches/7/7-s-1796033489-3600.patch
+! Checksum: Q2DCOquNfRMAvQ3FMd+yVA
+! Diff-Path: ../patches/7/7-s-1796177826-3600.patch
 ! Title: AdGuard Japanese filter
 ! Description: Filter that enables ad blocking on websites in Japanese language.
-! Version: 2.0.78.87
-! TimeUpdated: 2026-11-30T10:09:13+00:00
+! Version: 2.0.78.90
+! TimeUpdated: 2026-12-02T02:14:24+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2009,6 +2009,8 @@ gundamlog.com###more > iframe[src^="https://richlink.blogsys.jp"]
 !
 ! NOTE: Specific rules
 !
+daily.co.jp##ul.lists > div[id^="nativeList"]
+pitact.com##.pt-pr.is-banner
 trip-partner.jp##.bI > a[rel="nofollow noopener"] > img
 trip-partner.jp##.fQ:has(> p > a[href^="https://cv-measurement.com/ad/"])
 chaos-giga.com##.dmm_product_card
@@ -10288,6 +10290,13 @@ kanaloco.jp##.top-head-bnr
 tktube.com##.fp-player > div[style*="z-index:"]
 tktube.com##.footer-margin
 tktube.com##.table
+friday.kodansha.co.jp##div[class$="_photoSelection"]:has(> section > div[class$="_adContainer"])
+friday.kodansha.co.jp##ol[class$="_list"] > li:has(> div[class$="_ad"])
+friday.kodansha.co.jp##div[class$="_adContainerMB"]
+friday.kodansha.co.jp##div[class$="_adLeaderBoard"]
+friday.kodansha.co.jp##div[class$="_adBillboard"]
+friday.kodansha.co.jp##div[class$="_adContainer"]
+friday.kodansha.co.jp##div[class$="_doubleAdRow"]
 friday.kodansha.co.jp#$#aside[class^="common_sideColumn"] > div[class^="detail_sideColumnItem"] { height: auto !important; padding-top: 0 !important; }
 friday.kodansha.co.jp#$#div[class^="detail_adContainer"] { display: none !important; }
 friday.kodansha.co.jp##div[class*="styles_sideColumnAd"]
