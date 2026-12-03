@@ -1,9 +1,9 @@
-! Checksum: syl8Gi3T1SWsCoQJi8wNow
-! Diff-Path: ../patches/21/21-s-1796148934-3600.patch
+! Checksum: j0KUteMznF4Q5Diz9zFlgQ
+! Diff-Path: ../patches/21/21-s-1796228103-3600.patch
 ! Title: AdGuard Other Annoyances filter
 ! Description: Blocks irritating elements that do not fall under popular categories of annoyances, such as website promotional offers and restrictions on copying and text selection.
-! Version: 2.0.50.87
-! TimeUpdated: 2026-12-01T18:13:24+00:00
+! Version: 2.0.50.90
+! TimeUpdated: 2026-12-02T16:12:16+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -43,8 +43,6 @@ instagram.com##._aagw:empty
 !
 !
 !
-! https://github.com/AdguardTeam/AdguardFilters/issues/248311
-virustotal.com#%#//scriptlet('hide-in-shadow-dom', 'span[slot="header"] > div + a[href="https://docs.virustotal.com/reference/overview"], span[slot="header"] > div.fw-bold.hstack:has(~ a[href="https://docs.virustotal.com/reference/overview"])')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248301
 onedio.com##article > div:has(> div.my-4 > section > nav[aria-label="İlgili yayın akışı bağlantıları"])
 onedio.com##article > a.kesfet_promotion ~ section.entry--oio-embed
@@ -3816,6 +3814,8 @@ www.kinopoisk.ru##footer > div:has(> div > div[data-testid="kp-ui.amediateka-foo
 !
 ! SECTION: Self-promo - Regular rules
 !
+adbypass.org,bypass.city##a[href^="https://discord.gg/"]
+kinguin.net##a[href^="https://campaigns.kinguin.net/"]
 gamebiz.jp###my-random-image-box
 lohnsteuer-kompakt.de###ouibounce-modal
 monetka.ru##.novice-offer-container

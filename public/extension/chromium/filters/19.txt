@@ -1,9 +1,9 @@
-! Checksum: 91rbiaRHFWnX3knM0EZcNw
-! Diff-Path: ../patches/19/19-s-1796177823-3600.patch
+! Checksum: HpUKuZF7HNPwt91SR2sniQ
+! Diff-Path: ../patches/19/19-s-1796274773-3600.patch
 ! Title: AdGuard Popups filter
 ! Description: Blocks all kinds of pop-ups that are not necessary for websites' operation according to our Filter policy.
-! Version: 2.0.88.97
-! TimeUpdated: 2026-12-02T02:14:43+00:00
+! Version: 2.0.89.7
+! TimeUpdated: 2026-12-03T05:10:35+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -1259,7 +1259,7 @@ hitfm.ru,montecarlo.ru,maximum.ru,rusradio.ru,dfm.ru##.ad-blocked-message
 ||allrefs.net/js/cur.js
 18comic.vip#?#.modal-footer > div[style]:contains(ADBLOCK)
 slideshare.net#%#//scriptlet('prevent-addEventListener', 'load', 'adblock_whitelist')
-||fundingchoicesmessages.google.com^$domain=taishin-miyamoto.com|telecomtalk.info|op.gg
+||fundingchoicesmessages.google.com^$domain=taishin-miyamoto.com|telecomtalk.info|op.gg|kompas.com
 duhoctrungquoc.vn###danger_adblock
 gohatori.com#%#//scriptlet('abort-current-inline-script', 'setTimeout', 'none')
 kunststoffe.de##.adBlocker
@@ -3491,6 +3491,10 @@ sport-express.ru,pikabu.ru##iframe[src^="https://autofill.yandex.ru/suggest?"]
 !
 ! SECTION: Popups - Regular rules
 !
+hochi.news###floatingToggleBtn[aria-label="ウィジェットを開く"]
+ultahost.com###popover-ai
+lectricebikes.com#$#div[aria-label="Promotional popup"] { display: none !important; }
+lectricebikes.com#$#body { overflow: auto !important; }
 patient.info##._themeProvider_iiiob_131
 zhihu.com##.CornerButtonsGroup
 portwatch-vi.xyz##.lab-intro
@@ -11757,7 +11761,6 @@ labs.google.com#@##google-hats-survey
 ||sendpush.net^
 ||qushad.com^$third-party
 ||quickalert.org^$third-party
-||ziwelatum.com^
 ||pushly.net^
 ||pushmoose.com^$third-party
 ||pushouse.com^$third-party
@@ -13032,6 +13035,7 @@ aol.com#$#.banner-active { margin-top: 0 !important; }
 ! Genegic rules
 ! SECTION: Subscriptions - Generic
 !
+##custom-tooltip[tooltip-id="preferred-source-google"]
 ##.google-news-cta
 ##a[href^="https://google.com/preferences/source?q="]
 ##a[href^="https://www.google.com/preferences/source?q="]
@@ -13192,6 +13196,14 @@ lastwordonsports.com,barcelonasecreta.com,wiwo.de,rocket-boys.co.jp,autonews.com
 !
 ! SECTION: Subscriptions - Regular rules
 !
+hochi.news##.google-follow-area
+origo.hu##kesma-google-preferred-source
+tweaktown.com##.tt-rail-daily
+tweaktown.com###tt-daily-prompt
+gmx.net##ui-google-preferred
+gbikes.pl##.newslater
+kinguin.net##[data-cy="footerNewsletterSection"]
+garderis.pl###garderis-newsletter
 teleport.jp##.su-end-wrap
 outputlag.com##aside[aria-label="Newsletter"]
 outputlag.com##aside[aria-label="From Output Lag"]
@@ -14037,7 +14049,6 @@ yorkregion.com##custom-tooltip[tooltip-id^="newsletter-desktop-"]
 pciconcursos.com.br###lateral_compartilhar
 sparhandy.de##main > div.MuiBox-root:has(> div.MuiContainer-root button[label="Mit E-Mail anmelden"])
 bz-berlin.de##section[data-block-id="B.Z. folgen"]
-niagarafallsreview.ca,thespec.com,yorkregion.com,waterloochronicle.ca##custom-tooltip[tooltip-id="preferred-source-google"]
 ssga.com#%#//scriptlet('trusted-click-element', '#ssmp-self-identifier-modal #js-ssmp-clrButtonLabel', '', '1500')
 verbraucherzentrale-hessen.de##article section[data-theme="white"]:has(.block-layout-builder a[href="/newsletter"])
 vzhh.de##footer .footer-top:has(.simplenews-subscribe-stay-informed)
@@ -14124,7 +14135,7 @@ benuveny.hu##[class*="footer__newsletter"]
 ren.tv#%#//scriptlet('set-cookie', 'ren-max-messenger', '1')
 proshop.dk##.site-footer-newsletterContainer
 news.hada.io##.referrer-subscribe-banner
-mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports63.xyz##.floating-telegram
+mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz##.floating-telegram
 discovery.com##.followus
 petersenshunting.com##.lity
 petersenshunting.com##.is-newsletter
@@ -15032,9 +15043,6 @@ trendus.com,marieclaire.com.tr##.gmnews-form
 ecoticias.com##article.post div[class^="gb-element-"]:has(> a#mobileShareFloatingButton)
 fragrantica.com#$##registration-nudge-overlay { display: none !important; }
 fragrantica.com#$#body { overflow: auto !important; }
-theverge.com#$#.zephr-zone-footer { display: none !important; }
-theverge.com#$#.zephr-overlay { display: none !important; }
-theverge.com#$#body { position: static !important; overflow: auto !important; }
 bbc.com##a[href="https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i"]
 burton.com#$#.preloaded_lightbox[aria-label="Modal Overlay Box"][i18n_csv_url^="https://docs.google.com/spreadsheets/"] ~ .fb_lightbox-overlay { display: none !important; }
 burton.com#$#.preloaded_lightbox[aria-label="Modal Overlay Box"][i18n_csv_url^="https://docs.google.com/spreadsheets/"] { display: none !important; }
@@ -15516,7 +15524,7 @@ teenvogue.com##div[class^="ContentFooterNewsletterContentWrapper-"]
 nytimes.com#$#body { overflow: auto !important; }
 nytimes.com#$#.vi-gateway-container { overflow: auto !important; position: static !important; }
 yama.minato-yamaguchi.co.jp##div[style].connection_flex > .nl_box
-nara-np.co.jp##.newsletter-box
+mmorpgbr.com.br,nara-np.co.jp##.newsletter-box
 bild.de##article:has(> a:only-child > figure > img[alt*="Newsletter"])
 onlyoffice.com##.wrap > div[class^="sc-"]:has(> div.docspace_block_wrapper)
 onlyoffice.com#%#//scriptlet('set-local-storage-item', 'modalClosed', 'true')

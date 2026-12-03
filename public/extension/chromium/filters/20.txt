@@ -1,9 +1,9 @@
-! Checksum: giNuCGtb6YS4sY2Up863mw
-! Diff-Path: ../patches/20/20-s-1796152335-3600.patch
+! Checksum: K6DCK4a01/FQLY1ttatDtA
+! Diff-Path: ../patches/20/20-s-1796274773-3600.patch
 ! Title: AdGuard Mobile App Banners filter
 ! Description: Blocks irritating banners that promote mobile apps of websites.
-! Version: 2.0.34.63
-! TimeUpdated: 2026-12-01T19:09:41+00:00
+! Version: 2.0.34.69
+! TimeUpdated: 2026-12-03T05:10:35+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -60,6 +60,9 @@ rxgo.com,alfastrah.ru,turkishairlines.com,atmos-tokyo.com,radarbox.com,ciceksepe
 !
 !
 !
+researchsquare.com##.researcher-app
+5play.org##.nx-appbn
+snopes.com#%#//scriptlet('trusted-set-cookie', 'app-announcement-banner-guest', 'app-promo-guest')
 yadanoo.com###pwa-android-hint
 modoodoc.com#%#//scriptlet('set-cookie', 'popup-banner', 'hide')
 newspicks.com##div[aria-labelledby=":r0:"][role="dialog"]:has(path[d^="M175.59 0H24.41C10.9287 0 0"])

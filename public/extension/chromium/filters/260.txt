@@ -1,9 +1,9 @@
-! Checksum: jRis0TsRvDtRXnZRrLOqxQ
-! Diff-Path: ../patches/260/260-s-1796173548-14400.patch
+! Checksum: V6/A/Tz61s9ILpdYa/8bcQ
+! Diff-Path: ../patches/260/260-s-1796273149-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.3.56
-! TimeUpdated: 2026-12-02T01:03:45+00:00
+! Version: 2.0.3.60
+! TimeUpdated: 2026-12-03T04:44:07+00:00
 ! Expires: 10 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -1975,6 +1975,7 @@ one.google.com##.aTVMOe.RLyrIe.KGSMie
 www.google.*##.HoXidc
 ! * Search page
 www.google.*##.ECfIkf
+www.google.*##.FyY3Xc.vxrFsc
 ! Remove AI hyperlinks from Google Doodle Logos
 ! AdGuard compatible
 www.google.*#%#//scriptlet('remove-attr', 'href', 'a[href*="&udm=50"]:has(#hplogo)')
@@ -2661,9 +2662,10 @@ macmdviewer.com##.ai-share
 ! Footer - AI Tool Setup
 macmdviewer.com##.footer-col li:has(> [href="/docs/integrations"])
 ! === Macys ===
+! -- https://www.macys.com/
+! Header - Ask Macy's in header (desktop & mobile)
+www.macys.com##div:has(> #ask-ai-gecx-button)
 ! -- https://www.macys.com/shop/product/easy-spirit-womens-acasia-slip-on-flats?ID=16015298
-! Ask Macy's in header
-www.macys.com##.convo-commerce-wrapper:has(> #ask-ai-gecx-button)
 ! AI question bubbles
 www.macys.com##.divider-icon:has(+.google-prompts)
 www.macys.com##.google-prompts
@@ -2673,6 +2675,13 @@ www.macys.com##.generated-summary-main-container
 ! -- https://www.macys.com/shop/featured/straight-fit-white-pants?ss=true
 ! "Ask Macy’s" search suggestions
 www.macys.com##.ai-overview-wrapper
+! === Magnific ===
+! -- https://www.magnific.com/free-photos-vectors/black-t-shirt-mockup
+! Header - Create an AI image/video
+www.magnific.com###related-tag-item-Create\ an\ AI\ image
+www.magnific.com###related-tag-item-Create\ an\ AI\ video
+! Navbar - Use Mangnific - MCP
+www.magnific.com##[data-cy="tools-promo-banner-mcp-cta"]
 ! === Mailchimp ===
 ! -- https://mailchimp.com/
 ! Ask Mailchimp Assistant
@@ -3547,8 +3556,6 @@ www.rediff.com##.navlink:has(> [data-secid="nav_aisitebuilder"])
 regex101.com##button[data-section="assistant"][aria-pressed="false"]
 ! Explanation - AI Assistant paragraph
 regex101.com##section[data-section="explanation"] p:has(button[aria-label="Open AI Assistant"])
-! Update notice for v14.5.0 with AI Assistant
-regex101.com##[aria-label="Notifications"] > [role="dialog"]:has([href="https://docs.regex101.com/application/ai-assistant/"])
 ! -- https://regex101.com/?regex=test&testString=&flags=gm&flavor=pcre2&delimiter=%2F
 ! Match Information - Ask AI
 regex101.com#$#section[data-section="match-info"] .oEhHv { font-size: 0px !important }
@@ -3607,7 +3614,6 @@ www.sciencedirect.com###reading-assistant-main-body-section
 ! "Plan your next trip" button + separator
 www.flyscoot.com##.ai-trip-section
 www.flyscoot.com##.vertical-divider:has(+ .currency-section)
-!=============
 ! === Scribd ===
 ! -- https://www.scribd.com/doc/235674068/List-of-School-With-Contact-Details?language_settings_changed=English
 ! Left sidebar - Ask AI button
@@ -3808,6 +3814,12 @@ www.startpage.com##.products-section > [href^="https://vanish.startpage.com/"]
 ! === Static.app ===
 ! Floating chat button > AI Answers
 static.app##.c-FluffyCard[href="/ai-answers"]
+! === Statistica ===
+! -- https://www.statista.com/statistics/1020957/cgi-animated-movie-production-costs-us/
+! Ask AI button
+www.statista.com##[data-gtm="statistics__ask-rai-button"]
+! Copy for AI button
+www.statista.com##[data-gtm="udv-widget__data-copy-for-ai--clicked-current_view"]
 ! === Strato Webmail ===
 ! -- https://webmail.strato.de/appsuite/
 ! "AI-Chat" button in right sidebar
@@ -3866,6 +3878,9 @@ www.supersummary.com##.e1jtsgu01:has(> [src="/ai-assistant-icon.svg"])
 ! === Suse ===
 ! Chatbot in sidebar
 ||js.qualified.com$script,domain=www.suse.com
+! === SVG Viewer ===
+! "Edit with AI" button
+svgviewer.dev##.inset-ring-orange-400\/40:has([aria-label="Edit with AI"])
 ! === Talent Yard ===
 ! Floating assistant icon
 talent.performyard.com#%#//scriptlet('json-prune-fetch-response', '*', '', '/v1/ai/')
@@ -4129,9 +4144,21 @@ education.illinois.edu##.gecko-chat-widget-app
 education.illinois.edu#$#ilw-back-to-top { --ilw-back-to-top--right: 40px !important }
 ! === University of Melbourne ===
 ! -- https://students.unimelb.edu.au/
-! Floating chatbot bubble
-! * Don't hide if user has an active conversation or user is on AI assistant page
-students.unimelb.edu.au##body:not(:has(iframe#embeddedMessagingFrame, .page-local-history [href="https://students.unimelb.edu.au/support-and-wellbeing/stop-1/ai-assistant"])) #stop1-fab
+! Floating "Stop 1" AI assistant chatbot bubble
+students.unimelb.edu.au###stop1-fab
+! Script for "Stop 1" AI assistant
+||unimelb.my.site.com/ESWAIAgent$script,domain=students.unimelb.edu.au
+! -- https://students.unimelb.edu.au/support-and-wellbeing/stop-1/categories/timetable
+! "Ask Stop 1 AI Assistant" button under "Need help with your timetable?"
+students.unimelb.edu.au##.content-block__inner > div:has(> [onclick="launchChat()"])
+! * "OR" separator line
+students.unimelb.edu.au##.content-block__inner > div:has(> [onclick="launchChat()"]) + div:has(> hr)
+! * Text recommending AI
+!   Using optional regex group to match wording on other pages
+students.unimelb.edu.au#?#.content-block__inner > p:contains(/We recommend the (Stop 1 )?AI Assistant for quick help/)
+! -- https://students.unimelb.edu.au/support-and-wellbeing/stop-1/categories/enrolment
+! "Ask Stop 1 AI Assistant" button under "Need more help?"
+students.unimelb.edu.au##.button[onclick="launchChat()"]
 ! === UPS ===
 ! -- https://www.ups.com/track (Track a package)
 ! Bottom right - "Ask UPS" chat button & chat window

@@ -1,9 +1,9 @@
-! Checksum: qQUzDkv0JbXw1POhL0a/2g
-! Diff-Path: ../patches/6/6-s-1796106005-3600.patch
+! Checksum: XQQrf11IFXK2pS0wYnw2HQ
+! Diff-Path: ../patches/6/6-s-1796253218-3600.patch
 ! Title: AdGuard German filter
 ! Description: EasyList Germany + AdGuard German filter. Filter list that specifically removes ads on websites in German language.
-! Version: 2.0.55.2
-! TimeUpdated: 2026-12-01T06:16:48+00:00
+! Version: 2.0.55.4
+! TimeUpdated: 2026-12-02T23:10:05+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -43,7 +43,6 @@
 ||cockpit.symplr.de^$third-party
 ||afl-static-cdn.newbiz-prod.stroeerws.de^$third-party
 ||embed.contentverticals.de^$third-party
-||tikibihu.com^$third-party
 ||partners2.das-onlinespiel.de^$third-party
 ||intextlinks.idg.zone^$third-party
 ||megadeliveryn.com^$third-party
@@ -53,7 +52,6 @@
 ||partner.shop.vorwerk.de^$third-party
 ||orbidder.otto.de^
 ||nur.gratis^$third-party
-||ikjnbvf.de^
 ||emmi-findet.de^
 ||widgets.tracdelight.io^$third-party
 ||trbo.com^$third-party
@@ -1690,8 +1688,6 @@ nzz.ch##div[data-source-element-widget]:has(> div[id^="adnz_native"]:only-child)
 t-online.de##aside[aria-label="Anzeige"]
 mopo.de##article:has(> a[href*="/advertorial/"])
 tarnkappe.info##div.is-multiline > div.is-one-third:has(> div.banner-post)
-i-loadzone.com##.asioppsd
-i-loadzone.com##.galaksion-ad
 der-postillon.com###HTML9
 schwaebische.de##.alternative-container
 nordbayern.de##a[href^="/schnaeppchen/"]
