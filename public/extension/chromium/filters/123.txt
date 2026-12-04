@@ -1,16 +1,16 @@
-! Checksum: 7eXn8byc3nEJ5W3KkFOkJQ
-! Diff-Path: ../patches/123/123-s-1796359042-14400.patch
+! Checksum: 72n6bvBJn0WEDQcDORm/+A
+! Diff-Path: ../patches/123/123-s-1796402280-14400.patch
 ! Title: Fanboy's Social Blocking List
 ! Description: Hides and blocks social content, social widgets, social scripts and social icons. Already included in Fanboy's Annoyances list.
-! Version: 2.1.73.33
-! TimeUpdated: 2026-12-04T04:35:10+00:00
+! Version: 2.1.73.36
+! TimeUpdated: 2026-12-04T16:35:12+00:00
 ! Expires: 10 days (update frequency)
 !
-! OriginalVersion: 202612040419
+! OriginalVersion: 202612041623
 ! Title: Fanboy's Social Blocking List
-! Last modified: 04 Dec 2026 04:19 UTC
+! Last modified: 04 Dec 2026 16:23 UTC
 ! Expires: 4 days (update frequency)
-! Commit: dd2a3b1b377d101acc95b1880c4229b2f97d60fb
+! Commit: d778ac5f0ee3034821d9fc633950b88e1c6dab48
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -12131,6 +12131,8 @@ natlawreview.com##.view-footer
 ndtv.com##.vj_copy-i
 motorsport.tv##.vjs-icons-bar
 dailymail.co.uk##.vjs-social-controls
+vectorwire.ai##.vw-footer-socials
+vectorwire.ai##.vw-shareinline
 amgreatness.com##.w-full.mb-10
 military.com,polygon.com##.w-google-addus-btn
 androidpolice.com,babygaga.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,makeuseof.com,moms.com,movieweb.com,pocket-lint.com,pocketnow.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com##.w-google-addus-btn--article-header-variants
