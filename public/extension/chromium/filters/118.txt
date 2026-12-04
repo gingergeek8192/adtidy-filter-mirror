@@ -1,16 +1,16 @@
-! Checksum: N++ECWWx83Y6Eeg1NtJSjA
-! Diff-Path: ../patches/118/118-s-1796273147-14400.patch
+! Checksum: VfY8AaAPq7opHgWVDL+G7A
+! Diff-Path: ../patches/118/118-s-1796359042-14400.patch
 ! Title: EasyPrivacy
 ! Description: Privacy protection supplement for EasyList.
-! Version: 2.1.75.93
-! TimeUpdated: 2026-12-03T04:43:11+00:00
+! Version: 2.1.75.99
+! TimeUpdated: 2026-12-04T04:35:03+00:00
 ! Expires: 10 days (update frequency)
 !
-! OriginalVersion: 202612030437
+! OriginalVersion: 202612040426
 ! Title: EasyPrivacy
-! Last modified: 03 Dec 2026 04:37 UTC
+! Last modified: 04 Dec 2026 04:26 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 1a014d8dfee4cff31b1751e0825bc3c68aa5bbd8
+! Commit: 5d0983be29bc6c1a526ecda188fa65718299a85b
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -7279,6 +7279,7 @@ omni.soundestlink.com$image
 ||clumsycar.com^
 ||clutchcourses.com^
 ||coachingalerts.com^
+||coachingprep.com^
 ||coalkitchen.com^
 ||coalmerchants.com^
 ||coastersim.com^
@@ -7383,6 +7384,7 @@ omni.soundestlink.com$image
 ||crickball.com^
 ||crimsonmeadow.com^
 ||critictruck.com^
+||crochetboxes.com^
 ||crochetdivas.com^
 ||crookedcreature.com^
 ||crossseasent.com^
@@ -7464,6 +7466,7 @@ omni.soundestlink.com$image
 ||deltadigs.com^
 ||deluxecrate.com^
 ||demorewards.com^
+||dentrib.com^
 ||dependenttrip.com^
 ||deployinput.com^
 ||derbypops.com^
@@ -7506,6 +7509,7 @@ omni.soundestlink.com$image
 ||dockerverse.com^
 ||documentstock.com^
 ||dodgebugs.com^
+||doeeyeddear.com^
 ||dogcollarfavourbluff.com^
 ||dollarbouquet.com^
 ||dollardelta.com^
@@ -18513,7 +18517,7 @@ usaa.com#%#//scriptlet('ubo-set-cookie', 'GPC', '1', '', 'reload', '1')
 bolighub.dk#%#//scriptlet('ubo-acs', 'document.getElementsByTagName', 'gtm.js')
 ! chartbeat.js redirect
 ! Admiral
-birdsandblooms.com,familyhandyman.com,rd.com,thefashionspot.com,thehealthy.com,variety.com#%#//scriptlet('ubo-abort-current-inline-script', 'setTimeout', 'succeedscene.com')
+birdsandblooms.com,familyhandyman.com,krem.com,rd.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com#%#//scriptlet('ubo-abort-current-inline-script', 'setTimeout', 'succeedscene.com')
 tweaktown.com#%#//scriptlet('ubo-acis', 'decodeURI', 'QS02')
 iphoneincanada.ca#%#//scriptlet('ubo-acs', 'document.createElement', '__apNoHold')
 247sports.com,al.com,arstechnica.com,bringmethenews.com,cattime.com,cbr.com,cheatsheet.com,collider.com,comingsoon.net,crooksandliars.com,cwtv.com,dogtime.com,esportstales.com,forums.hfboards.com,freep.com,fresnobee.com,gamerant.com,gbatemp.net,golfdigest.com,grabify.link,hancinema.net,hemmings.com,howtogeek.com,ijr.com,informazionefiscale.it,inquirer.net,insider-gaming.com,knowyourmeme.com,magesypro.pro,makeuseof.com,mlive.com,money.it,motorbiscuit.com,movieweb.com,nationalreview.com,nbcnews.com,neopets.com,nofilmschool.com,nypost.com,omg.blog,order-order.com,oregonlive.com,pcwelt.de,pennlive.com,playstationlifestyle.net,pwinsider.com,savvytime.com,screenrant.com,siliconera.com,simpleflying.com,sporcle.com,stealthoptional.com,techlicious.com,technicpack.net,thedraftnetwork.com,thefashionspot.com,thegamer.com,thelayoff.com,thenerdstash.com,theprovince.com,titantv.com,topspeed.com,twinfinite.net,videogamer.com,webmail.wiki,wnd.com,worldpopulationreview.com,wral.com,wrestlezone.com,wrestlinginc.com,xda-developers.com#%#//scriptlet('ubo-acs', 'document.createElement', 'admiral')
