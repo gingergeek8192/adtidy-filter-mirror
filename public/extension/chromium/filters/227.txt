@@ -1,9 +1,9 @@
-! Checksum: rHjo40KDxQJekpKtFFtD+g
-! Diff-Path: ../patches/227/227-s-1796402280-14400.patch
+! Checksum: bT8p3Ch6313qYREpjm1b6A
+! Diff-Path: ../patches/227/227-s-1796431793-14400.patch
 ! Title: filterslist-KO Classic filter list
 ! Description: The filterslist-KO Classic filter list for AdGuard blocks ads and disables anti-adblock scripts on Korean-language websites and apps.
-! Version: 2.0.26.40
-! TimeUpdated: 2026-12-04T16:35:33+00:00
+! Version: 2.0.26.42
+! TimeUpdated: 2026-12-05T00:47:56+00:00
 ! Expires: 10 days (update frequency)
 !
 ! Title: filterslists-KO classic (AdGuard)
