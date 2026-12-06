@@ -1,15 +1,15 @@
-! Checksum: scjKi9Tit3ZvvC6KWFFdcA
-! Diff-Path: ../patches/246/246-s-1796488668-14400.patch
+! Checksum: hPRPuXK5t2samxFbLdF1wA
+! Diff-Path: ../patches/246/246-s-1796531849-14400.patch
 ! Title: EasyList Polish
 ! Description: Additional filter list for websites in Polish.
-! Version: 2.1.98.43
-! TimeUpdated: 2026-12-05T16:35:45+00:00
+! Version: 2.1.98.46
+! TimeUpdated: 2026-12-06T04:35:41+00:00
 ! Expires: 10 days (update frequency)
 !
-! Checksum: /kkUtQcRuWNuI9F1L0UiZQ
-! OriginalVersion: 202612051622
+! Checksum: Rq9L6Sv6q+/6vZQsHUx1yQ
+! OriginalVersion: 202612060431
 ! Title: EasyList Polish
-! Last modified: 05 Dec 2026 16:22 UTC
+! Last modified: 06 Dec 2026 04:31 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -2584,7 +2584,7 @@ badaniaprenatalne.pl##a[href*="ojcostwoprenatalne.pl"]
 badaniaprenatalne.pl##a[href*="poradagenetyka.pl"]
 naszarola.pl##a[href*="procam.pl"]
 projektpraca.eu##a[href*="radiokielce.pl"]
-infoskierniewice.pl,kaliszak.pl,leczna24.pl,nedds24.pl,oprocentowanielokat.pl##a[href*="reklama"]
+infoskierniewice.pl,kaliszak.pl,leczna24.pl,nedds24.pl,oprocentowanielokat.pl,pyrzyce.info##a[href*="reklama"]
 kathyleonia88.blogspot.com##a[href*="shopmascot"]
 igrit.pl##a[href*="solan"]
 narew.info##a[href*="strusdevelopment.pl"]

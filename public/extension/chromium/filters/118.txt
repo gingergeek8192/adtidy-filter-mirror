@@ -1,16 +1,16 @@
-! Checksum: LZZGGGCU8zcymnJRuGpiPA
-! Diff-Path: ../patches/118/118-s-1796488667-14400.patch
+! Checksum: WEzb7DGYZl6i3QtbZuJedw
+! Diff-Path: ../patches/118/118-s-1796531847-14400.patch
 ! Title: EasyPrivacy
 ! Description: Privacy protection supplement for EasyList.
-! Version: 2.1.76.8
-! TimeUpdated: 2026-12-05T16:35:01+00:00
+! Version: 2.1.76.11
+! TimeUpdated: 2026-12-06T04:35:04+00:00
 ! Expires: 10 days (update frequency)
 !
-! OriginalVersion: 202612051632
+! OriginalVersion: 202612060431
 ! Title: EasyPrivacy
-! Last modified: 05 Dec 2026 16:32 UTC
+! Last modified: 06 Dec 2026 04:31 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 90bc6ff665e7f7ca2bf364a69751f76652c6be9b
+! Commit: 7a2d574c07149e5952c78c6269e060e5f9c8ea37
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -883,6 +883,7 @@
 /dynamic.ziftsolutions.com/*
 /DynamicAnalytics.js
 /dynamicyield/*
+/dynatrace.js
 /dynaTraceMonitor?
 /e.gif?
 /e?k=*&v=$image
@@ -1012,6 +1013,7 @@
 /fbpixel.js
 /fcp/v1/i
 /fdmg-tag-manager/tags.js
+/fdn/bootstrap/|$script
 /fe_logger?
 /feature/metrics$xmlhttprequest
 /federated-analytics.all.min.js
@@ -7374,6 +7376,7 @@ omni.soundestlink.com$image
 ||cosplaygalaxy.com^
 ||costumeoffers.com^
 ||costwinner.com^
+||countercommon.com^
 ||couponbright.com^
 ||couponrail.com^
 ||courageousbaby.com^
@@ -7454,6 +7457,7 @@ omni.soundestlink.com$image
 ||darngavel.com^
 ||dashingdrop.com^
 ||dataconsumed.com^
+||datagrapes.com^
 ||datapickles.com^
 ||datastoried.com^
 ||daybreaklights.com^
