@@ -1,9 +1,9 @@
-! Checksum: sXoKugHIsqhdWS635OTalQ
-! Diff-Path: ../patches/13/13-s-1796616731-3600.patch
+! Checksum: RQ5v/8FouTRZDxQVe0GwAA
+! Diff-Path: ../patches/13/13-s-1796742643-3600.patch
 ! Title: AdGuard Turkish filter
 ! Description: Filter list that specifically removes ads on websites in Turkish language.
-! Version: 2.0.70.53
-! TimeUpdated: 2026-12-07T04:10:07+00:00
+! Version: 2.0.70.58
+! TimeUpdated: 2026-12-08T15:08:22+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -6052,7 +6052,6 @@ isguc.org##td[width="200"] a[target="_blank"] img[width="200"][alt]
 ||amazonaws.com/cdn.fvbmedia.com/new_banners/
 ||amerikaliturk.com/media/banners/
 ||belge.com.tr/*uploads/*/banner-
-||biletbayisi.com/ucak-bileti
 ||bizimizmir.net/images_reklam/
 ||boluolay.com/banner.php
 ||boluolay.com/images/banner
@@ -6241,6 +6240,9 @@ lovefilmizle.net,elzemfilm.org,dizicaps.*,erotikfilmtube.com,sexfilmleriizle.com
 !
 ! Frequently changed domains: dizipalorjinal*.com
 ! Source: dizipalorjinal9.com
+||video.bsky.app/watch/*/video.m3u8$domain=streamcorecdn.com
+[$domain=/dizipalorjinal\d+\.com$/]##a[rel~="sponsored"]
+[$domain=/dizipalorjinal\d+\.com$/]#$#body { background-image: none !important; }
 [$domain=/dizipalorjinal\d+\.com$/]##body > a[class^="pageskin-"]
 [$domain=/dizipalorjinal\d+\.com$/]#$#.has-pageskin { background-image: none !important; }
 [$domain=/dizipalorjinal\d+\.com$/]##[aria-label="Reklam"]
@@ -7025,11 +7027,11 @@ justintvizle736.top,justintvizle737.top,justintvizle738.top,justintvizle739.top,
 ! aglint-enable no-invalid-modifiers
 [$domain=/selcuksports\d+\.com/]##img[id^="top-ads-"]
 ! CASE 3 - probably fake
-||video.bsky.app/watch/*/playlist.m3u8$domain=taraftarium24bjk36.com
-||blogger.googleusercontent.com/img/$domain=taraftarium24bjk36.com
-taraftarium24bjk36.com,taraftarium24tvizle.com#%#//scriptlet('trusted-replace-node-text', 'script', 'prerollEnabled', '/prerollEnabled\s*:\s*true/g', 'prerollEnabled: false')
-taraftarium24bjk36.com,taraftarium24tvizle.com###ad-pageskin
-taraftarium24bjk36.com,taraftarium24tvizle.com##.playerStrip
+||video.bsky.app/watch/*/playlist.m3u8$domain=taraftarium24bjk37.com
+||blogger.googleusercontent.com/img/$domain=taraftarium24bjk37.com
+taraftarium24bjk37.com,taraftarium24tvizle.com#%#//scriptlet('trusted-replace-node-text', 'script', 'prerollEnabled', '/prerollEnabled\s*:\s*true/g', 'prerollEnabled: false')
+taraftarium24bjk37.com,taraftarium24tvizle.com###ad-pageskin
+taraftarium24bjk37.com,taraftarium24tvizle.com##.playerStrip
 taraftarium24tvizle.com##.listAd
 24taraftarium12.xyz##.betcio-banner
 24taraftarium12.xyz##.modal-overlay

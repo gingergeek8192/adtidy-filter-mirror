@@ -1,16 +1,16 @@
-! Checksum: CP3IVnsk9oRKlVI3YueSZg
-! Diff-Path: ../patches/118/118-s-1796690930-14400.patch
+! Checksum: 6oVSEGYGPFu180bwBmoi4Q
+! Diff-Path: ../patches/118/118-s-1796747846-14400.patch
 ! Title: EasyPrivacy
 ! Description: Privacy protection supplement for EasyList.
-! Version: 2.1.76.22
-! TimeUpdated: 2026-12-08T00:46:49+00:00
+! Version: 2.1.76.26
+! TimeUpdated: 2026-12-08T16:34:40+00:00
 ! Expires: 10 days (update frequency)
 !
-! OriginalVersion: 202612080038
+! OriginalVersion: 202612081627
 ! Title: EasyPrivacy
-! Last modified: 08 Dec 2026 00:38 UTC
+! Last modified: 08 Dec 2026 16:27 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 74cf11784fdc663d599ebed059b3f7c6d2a0aac5
+! Commit: fe788d734c57f22c4830695d474dbeec3ebfc5d0
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -2257,6 +2257,7 @@
 /showcounter.php
 /showhits.php?
 /shreddit/perfMetrics
+/sig/1?domain=
 /silveregg/js/cookie_lib.js
 /simple_reach.js
 /simtracker.min.js
@@ -7013,6 +7014,7 @@ omni.soundestlink.com$image
 ||barrelcider.com^
 ||bartcons.com^
 ||baseboosters.com^
+||basicmeet.com^
 ||basketballbelieve.com^
 ||baskettexture.com^
 ||bastingart.com^
@@ -7029,6 +7031,7 @@ omni.soundestlink.com$image
 ||beddingdownbaby.com^
 ||bedsberry.com^
 ||beelinecolor.com^
+||beepmess.com^
 ||beewhispering.com^
 ||beginnerpancake.com^
 ||begoniaflora.com^
@@ -7059,6 +7062,7 @@ omni.soundestlink.com$image
 ||bigworldfashion.com^
 ||bijouxbee.com^
 ||bikeexerciser.com^
+||bikeparade.net^
 ||bikepaws.com^
 ||bikesboard.com^
 ||bilingualgeek.com^
@@ -7440,6 +7444,7 @@ omni.soundestlink.com$image
 ||curveshore.com^
 ||curvycry.com^
 ||cushiondrum.com^
+||customizejackets.com^
 ||cutecalculator.com^
 ||cutechin.com^
 ||cutsmarter.net^
@@ -8018,6 +8023,7 @@ omni.soundestlink.com$image
 ||hospitablehall.com^
 ||hospitablehat.com^
 ||hostchutney.com^
+||hotelcloset.com^
 ||housewheels.com^
 ||howdoesthislook.com^
 ||howglam.com^
@@ -8156,6 +8162,7 @@ omni.soundestlink.com$image
 ||lamplow.com^
 ||landkarts.com^
 ||landlordspy.com^
+||landsizes.com^
 ||landsuites.com^
 ||landwestern.com^
 ||largebrass.com^
@@ -13885,6 +13892,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||uct.service.usercentrics.eu^
 ||ufe.helixo.co/scripts/sdk.min.js
 ||uhit.eu/id/$third-party
+||uhoh.etke.cc^
 ||uid.mediacorp.sg^
 ||uilogging.tcdevops.com^
 ||uim.tifbs.net^
@@ -15161,6 +15169,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cs.nakanohito.jp^
 ||cv-tracker.stanby.com^
 ||delivery.satr.jp/event/
+||dm.slim01.jp^
 ||docomo.ne.jp/scripts/retargeting/retargeting.js
 ||estore.jp/beacon/
 ||ev.tpocdm.com^

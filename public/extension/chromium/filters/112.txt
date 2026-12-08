@@ -1,15 +1,15 @@
-! Checksum: AqluKkYf/eSE3h82RcOjIQ
-! Diff-Path: ../patches/112/112-s-1796690929-14400.patch
+! Checksum: Nv6FdmOqp8BxZ+yfDkLdng
+! Diff-Path: ../patches/112/112-s-1796747846-14400.patch
 ! Title: Liste AR
 ! Description: Additional filter list for websites in Arabic.
-! Version: 2.2.2.51
-! TimeUpdated: 2026-12-08T00:46:45+00:00
+! Version: 2.2.2.55
+! TimeUpdated: 2026-12-08T16:34:36+00:00
 ! Expires: 10 days (update frequency)
 !
-! Checksum: sS07AqkgHJGUeMxdZXfeDQ
-! OriginalVersion: 202612080042
+! Checksum: eYkIfCUQkXrM9Ye76szmhw
+! OriginalVersion: 202612081622
 ! Title: Liste AR
-! Last modified: 08 Dec 2026 00:42 UTC
+! Last modified: 08 Dec 2026 16:22 UTC
 ! Expires: 1 days (fréquence des mises à jour automatiques)
 ! Homepage: https://code.google.com/p/liste-ar-adblock/
 !

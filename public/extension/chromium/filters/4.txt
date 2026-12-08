@@ -1,9 +1,9 @@
-! Checksum: P2RkgTKxFQgnA03A2VFWKQ
-! Diff-Path: ../patches/4/4-s-1796649098-3600.patch
+! Checksum: Ic62CHiG2cP2kYppFqMndQ
+! Diff-Path: ../patches/4/4-s-1796724682-3600.patch
 ! Title: AdGuard Social Media filter
 ! Description: Filter for social media widgets such as 'Like' and 'Share' buttons and more.
-! Version: 2.1.36.25
-! TimeUpdated: 2026-12-07T13:09:11+00:00
+! Version: 2.1.36.30
+! TimeUpdated: 2026-12-08T10:08:38+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -647,10 +647,17 @@ cogconnected.com,echofm.online,antirez.com,comicbook.com,alexp.pl,2ality.com,sma
 !
 ! NOTE: Specific rules
 !
+nyk.com##.stories-detail-social-share
+fu-ne.co.jp##.mt-20[data-animation="fadein-up"]:has(a[href^="http://www.facebook.com/share.php?u="])
+persol-serverworks.co.jp##.postShareBox
+kyoto-jimin.jp##.news-detail-bottom > div.news-detail-bottom__left:has(> ul.news-detail-share)
+destination-nancy.com##.prefooter__bloc__share
+asoview.com###sns-share-side
+asoview.com##.article-side-sns
 google.*##div[id^="osuid_"][jsowner] > div[jscontroller] > div[class]:not([jsname]):has(> a[role="link"] svg[height="24px"] path[d^="M 0,0 14.029,76.396"][d$="30.288,1.831 L -67.63,0 Z"])
 private-banking-magazin.de##.smartIconShare
 connect.de##.footer_socialbar
-sumida-aquarium.com##div[data-sns-bg-white]
+kyoto-aquarium.com,sumida-aquarium.com##div[data-sns-bg-white]
 ansa.it##.socials-wrapper
 estrelladigital.es##.sharrre-tools > div:not(.comments)
 ecuavisa.com##div[class^="styles_socialNetworkSection__"]
@@ -4742,7 +4749,7 @@ azbyka.ru##.article-post-footer > div.social-links ~ *
 azbyka.ru###footer-navigation ~ div[class^="social-share_"]
 vpuzo.com##.recipe-share
 dnes24.sk##a[href^="//www.facebook.com/sharer/"] ~ a
-plst.com,gu-global.com,uniqlo.com##button[aria-label="シェア"]
+gn-app.com,plst.com,gu-global.com,uniqlo.com##button[aria-label="シェア"]
 mitsui-shopping-park.com##.gt_sns
 ||cdn.smule.com/assets/community/billing/share@*.png
 ||cdn.smule.com/assets/community/billing/share_hover@*.png
@@ -7373,7 +7380,7 @@ euronews.com##.c-widget-share
 talk.op.gg##.article-footer__item--share
 interfax.az##.vktechzone
 mlyn.by##.share-column
-asahi.com##.article-sns-share
+asoview.com,asahi.com##.article-sns-share
 happymail.co.jp,androidjiten.com##.article_social__title
 hoken-all.co.jp##.sidebar_content > div.single_widget
 ||teratail.com/img/icon/share_
