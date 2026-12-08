@@ -1,9 +1,9 @@
-! Checksum: Vnck24dU7sGyV7428LcFkA
-! Diff-Path: ../patches/6/6-s-1796624425-3600.patch
+! Checksum: bTlVbUYkcau04liy6SSYng
+! Diff-Path: ../patches/6/6-s-1796667120-3600.patch
 ! Title: AdGuard German filter
 ! Description: EasyList Germany + AdGuard German filter. Filter list that specifically removes ads on websites in German language.
-! Version: 2.0.55.8
-! TimeUpdated: 2026-12-07T06:17:09+00:00
+! Version: 2.0.55.13
+! TimeUpdated: 2026-12-07T18:09:39+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -362,6 +362,8 @@ schnittmuster-datenbank.de#%#//scriptlet("abort-on-property-read", "adsBlocked")
 ! NOTE: Regular rules
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249022
+||paketda.de/detect-ab.js^
 ! https://github.com/AdguardTeam/AdguardFilters/issues/246731
 mein-berlin.net#%#//scriptlet('prevent-setTimeout', 'adBlocked')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/245432
@@ -1537,6 +1539,11 @@ it-administrator.de,formel1.de,krautundrueben.de,motorsport-total.com,traktorpoo
 !
 ! NOTE: Specific rules
 !
+private-banking-magazin.de##.article-cols__ads
+private-banking-magazin.de##.generalNews > div.generalNews__column2:has(> div.newsTiles > div.advertorialHpa)
+private-banking-magazin.de##.homepagePadding > div.homepageVerticalSpacing:has(> div.uniSlider span.wrbng-paid-topnews)
+inside-digital.de##.outbrain-slot
+inside-digital.de###ins_sticky
 ||myboerse.bz/images/ddultimate.webp
 myboerse.bz##.p-body-inner > div[style="text-align:center;"]:has(> a[href] img[src*="/images/ddultimate.webp"])
 rosenheim24.de###id-Container-458253
@@ -1574,6 +1581,7 @@ mein-berlin.net##.vc-as-slot
 finanzen.net##.snapshot__ad
 winfuture.de##.wf-dealreihe
 winfuture.de##div[style="min-height:250px"]
+winfuture.de##div[style]:not([class], [id]):has(> div[style]:not([class], [id]):only-child > .adsbygoogle:first-child + script:last-child)
 mobile.de#$#.csYixG_contentBox { margin-top: 0px !important; }
 mobile.de##div[class*="advertisingSlotWrapper"]
 tarnkappe.info##.ad-connector
@@ -2419,7 +2427,7 @@ emergency-live.com##div[class*="mstyrdnog"]
 sueddeutsche.de##div[data-hydration-component-name="VoucherWidgetToken"]
 familie.de#%#//scriptlet('remove-class', 'show-teaserheld-header', 'body')
 familie.de#$#body { margin-top: 0 !important; }
-holidaycheck.de##body .adslot
+connect.de,holidaycheck.de##body .adslot
 chefkoch.de##main > div[class^="ds-"]:has(> outbrain-widget)
 ||chefkoch.de/inspiration/ads/
 chefkoch.de##.inspiration__entry--recipe-card-ad
@@ -10170,6 +10178,8 @@ focus.de##.cad_native
 1000ps.at##.cadbox
 barrierefreie-immobilie.de,heizsparer.de##.cadheight[style="min-height:600px;"]
 fairaudio.de##.candy-top
+googlewatchblog.de##.card-content > center:has(> h5 > a[href^="https://link.amazon/"])
+googlewatchblog.de##.card-content > p:has(> strong:first-child + a[href^="https://amzn.to/"])
 filmlaune.de##.card-streaming-btns
 neuwagen.de##.cardealers
 anzeigervomrottal.ch##.carousel

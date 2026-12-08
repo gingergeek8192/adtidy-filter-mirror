@@ -1,9 +1,9 @@
-! Checksum: w/glVpPxjy0c3OX3SFsC3w
-! Diff-Path: ../patches/4/4-s-1796627669-3600.patch
+! Checksum: P2RkgTKxFQgnA03A2VFWKQ
+! Diff-Path: ../patches/4/4-s-1796649098-3600.patch
 ! Title: AdGuard Social Media filter
 ! Description: Filter for social media widgets such as 'Like' and 'Share' buttons and more.
-! Version: 2.1.36.21
-! TimeUpdated: 2026-12-07T07:11:39+00:00
+! Version: 2.1.36.25
+! TimeUpdated: 2026-12-07T13:09:11+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -647,6 +647,11 @@ cogconnected.com,echofm.online,antirez.com,comicbook.com,alexp.pl,2ality.com,sma
 !
 ! NOTE: Specific rules
 !
+google.*##div[id^="osuid_"][jsowner] > div[jscontroller] > div[class]:not([jsname]):has(> a[role="link"] svg[height="24px"] path[d^="M 0,0 14.029,76.396"][d$="30.288,1.831 L -67.63,0 Z"])
+private-banking-magazin.de##.smartIconShare
+connect.de##.footer_socialbar
+sumida-aquarium.com##div[data-sns-bg-white]
+ansa.it##.socials-wrapper
 estrelladigital.es##.sharrre-tools > div:not(.comments)
 ecuavisa.com##div[class^="styles_socialNetworkSection__"]
 ldplayer.net##div > div.inline-flex:has(> button[aria-label="Share"])
@@ -4466,7 +4471,6 @@ nepszava.hu##.article--social-holder
 ubisoft.com##h2[data-innertext="Share"]
 stars.glavred.info##.navigation__share-btn
 bigumigu.com##.sharing-is-caring
-ak.sv##.sub_socialMedia
 cgmagonline.com##i[id$="-share"]
 doradvokat.com.ua###jp-relatedposts + h3
 techraptor.net,sexadultcomics.com,flb.ru,srsly.ru,support.mozilla.org,oita-press.co.jp,uteka.ru##.share-link

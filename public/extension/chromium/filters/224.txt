@@ -1,9 +1,9 @@
-! Checksum: 9PvV4poikaCF02N3Mt2UNQ
-! Diff-Path: ../patches/224/224-s-1796620341-3600.patch
+! Checksum: UYvX6I8mDmxMGDOKksJAHg
+! Diff-Path: ../patches/224/224-s-1796689160-3600.patch
 ! Title: AdGuard Chinese filter
 ! Description: EasyList China + AdGuard Chinese filter. Filter list that specifically removes ads on websites in Chinese language.
-! Version: 2.1.70.96
-! TimeUpdated: 2026-12-07T05:10:25+00:00
+! Version: 2.1.71.1
+! TimeUpdated: 2026-12-08T00:17:29+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2774,7 +2774,7 @@ discuss.com.hk##iframe[src="/fb_page_plugin.php?interface=web"]
 ||m.shushu8.com/js/tongji.js?
 jandan.net###random-ads
 juejin.im##.feedAdsense
-juejin.im##.banner-section
+gh-proxy.org,gh-proxy.com,juejin.im##.banner-section
 discuss.com.hk##div[id^="ad_"]
 discuss.com.hk##iframe[src^="yna"]
 ||470kk.com/js/indextop.js
@@ -5130,6 +5130,7 @@ newduba.cn###jq_youxi
 ||cnzz.trafficmanager.net^
 ||hash.trafficmanager.net^
 ||trafficmanager.net/o.js
+||7p03iazo3n.com^
 ||textbook98.com^
 ||1phnr4w78.com^
 ||sbjwi560s.com^
@@ -5137,6 +5138,10 @@ newduba.cn###jq_youxi
 ||eknpl8bhz.com^
 ||wzwkckcqfmpmil.com^
 ||v4hxv1tw0.com^
+||0nbwsbpng.com^
+||pn42gxzur.com^
+||apbt38tex.com^
+||99mh2epeb.com^
 ||fu9v9kac4f.com^
 ||hw8jjyemv9.com^
 ||bimbahnsgd.icu^
