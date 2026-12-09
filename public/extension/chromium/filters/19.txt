@@ -1,9 +1,9 @@
-! Checksum: rw2yK998D5WAWjd3LYBZNQ
-! Diff-Path: ../patches/19/19-s-1796739097-3600.patch
+! Checksum: o/LfLUl9TCAFDfwB4e+aVQ
+! Diff-Path: ../patches/19/19-s-1796807697-3600.patch
 ! Title: AdGuard Popups filter
 ! Description: Blocks all kinds of pop-ups that are not necessary for websites' operation according to our Filter policy.
-! Version: 2.0.89.42
-! TimeUpdated: 2026-12-08T14:08:52+00:00
+! Version: 2.0.89.47
+! TimeUpdated: 2026-12-09T09:12:09+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -597,6 +597,9 @@ armidaleexpress.com.au,bendigoadvertiser.com.au,canberratimes.com.au,centralwest
 ! The rules for content blockers only:
 ! LINK: AnnoyancesFilter/Popups/sections/antiadblock.txt#content_blockers
 !
+tariffando.it#$##tf-adblock-overlay { display: none !important; }
+tariffando.it#$#body { overflow: auto !important; }
+tariffando.it#@#.sponsored-ads
 tarnkappe.info###tk-adblock-notice
 leagueofgraphs.com#%#//scriptlet('prevent-setTimeout', 'if (blocked())')
 keeplinks.org###bn_bg[style="display: block;"]
@@ -1149,7 +1152,7 @@ workingdays.org#%#//scriptlet('set-constant', 'isadblocking', 'false')
 nartag.com##.w-help
 pisupisu.pl###bear_wrap
 torrentgalaxy.to,torrentgalaxy.mx###blockalert
-xhamster46.desi,tr.myxh.today,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##aside[data-role$="ab-message"]
+xhwebsite.com,xhamster46.desi,tr.myxh.today,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhamster18.desi,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhamster3.com,xhplanet2.com,megaxh.com,xhamster16.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.*,xhamster14.com,xhamster15.com,xhamster17.*,xhamster18.*,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,stripchat.com##aside[data-role$="ab-message"]
 olarila.com##.__b-popup1__
 olarila.com##.__b-popup1__ + div.esPopupWrapper
 baomidou.com##body > div[style^="position: absolute; top: 0px; left: 0px; width: 100%;"]
@@ -3491,6 +3494,9 @@ sport-express.ru,pikabu.ru##iframe[src^="https://autofill.yandex.ru/suggest?"]
 !
 ! SECTION: Popups - Regular rules
 !
+batterymate.com.au#$#.bm-wp--open { display: none !important; }
+batterymate.com.au#$#.bm-wp-quiet { overflow: auto !important; }
+batterymate.com.au##.agrs__badge
 sinonim.org###installPromo
 eyebuydirect.com#$#body { overflow: auto !important; }
 eyebuydirect.com#$#.first-visit-popup { display: none !important; }
@@ -13213,6 +13219,10 @@ connect.de,lastwordonsports.com,barcelonasecreta.com,wiwo.de,rocket-boys.co.jp,a
 !
 ! SECTION: Subscriptions - Regular rules
 !
+hollywoodreporter.com##.pmc-paywall > p.paragraph:has(> em > a[href^="https://subscriptions.hollywoodreporter.com/"])
+coastandfell.co.uk###gatsby-focus-wrapper > div.fixed.bottom-4:has(> div.relative > div.flex > img[src="/images/guides/autumn-winter-layering-guide.svg"])
+coastandfell.co.uk##main > section.bg-cf-green-dark:has(> div[class] form[name="newsletter"])
+news.tv-asahi.co.jp##.btn-google-preferred-sources
 nsp.ru##.social-buttons-footer
 jiji.com##a[href^="https://www.google.com/preferences/favorites?"]
 stadt-bremerhaven.de##.caschy-hinweis
@@ -13314,7 +13324,7 @@ businesstech.co.za##.mt-3 > div.pb-3:has(> div.newsletter-subscribe)
 newsweek.com##.WUV-FW_paywallDrawer
 publicmobile.ca##div[data-testid="_global_email_submission_form_builder_banner"]
 economist.com##footer ~ div dual-offer-banner
-wwd.com,variety.com##.o-google-preferred-button
+hollywoodreporter.com,wwd.com,variety.com##.o-google-preferred-button
 zeebiz.com##.googlePreferred-mid
 zeenews.com,zee24taas.com##div[class^="GoogleCTAnew-module"]
 marathijagran.com##div[class^="notification_subscribeFrame"]
@@ -13565,7 +13575,7 @@ wetter24.de##.emailRegistrationPopupWrapper
 catster.com##section[aria-labelledby="post-newsletter-title"]
 catster.com##main > section.relative:has(> div[class] form[data-form-fields*="field_newsletter_email"])
 kptv.com##.action-bar > .col-md-auto.d-flex.justify-content-start:has(.google-source-button)
-topsport.bg###preferred-source-btn
+daily.co.jp,topsport.bg###preferred-source-btn
 cityam.com##.newsletter-auto-inject
 business-standard.com##.prefsourcebtn
 business-standard.com##.smtinvNewsltr

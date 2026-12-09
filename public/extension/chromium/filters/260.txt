@@ -1,12 +1,13 @@
-! Checksum: qKhpulYs4JjM2K03B/TuAw
-! Diff-Path: ../patches/260/260-s-1796747848-14400.patch
+! Checksum: oJGpUjUWWiPLx4BJtRU+VA
+! Diff-Path: ../patches/260/260-s-1796791388-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.3.78
-! TimeUpdated: 2026-12-08T16:35:25+00:00
+! Version: 2.0.3.81
+! TimeUpdated: 2026-12-09T04:41:27+00:00
 ! Expires: 10 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
+! Description: Blocks website features which use Generative AI & content labeled as AI Generated.
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/Stevoisiak/Stevos-AI-Blocklist
 ! Author: Stevoisiak
@@ -1842,10 +1843,12 @@ docs.google.com##.extendTableControlsOverlayIconContainer:has(> .extendTableCont
 docs.google.com##.geminiFixButtonWrapper
 ! Formula suggestion box - Generate formula
 docs.google.com##.waffle-unified-formula-help-gemini-button-only
-! Sggestion box - Fix all formula errors
+! Suggestion box - Fix all formula errors
 docs.google.com##.waffleGriddySuggestionsBubbleGeminiUi
 ! Bottom bar - Canvas menu
 docs.google.com##.docs-sheet-canvas-button
+! Bottom bar - Add canvas button
+docs.google.com##.docs-sheet-add-canvas-button
 ! - Table options (Menubar > Insert > Pre-built tables)
 ! "Help me create a table" button
 docs.google.com##.building-blocks-sidekick-entrypoint-button

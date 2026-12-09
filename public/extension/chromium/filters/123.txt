@@ -1,16 +1,16 @@
-! Checksum: JR5flhei96bfsia8+aUaEg
-! Diff-Path: ../patches/123/123-s-1796747847-14400.patch
+! Checksum: nXip+moz/bYUFWFe3insYA
+! Diff-Path: ../patches/123/123-s-1796805741-14400.patch
 ! Title: Fanboy's Social Blocking List
 ! Description: Hides and blocks social content, social widgets, social scripts and social icons. Already included in Fanboy's Annoyances list.
-! Version: 2.1.73.60
-! TimeUpdated: 2026-12-08T16:34:48+00:00
+! Version: 2.1.73.64
+! TimeUpdated: 2026-12-09T08:39:40+00:00
 ! Expires: 10 days (update frequency)
 !
-! OriginalVersion: 202612081627
+! OriginalVersion: 202612090828
 ! Title: Fanboy's Social Blocking List
-! Last modified: 08 Dec 2026 16:27 UTC
+! Last modified: 09 Dec 2026 08:28 UTC
 ! Expires: 4 days (update frequency)
-! Commit: fe788d734c57f22c4830695d474dbeec3ebfc5d0
+! Commit: d27ab1aaafe03eaa08bbbb8f6f328459c4516cd2
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -11217,6 +11217,7 @@ phonearena.com,quiverquant.com##.google-news-follow
 barchart.com##.google-news-image-wrapper
 kyivpost.com##.google-news-preffer-button
 bleedingcool.com##.google-news-source
+technobezz.com##.google-news-source-section
 essentiallysports.com##.google-perference_googlePerference__h94ae
 timesofisrael.com##.google-prefer-module
 techspot.com##.google-preferred
@@ -11228,6 +11229,7 @@ cultofmac.com,mlive.com##.google-preferred-source
 decider.com,nypost.com,pagesix.com##.google-preferred-sources
 restofworld.org##.google-preferred-v1
 www.channelnewsasia.com##.google-preferred__button-wrapper
+arynews.tv##.google-share-wrapper
 azfamily.com,bolde.com,walb.com##.google-source-button
 goal.com##.google-trusted-source
 wionews.com##.googleCTAContainer
@@ -11265,6 +11267,7 @@ nova-magazine.net##.header-info-text
 israelnationalnews.com##.header-nav-addons-link
 simpleflying.com##.header-preferred-source
 archaeology.org##.header-share
+arynews.tv##.header-social
 stamen.com##.header-social-media-links
 malaymail.com##.header-social-menu
 jerseyvindicator.org##.header-social-wrap
@@ -12039,6 +12042,7 @@ toucharcade.com##.ta_followWidget
 gamingbolt.com##.tag-social-media
 celebs100.com##.tags-share-box
 notthebee.com##.take-shareables
+technobezz.com##.tb-ps-follow
 firstpost.com##.tbl-cell-wp
 thediplomat.com##.td-follow
 areavip.com.br,heritagedaily.com,jewishpress.com,techgenyz.com##.td-post-sharing
