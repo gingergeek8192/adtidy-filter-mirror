@@ -1,9 +1,9 @@
-! Checksum: 9lRy+DS6CbjUH6UMTvLOag
-! Diff-Path: ../patches/260/260-s-1796864330-14400.patch
+! Checksum: +EUjXh8Mr5fXms50oQ+uDA
+! Diff-Path: ../patches/260/260-s-1796935113-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.3.83
-! TimeUpdated: 2026-12-10T00:57:29+00:00
+! Version: 2.0.3.85
+! TimeUpdated: 2026-12-10T20:38:09+00:00
 ! Expires: 10 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -1211,11 +1211,6 @@ www.facebook.com##[role="presentation"] .x1jx94hy.x1obq294.x5a5i1n.xde0f50.x15x8
 ! -- https://www.facebook.com/groups/captainsoftech/posts/797383481555925/?seo_visit=1 (mobile)
 ! Comment summary
 www.facebook.com##.m.displayed[data-mcomponent="MContainer"]:has(> div > div > [data-mcomponent="ServerImageArea"] > [src="https://static.xx.fbcdn.net/rsrc.php/y-/r/Ib87vxW-sT9.webp"])
-! -- https://www.facebook.com/permalink.php?story_fbid=pfbid0nM3EdTKDBTXFnxftmhzgX2HRaESqcBoNXDHTFCo3oq8u716VFg2mUp9PLykieQPfl&id=61588534388215
-! Post with AI info disclaimer (disclosed by user)
-! * Won't hide posts if linked directly
-www.facebook.com#?#[role="main"] .x17zd0t2 > [role="button"]:contains(/(AI info|AI content)/):upward(.x1n2onr6.xh8yej3.x1ja2u2z):upward(3)
-! TODO: Hide posts with AI detected by FB (... context menu > AI Content)
 ! -- https://www.facebook.com/help/437430672945092/
 ! Suggestion chips for AI assistant
 www.facebook.com##[role="main"] .x9f619.x1n2onr6.x1ja2u2z.x78zum5.xdt5ytf.x2lah0s.x193iq5w:has(> .xsag5q8.xz9dl7a [data-type="hscroll-child"] [aria-label="Meta AI icon"])
@@ -1278,6 +1273,8 @@ firstpost.com###ia-search
 ! -- https://www.foodnetwork.com/recipes/alton-brown/baked-macaroni-and-cheese-recipe-1939524
 ! Review summary
 www.foodnetwork.com##.reviewsSummary
+! Floating cooking assistant button + "Get help while you cook" under directions
+www.foodnetwork.com###ai-cooking-assistant
 ! === Font Awesome ===
 ! -- https://fontawesome.com/search?q=%EE%80%A8
 ! Let your agent find icons for you
@@ -4463,10 +4460,10 @@ editor.wix.com##[data-hook="start-screen-generation-container"]
 ! === WhatsApp ===
 ! -- https://web.whatsapp.com/ (Main page - logged in)
 ! Right window - "Ask Meta AI" panel (below "download WhatsApp for Windows")
-web.whatsapp.com##section.x6egj2d.xh8yej3.x5yr21d.x2b8uid.x6s0dn4.xl56j7k.x78zum5.xdt5ytf > div.x78zum5 > button.x2b8uid.xyi3aci.xwf5gio.x1p453bz.x1suzm8a.xtnn1bt.x9v5kkp.xmw7ebm.xrdum7p.x-default-marker:has(> div > img._ao3e)
-! Left sidebar - Meta AI + Separator
-web.whatsapp.com##.x1c4vz4f.xs83m0k.xdl72j9.x1g77sc7.x78zum5.xozqiw3.x1oa3qoh.x12fk4p8.xeuugli.x2lwn1j.x1nhvcw1.xdt5ytf.x1cy8zhl.x1277o0a > .x1c4vz4f.xs83m0k.xdl72j9.x1g77sc7.x78zum5.xozqiw3.x1oa3qoh.x12fk4p8.xeuugli.x2lwn1j.x1nhvcw1.x1q0g3np.x1cy8zhl.x100vrsf.x1vqgdyp.xhslqc4.x1ekkm8c.x1143rjc.xum4auv.xj21bgg.x1277o0a.x13i9f1t.xr9ek0c.xjpr12u:has(> span.html-span > button[aria-label="Meta AI"])
-web.whatsapp.com##.x1c4vz4f.xs83m0k.xdl72j9.x1g77sc7.x78zum5.xozqiw3.x1oa3qoh.x12fk4p8.xeuugli.x2lwn1j.x1nhvcw1.xdt5ytf.x1cy8zhl.x1277o0a > hr.xh8yej3.xjm9jq1.x178xt8z.x13fuv20.xx42vgk.x18oe1m7.x1sy0etr.xstzfhl
+web.whatsapp.com##[data-testid="intro-panel-empty-state-action-tile-group"] > div.xl56j7k:has(#WDSIconWdsIcLogoMetaAiColor__b)
+! Left sidebar - Muse + separator
+web.whatsapp.com##[data-testid="navbar-primary-section"] > div > div:has([data-navbar-item][aria-label="Muse"])
+web.whatsapp.com##[data-testid="navbar-primary-section"] > div > hr:has(+ div [data-navbar-item][aria-label="Muse"])
 ! === Whizz-Tech ===
 ! -- https://whizz-tech.com/support/wifi-router-fixes/tls-issues-on-wifi/
 ! Floating AI chatbot window
@@ -4551,19 +4548,6 @@ x.com##[data-testid="cellInnerDiv"]:has([data-testid="inlinePrompt-primaryAction
 x.com##aside[aria-label="Get Grok Bot with X Premium"]
 x.com##.css-175oi2r:has(> .r-kemksi.r-1ifxtd0 > aside > [href="https://grok.com/imagine?referring_page=home_sidebar_grok_promo"])
 x.com##.css-g5y9jx.r-kemksi.r-1kqtdi0.r-1867qdf.r-1phboty.r-rs99b7.r-1ifxtd0.r-1udh08x:has(> aside [href^="https://grok.com/"])
-! -- Hiding specific tweets
-! * Also hides "is this post relevant to your search" notice
-! Posts with AI art tags
-x.com##[data-testid="cellInnerDiv"]:has([data-testid="tweet"]:not([tabindex="-1"]) [data-testid="tweetText"] :is([href^="/hashtag/aiart?"i], [href^="/hashtag/aiartwork?"i], [href^="/hashtag/aiporn?"i], [href="/i/communities/1876728323608338672/hashtag/aiart"i]))
-x.com##[data-testid="cellInnerDiv"]:has([data-testid="tweet"]:not([tabindex="-1"]) [data-testid="tweetText"] :is([href^="/hashtag/aiart?"i], [href^="/hashtag/aiartwork?"i], [href^="/hashtag/aiporn?"i], [href="/i/communities/1876728323608338672/hashtag/aiart"i])) + [data-testid="cellInnerDiv"]:has(.r-cl2sl0.r-2sztyj.r-5kkj8d.r-1bq57o9)
-! - https://x.com/yee_22_/status/2068659455445873124
-! Posts by or mentioning Grok
-x.com##[data-testid="cellInnerDiv"]:has([data-testid="tweet"]:not([tabindex="-1"]) [href="/grok"])
-x.com##[data-testid="cellInnerDiv"]:has([data-testid="tweet"]:not([tabindex="-1"]) [href="/grok"]) + [data-testid="cellInnerDiv"]:has(.r-cl2sl0.r-2sztyj.r-5kkj8d.r-1bq57o9)
-! - https://x.com/SpaceX/status/2074243929273250124
-! Tweet with AI label
-x.com##[data-testid="cellInnerDiv"]:has([data-testid="tweet"]:not([tabindex="-1"]) .r-knv0ih [d^="M12.998 1.94c.18 3.015 1.04 5.156 2.473 6.59 1.433"])
-x.com##[data-testid="cellInnerDiv"]:has([data-testid="tweet"]:not([tabindex="-1"]) .r-knv0ih [d^="M12.998 1.94c.18 3.015 1.04 5.156 2.473 6.59 1.433"]) + [data-testid="cellInnerDiv"]:has(.r-cl2sl0.r-2sztyj.r-5kkj8d.r-1bq57o9)
 ! -- https://x.com/artsyomni/status/2039107622117183957
 ! Tweet - Explain this post
 x.com##[data-testid="tweet"] button[aria-label~="Grok"]

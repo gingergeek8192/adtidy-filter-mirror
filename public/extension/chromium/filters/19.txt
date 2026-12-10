@@ -1,9 +1,9 @@
-! Checksum: +xuSjTwYZwzTbtvx3MrXvA
-! Diff-Path: ../patches/19/19-s-1796836323-3600.patch
+! Checksum: 4K9HQ8AvYV4y7/iqmgaHAw
+! Diff-Path: ../patches/19/19-s-1796926395-3600.patch
 ! Title: AdGuard Popups filter
 ! Description: Blocks all kinds of pop-ups that are not necessary for websites' operation according to our Filter policy.
-! Version: 2.0.89.51
-! TimeUpdated: 2026-12-09T17:09:44+00:00
+! Version: 2.0.89.58
+! TimeUpdated: 2026-12-10T18:11:34+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -597,6 +597,7 @@ armidaleexpress.com.au,bendigoadvertiser.com.au,canberratimes.com.au,centralwest
 ! The rules for content blockers only:
 ! LINK: AnnoyancesFilter/Popups/sections/antiadblock.txt#content_blockers
 !
+/assets/js/abb.*.js$domain=androidpolice.com|babygaga.com|backyardboss.net|carbuzz.com|cbr.com|collider.com|dualshockers.com|footballfancast.com|footballleagueworld.co.uk|gamerant.com|givemesport.com|hardcoregamer.com|hotcars.com|howtogeek.com|makeuseof.com|moms.com|movieweb.com|pocket-lint.com|pocketnow.com|screenrant.com|simpleflying.com|thegamer.com|therichest.com|thesportster.com|thethings.com|thetravel.com|topspeed.com|xda-developers.com|polygon.com
 tariffando.it#$##tf-adblock-overlay { display: none !important; }
 tariffando.it#$#body { overflow: auto !important; }
 tariffando.it#@#.sponsored-ads
@@ -3494,6 +3495,8 @@ sport-express.ru,pikabu.ru##iframe[src^="https://autofill.yandex.ru/suggest?"]
 !
 ! SECTION: Popups - Regular rules
 !
+online.wb-bank.ru##div[class^="BottomOverlay-module__root"]
+lifeshift-inc.com###ls-linepop
 digitalkassa.ru##div[id^="modal-load"]
 pikabu.ru#%#//scriptlet('set-local-storage-item', 'pkb_amws', 'true')
 batterymate.com.au#$#.bm-wp--open { display: none !important; }
@@ -13220,6 +13223,11 @@ connect.de,lastwordonsports.com,barcelonasecreta.com,wiwo.de,rocket-boys.co.jp,a
 !
 ! SECTION: Subscriptions - Regular rules
 !
+ndtv.com##a[href^="https://www.google.com/preferences/"]
+coindesk.com###research div.grid > div.self-start.rounded-lg.border-default:has(div[data-slot="input-wrapper"])
+urmc.rochester.edu###main-content > section:not([class]):has(> div[class] a[href="https://www.urmc.rochester.edu/news/subscribe"])
+ghacks.net##.pref[aria-label="Follow gHacks on Google"]
+ghacks.net##.sg-au__ac > button.bt--nl
 chip.de##.Article-NewsLetter
 hollywoodreporter.com##.pmc-paywall > p.paragraph:has(> em > a[href^="https://subscriptions.hollywoodreporter.com/"])
 coastandfell.co.uk###gatsby-focus-wrapper > div.fixed.bottom-4:has(> div.relative > div.flex > img[src="/images/guides/autumn-winter-layering-guide.svg"])
@@ -14917,6 +14925,7 @@ scientificamerican.com#%#//scriptlet('remove-class', 'scroll-lock', 'html.scroll
 noorderland.nl##.showheroes-unit
 folhadelondrina.com.br##.ultimos-posts-container
 folhadelondrina.com.br##.google-news-top
+androidpolice.com,babygaga.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,makeuseof.com,moms.com,movieweb.com,pocket-lint.com,pocketnow.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com,polygon.com##section[class$="-google-follow"]
 androidpolice.com,babygaga.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,makeuseof.com,moms.com,movieweb.com,pocket-lint.com,pocketnow.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com##.google-addus
 managingmadrid.com,bavarianfootballworks.com##form:has(> div.duet--cta--newsletter)
 techorange.com##aside > div.elementor-widget-template:has(div[data-widget_type="form.default"])
@@ -22027,7 +22036,7 @@ grottonetwork.com###signup-full
 maritime-executive.com,thedirect.com,akmistanbul.gov.tr,euyansang.com,blog.gitbutler.com,ya.zerocoder.ru,conmebol.com,n-e-n.ru,moyo.ua,azbigmedia.com##.subscribe-section
 ||joinsubtext.com^$third-party
 trendblog.euronics.de##.trendblog-subscription-card
-in.gr,broadwayworld.com,idec.org.br,bahndampf.de##.newsletter-row
+ilan.gov.tr,in.gr,broadwayworld.com,idec.org.br,bahndampf.de##.newsletter-row
 telegraf.com.ua##.c-post__social
 mir24.tv##div[style="margin-left:0; margin-right:0; text-align: center;"] > a[target="_blank"]
 ural56.ru,meta.ua,mir24.tv##.subscriptions

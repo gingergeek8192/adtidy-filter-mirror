@@ -1,15 +1,15 @@
-! Checksum: s2QGEgBjSskGDOmh3/umvQ
-! Diff-Path: ../patches/246/246-s-1796864330-14400.patch
+! Checksum: wKC+rVD4e5GOl23fBfR30Q
+! Diff-Path: ../patches/246/246-s-1796935112-14400.patch
 ! Title: EasyList Polish
 ! Description: Additional filter list for websites in Polish.
-! Version: 2.1.98.69
-! TimeUpdated: 2026-12-10T00:57:19+00:00
+! Version: 2.1.98.74
+! TimeUpdated: 2026-12-10T20:37:59+00:00
 ! Expires: 10 days (update frequency)
 !
-! Checksum: 0xzGIqYuU6pGct3cLhAB0g
-! OriginalVersion: 202612100052
+! Checksum: QXoAaj2/n8Ia3XTNBSdL2Q
+! OriginalVersion: 202612102022
 ! Title: EasyList Polish
-! Last modified: 10 Dec 2026 00:52 UTC
+! Last modified: 10 Dec 2026 20:22 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -3326,6 +3326,7 @@ skawina24.com##img[src="https://skawina24.com/wp-content/uploads/2023/08/belka_a
 skawina24.com##img[src="https://skawina24.com/wp-content/uploads/2023/08/stachyra_664x177.jpg"]
 pzl24.pl##img[src="https://static2.pzl24.pl/data/boards/avangarda-1777447120.jpg"]
 pzl24.pl##img[src="https://static2.pzl24.pl/data/boards/grosik-1760622400.jpg"]
+pzl24.pl##img[src="https://static2.pzl24.pl/data/boards/xga-unilink-1777448885.jpg"]
 konstrukcjeinzynierskie.pl##img[src="https://www.konstrukcjeinzynierskie.pl/images/banners/zwcad_2024.jpg"]
 nowytydzien.pl##img[src="https://www.nowytydzien.pl/wp-content/uploads/2025/12/07-nowy-tydzien-700x300-png.jpg"]
 2x45.info##img[src="images/pictures/Mostbet.gif"]
