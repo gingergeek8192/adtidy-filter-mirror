@@ -1,15 +1,15 @@
-! Checksum: EFl9Y9QGFNkEm1glq+tr5w
-! Diff-Path: ../patches/231/231-s-1796805742-14400.patch
+! Checksum: Ibqv8DA+PpzH4JNgrePnxg
+! Diff-Path: ../patches/231/231-s-1796864329-14400.patch
 ! Title: EasyList Spanish
 ! Description: Additional filter list for websites in Spanish.
-! Version: 2.2.2.59
-! TimeUpdated: 2026-12-09T08:40:05+00:00
+! Version: 2.2.2.63
+! TimeUpdated: 2026-12-10T00:57:09+00:00
 ! Expires: 10 days (update frequency)
 !
-! Checksum: pZGEVRtENxQ0rAUyGySFhw
-! OriginalVersion: 202612090832
+! Checksum: C+cL6fVJwMSoHFB2YoiDAQ
+! OriginalVersion: 202612100052
 ! Title: EasyList Spanish
-! Last modified: 09 Dec 2026 08:32 UTC
+! Last modified: 10 Dec 2026 00:52 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -1149,7 +1149,7 @@ abchoy.com.ar,aica.org,applesfera.com,bebesymas.com,compradiccion.com,deia.eus,d
 mundo.com##.ad-banner
 adiscusion.com##.ad-box-1
 adnsur.com.ar,americatv.com.ar,bolavip.com,buenazo.pe,dalealbo.cl,derechadiario.com.ar,e-noticies.cat,elpopular.pe,eltiempo.com,futbolcentroamerica.com,hobbyconsolas.com,juanbeisbol.com,juanfutbol.com,lapaginamillonaria.com,larepublica.pe,libero.pe,redgol.cl,somosfanaticos.fans,wapa.pe##.ad-container
-adnsur.com.ar##.ad-container-plain
+adnsur.com.ar,aviacionline.com##.ad-container-plain
 cualesmiip.com##.ad-detail-adaptable
 elmon.cat,totbarcelona.cat##.ad-gutenberg-block
 arbolabc.com##.ad-leaderboard-row
@@ -1884,7 +1884,7 @@ radiocarve.uy##img[width="970"][height="120"]
 eldiarioplus.com,elmercurioweb.com##img[width="980"]
 lagaceta.com.ec##rs-slides
 forocoches.com##section[style="min-width: 300px; height: 640px"]
-dataclave.com.ar,dobleamarilla.com.ar,eqsnotas.com,rosarioplus.com##tadevel-ad
+aviacionline.com,dataclave.com.ar,dobleamarilla.com.ar,eqsnotas.com,rosarioplus.com##tadevel-ad
 cine.com##td[style^="height:90px; width:970px;"]
 ! top-level domain wildcard
 mercadolibre.*##.bads-banner-header

@@ -1,9 +1,9 @@
-! Checksum: 5knbeK/qgWjFbVyTG3NZAA
-! Diff-Path: ../patches/4/4-s-1796807703-3600.patch
+! Checksum: 64WymEC03/eKIlmtcQDbFg
+! Diff-Path: ../patches/4/4-s-1796850657-3600.patch
 ! Title: AdGuard Social Media filter
 ! Description: Filter for social media widgets such as 'Like' and 'Share' buttons and more.
-! Version: 2.1.36.34
-! TimeUpdated: 2026-12-09T09:11:28+00:00
+! Version: 2.1.36.37
+! TimeUpdated: 2026-12-09T21:08:32+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -647,6 +647,7 @@ cogconnected.com,echofm.online,antirez.com,comicbook.com,alexp.pl,2ality.com,sma
 !
 ! NOTE: Specific rules
 !
+phoenix.de##.c-share__main
 galinos.gr##a[aria-label^="Μοιραστείτε"]
 lettuceclub.net##.content-container > div.pt-6:has(> div.w-full a[onclick^="linksbm"])
 nyk.com##.stories-detail-social-share
@@ -730,7 +731,7 @@ ncbank.co.jp##.p-single-index-sidebar-ttl:has(+ .p-single-index-sidebar-sns-list
 ncbank.co.jp##.p-single-index-sidebar-sns-list
 thermos.jp##.webmagazine-detail-share
 krcrtv.com##p:has(> a[href="https://www.instagram.com/wearepauserewind/"])
-krcrtv.com###stay-connected
+katu.com,krcrtv.com###stay-connected
 hockeyfeed.com##.mt-4 > div.rounded-lg.print\:hidden
 mprnews.org##.share-social-outer
 i24news.co.il##.i24-share
@@ -823,7 +824,6 @@ waszregion.pl##button[onclick^="shareArticle"]
 fp1-siken.com,fp2-siken.com,fp3-siken.com,ap-siken.com,db-siken.com,fe-siken.com,itpassportsiken.com,nw-siken.com,pm-siken.com,sc-siken.com,sg-siken.com,takken-siken.com##.social-btn-list_mini
 united24media.com##footer > div.c-post__props:has(> ul > li > button[data-share-button])
 biggo.com.tw#?#div[class^="InteractionButtons_actionButtons"] > button:contains(分享)
-qiita.com##nav[aria-label="Breadcrumb trail"] ~ div:has(> div > button[aria-label="Share on Facebook"])
 estadao.com.br##.button-share-icon
 inyourarea.co.uk##.hero-card .flex > .items-center > button
 inyourarea.co.uk##article + .flex .items-center > button
@@ -14823,6 +14823,8 @@ auto.ru#?#.Review__footer-col:has(> div.ReviewShare)
 !
 ! Rambler
 !
+!+ NOT_OPTIMIZED
+qiita.com##nav[aria-label="Breadcrumb trail"] ~ div:has(> div > button[aria-label="Share on Facebook"])
 !+ NOT_OPTIMIZED
 marketingturkiye.com.tr###thb_social_links_widget-4
 !+ NOT_OPTIMIZED

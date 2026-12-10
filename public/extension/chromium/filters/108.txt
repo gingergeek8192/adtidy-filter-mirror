@@ -1,14 +1,14 @@
-! Checksum: PxJNNGn9wNXMY1G7yQI8jg
-! Diff-Path: ../patches/108/108-s-1796791386-14400.patch
+! Checksum: YgsNi325dX1DCbE62DxYfw
+! Diff-Path: ../patches/108/108-s-1796864329-14400.patch
 ! Title: EasyList Hebrew
 ! Description: Additional filter list for websites in Hebrew.
-! Version: 2.0.6.80
-! TimeUpdated: 2026-12-09T04:40:36+00:00
+! Version: 2.0.6.82
+! TimeUpdated: 2026-12-10T00:56:37+00:00
 ! Expires: 10 days (update frequency)
 !
-! Checksum: KJ/Ic3LQDsEQz3NqjLn+WA
+! Checksum: aN1MbrfzPykLtEC2K3mVZQ
 ! Title: EasyList Hebrew
-! Last modified: 9 Dec 2026 02:05 UTC
+! Last modified: 9 Dec 2026 23:58 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/easylist/EasyListHebrew
 ! Licence: https://easylist.to/pages/licence.html
@@ -643,6 +643,8 @@ pitria.com#@#.header-ad
 ynet.co.il#@#.adclass
 ynet.co.il#@#.shareBtn
 !
+motsesim.co.il###cookie-overlay
+!
 !---------------------------------Mobile Ads----------------------------------!
 !
 ||admin.applicaster.com/v12//7047/Channel0_Android_Banners
@@ -899,6 +901,7 @@ bizportal.co.il##.adv-article-left-kubia
 bizportal.co.il##.bottom-banner.row
 bizportal.co.il##.google_ad_wrap
 bizportal.co.il##.promoted_article
+c14.co.il##.grid-flow-row-dense.lg\:gap-\[20px\].lg\:grid-cols-4.md\:gap-\[16px\].md\:grid-cols-3.gap-\[12px\].grid-cols-2.w-full.grid > div.w-full.relative
 calcalist.co.il###ads\.premium
 calcalist.co.il###ArticleBanner
 calcalist.co.il###carouselAdLi
@@ -1264,6 +1267,7 @@ rlive.co.il##.station-middle-ad
 rotter.name,rotter.net##.bookingaff
 rotter.net###RoterHePromo
 rotter.net##.forum-side-responsive1
+rotter.net##.rt-incontent
 rotter.net##[class^="BezeqIframe_bezeqContainer_"]
 rotter.net##[class^="HomepagePosts_commercialWrapper_"]
 rotter.net##[class^="PostsExpended_commercialWrapper_"]
@@ -1314,6 +1318,7 @@ sport5.co.il##[id*="_ucMako_rptPosts_ancLink_"]
 sport5.co.il##[id^="div-gpt-ad-"]
 sport5.co.il##[onclick*="hpClickEvent('mako');"]
 sport5.co.il##[src^="https://meitavads-"]
+sports.walla.co.il###winner-rec-iframe
 sports.walla.co.il##.type-2.common-hp-articles.sequence
 sports.walla.co.il##[src="/public/assets/sport/winner_logo.webp"]
 srugim.co.il###single-yellow-ad
@@ -1345,6 +1350,8 @@ tv10.co.il##.calcala-ad-center
 tvbee.co.il##.slider2.bottom_line_neo
 upf.co.il##.bgbanner
 uzit.co.il###firstGoogleAd
+v-1.co.il##.FeedItem_item__Jp5kz
+v-1.co.il##[class^="StaticBanner_root"]
 walla.co.il###adPlayer
 walla.co.il###adPlayerSecondary
 walla.co.il###careerSection
@@ -1458,6 +1465,7 @@ www.walla.co.il##.styles_marketing__8tyXg.styles_smallSideItem__oF1wE
 www.walla.co.il##.styles_marketing__eFi52.styles_bigTaste__pq4fQ
 www.walla.co.il##.styles_marketing__nGjck.styles_smallTaste__em59_
 www.walla.co.il##.styles_marketing__puepE.styles_smallSquareItem__e6Cdr
+www.walla.co.il##.styles_marketing__YI5yQ.styles_bigSideItem__DczEK
 www.walla.co.il##.styles_topFiveSection__zkrwC
 xnet.ynet.co.il###ads\.250x250\.top
 xnet.ynet.co.il###ads\.300x250\.1
@@ -1741,49 +1749,6 @@ jmusic.me#%#//scriptlet('ubo-nostif', 'mdpDeBlocker')
 hwzone.co.il#$?##rb-checktag { remove: true; }
 hwzone.co.il#%#//scriptlet('ubo-no-fetch-if', 'adsbygoogle')
 ! * Prog * !
-!
-! * TEST https://github.com/uBlockOrigin/uBlock-issues/issues/4250#issuecomment-7535670489  * !
-!
-@@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=13news.co.il
-!
-@@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=13tv.co.il
-!
-@@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=bizportal.co.il
-!
-@@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=c14.co.il
-!
-@@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=calcalist.co.il
-!
-@@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=channel14.web-prd.immergo.tv
-!
-@@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=hamal.co.il
-!
-@@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=i24news.tv
-!
-@@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=maariv.co.il
-!
-@@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=mako.co.il
-!
-@@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=n12.co.il
-!
-@@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=now14.co.il
-!
-@@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=one.co.il
-!
-@@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=sheee.co.il
-!
-@@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=sport5.co.il
-!
-@@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=srugim.co.il
-!
-@@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=tech12.co.il
-!
-@@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=tvbee.co.il
-!
-@@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=walla.co.il
-!
-@@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=ynet.co.il
-!
 ! * openathens.net - Globes / Haaretz / TheMarker * !
 ! * https://github.com/easylist/EasyListHebrew/issues/395 * !
 !
