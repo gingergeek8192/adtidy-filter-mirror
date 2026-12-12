@@ -1,9 +1,9 @@
-! Checksum: eoZa90iSW8Kq2H+KzM7y4w
-! Diff-Path: ../patches/9/9-s-1796976823-3600.patch
+! Checksum: 26zrpyGF2+F0gSI0dHvnXQ
+! Diff-Path: ../patches/9/9-s-1797009078-3600.patch
 ! Title: AdGuard Spanish/Portuguese filter
 ! Description: Filter list that specifically removes ads on websites in Spanish, Portuguese, and Brazilian Portuguese languages.
-! Version: 2.0.36.67
-! TimeUpdated: 2026-12-11T08:13:08+00:00
+! Version: 2.0.36.69
+! TimeUpdated: 2026-12-11T17:10:53+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -24,6 +24,7 @@
 ! https://forum.adguard.com/index.php?threads/ivoox-com-podcasts-issues.29530/
 ! ||addevweb.com^$third-party
 !
+||latgw.fun^
 ||antiadblockguard.com^
 ||adstag0102.xyz^
 ||otzads.net^
@@ -199,6 +200,8 @@
 !
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249483
+mvsistema.com#%#//scriptlet('prevent-setTimeout', '.offsetHeight === 0')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249420
 disentes.com##.swal2-container
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248463
