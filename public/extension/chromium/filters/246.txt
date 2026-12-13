@@ -1,15 +1,15 @@
-! Checksum: n3l+5dCA4DLWHH1MT10ryA
-! Diff-Path: ../patches/246/246-s-1797123789-14400.patch
+! Checksum: 2urjo7YOH8l1iEhe3Zn4dw
+! Diff-Path: ../patches/246/246-s-1797194308-14400.patch
 ! Title: EasyList Polish
 ! Description: Additional filter list for websites in Polish.
-! Version: 2.1.98.87
-! TimeUpdated: 2026-12-13T01:02:32+00:00
+! Version: 2.1.98.92
+! TimeUpdated: 2026-12-13T20:37:54+00:00
 ! Expires: 10 days (update frequency)
 !
-! Checksum: adPtMfACS/WgKsJQd0BgEA
-! OriginalVersion: 202612130051
+! Checksum: AnOdqFII4BsP3hYaBg0bnQ
+! OriginalVersion: 202612132022
 ! Title: EasyList Polish
-! Last modified: 13 Dec 2026 00:51 UTC
+! Last modified: 13 Dec 2026 20:22 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -3325,6 +3325,7 @@ skawina24.com##img[src="https://skawina24.com/wp-content/uploads/2023/08/KBS-Ska
 skawina24.com##img[src="https://skawina24.com/wp-content/uploads/2023/08/belka_agawaKW.jpg"]
 skawina24.com##img[src="https://skawina24.com/wp-content/uploads/2023/08/stachyra_664x177.jpg"]
 pzl24.pl##img[src="https://static2.pzl24.pl/data/boards/avangarda-1777447120.jpg"]
+pzl24.pl##img[src="https://static2.pzl24.pl/data/boards/glazurnik-1777447368.jpg"]
 pzl24.pl##img[src="https://static2.pzl24.pl/data/boards/gloria-1760622117.jpg"]
 pzl24.pl##img[src="https://static2.pzl24.pl/data/boards/grosik-1760622400.jpg"]
 pzl24.pl##img[src="https://static2.pzl24.pl/data/boards/xga-cechowa-1777448316.jpg"]

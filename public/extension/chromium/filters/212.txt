@@ -1,21 +1,21 @@
-! Checksum: LJK5r2+R4raFik1jxKU2rg
-! Diff-Path: ../patches/212/212-s-1797123788-14400.patch
+! Checksum: s8mu1OH6XK/5ENHO8Of0ZA
+! Diff-Path: ../patches/212/212-s-1797194307-14400.patch
 ! Title: RU AdList: Counters
 ! Description: RU AdList supplement for trackers blocking.
-! Version: 2.2.2.7
-! TimeUpdated: 2026-12-13T01:02:08+00:00
+! Version: 2.2.2.12
+! TimeUpdated: 2026-12-13T20:37:35+00:00
 ! Expires: 10 days (update frequency)
 !
-! Checksum: U1aM6CSaxrA5XNF1XVhMiA
-! OriginalVersion: 202612130051
+! Checksum: 5ps0hjrFDy0FzyrpxXstCw
+! OriginalVersion: 202612132022
 ! Title: RU AdList: Counters
-! Last modified: 13 Dec 2026 00:51 UTC
+! Last modified: 13 Dec 2026 20:22 UTC
 ! Expires: 1 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
 !
 ! *** ruadlist:cntblock.txt ***
-! Last modified: Sat, 12 Dec 2026 11:42:30 +0000
+! Last modified: Sun, 13 Dec 2026 09:11:06 +0000
 !
 ! Дополнительный список фильтров RU Adlist: Counters
 ! Лицензия CC-BY: http://creativecommons.org/licenses/by/3.0/
@@ -1458,7 +1458,7 @@ $removeparam=pclid
 $removeparam=pulse_traffic
 $removeparam=rank,domain=kufar.by
 $removeparam=redirect_ts,domain=ya.ru
-$removeparam=ref,domain=dtf.ru|sports.ru|vc.ru
+$removeparam=ref,domain=dtf.ru|russianfood.com|sports.ru|vc.ru
 $removeparam=ref2,domain=sports.ru
 $removeparam=ref_src
 $removeparam=ref_url
@@ -1468,6 +1468,7 @@ $removeparam=searchid,domain=kufar.by
 $removeparam=short_domain,domain=torbobit.net|tourbobit.com|tourbobit.net|turbobeet.net|turbobi.pw|turbobif.com|turbobit.net|turbobita.net|turbobits.cc|turbobits.net|turboobit.com
 $removeparam=source_ve_path,domain=youtube.com
 $removeparam=sub_confirmation,domain=youtube.com
+$removeparam=token,domain=russianfood.com
 $removeparam=traffic_source
 $removeparam=tt_content,domain=twitch.tv
 $removeparam=tt_medium,domain=twitch.tv
