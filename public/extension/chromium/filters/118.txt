@@ -1,16 +1,16 @@
-! Checksum: dyUcogMtL9tHcLkdtkUdMg
-! Diff-Path: ../patches/118/118-s-1797050544-14400.patch
+! Checksum: kxquSUuDvpUDtjmFCG4ZPw
+! Diff-Path: ../patches/118/118-s-1797123787-14400.patch
 ! Title: EasyPrivacy
 ! Description: Privacy protection supplement for EasyList.
-! Version: 2.1.76.47
-! TimeUpdated: 2026-12-12T04:41:11+00:00
+! Version: 2.1.76.52
+! TimeUpdated: 2026-12-13T01:01:48+00:00
 ! Expires: 10 days (update frequency)
 !
-! OriginalVersion: 202612120435
+! OriginalVersion: 202612130052
 ! Title: EasyPrivacy
-! Last modified: 12 Dec 2026 04:35 UTC
+! Last modified: 13 Dec 2026 00:52 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 2e7a2a4eb0d75f5f9f1ee70d7c19b918dc44deb8
+! Commit: 548ac183fcc69491223f8bab1260c890fc811683
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -2167,8 +2167,7 @@
 /screencount?vcid=
 /scribd_events?
 /script.outbound-links.js
-/script.outbound-links.pageview-props.js
-/script.outbound-links.pageview-props.revenue.js
+/script.outbound-links.pageview-props.
 /script.tagged-events.js
 /script/pixel.js
 /scriptAnalytics.js
@@ -7670,6 +7669,7 @@ omni.soundestlink.com$image
 ||exhibitsneeze.com^
 ||exitblocked.com^
 ||expansioneggnog.com^
+||expertfang.com^
 ||exportdialog.com^
 ||extracover.net^
 ||extractobservation.com^
@@ -7805,6 +7805,7 @@ omni.soundestlink.com$image
 ||foodczar.com^
 ||foodfunfestivals.com^
 ||footballmedal.com^
+||fopkit.com^
 ||forecasttiger.com^
 ||foretellfifth.com^
 ||forevergears.com^
@@ -8642,6 +8643,7 @@ omni.soundestlink.com$image
 ||pluxpdzouwubj.space^
 ||pocketfaucet.com^
 ||podname.com^
+||podstudioapp.com^
 ||poemprompt.com^
 ||poeticpackage.com^
 ||pointdigestion.com^
@@ -8722,6 +8724,7 @@ omni.soundestlink.com$image
 ||pulsatingmeadow.com^
 ||pumpedpancake.com^
 ||pumpedpurpose.com^
+||punabuse.com^
 ||puncherr.com^
 ||punyplant.com^
 ||puppetcorp.com^
@@ -8731,6 +8734,7 @@ omni.soundestlink.com$image
 ||pursuitwomen.com^
 ||q20jqurls0y7gk8.info^
 ||quadquality.com^
+||quantifygolf.com^
 ||quantumlagoon.com^
 ||quantumshine.com^
 ||queenjam.com^
@@ -8781,6 +8785,7 @@ omni.soundestlink.com$image
 ||reactwizard.com^
 ||readingguilt.com^
 ||readourminds.com^
+||readthisweb.com^
 ||readymoon.com^
 ||readysetcard.com^
 ||readysnails.com^
@@ -8905,6 +8910,7 @@ omni.soundestlink.com$image
 ||saffronrefuge.com^
 ||sagemosaicart.com^
 ||sagetrack.net^
+||saintlytones.com^
 ||saladbarrel.com^
 ||saladfuel.com^
 ||salmonfin.com^
@@ -12435,6 +12441,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||js.dashfi.net/dashfinet-analytics.js
 ||js.eruptr.io/epd.js
 ||js.go2sdk.com/v2/tune.js
+||js.px-cloud.net^
 ||js.verisoul.ai^
 ||jscache.com/static/page_moniker/
 ||jsdelivr.net/gh/sensitiveio/sbtracker@master/
@@ -15546,6 +15553,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||myrealty.su/counter/
 ||niknok.ru/count.asp?
 ||open.ua/stat/
+||pay.yandex.ru/web/cl/click
 ||penza-online.ru^*/userstats.pl?
 ||pinnacle.com/ru/?btag=
 ||piper.amocrm.ru^
@@ -56213,6 +56221,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||majikichi.com/js/tracking.js
 ||mangaraw.to/api/v1/view/
 ||masutabe.info/js/access.js
+||matomeantena.com^$ping
 ||mayla.jp/TRACKING/
 ||mbp-japan.com/js/pv.js
 ||measure.ameblo.jp^

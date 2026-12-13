@@ -1,15 +1,15 @@
-! Checksum: Snf6+fl8+bRggDVyjETAfA
-! Diff-Path: ../patches/122/122-s-1797037120-14400.patch
+! Checksum: TQOo2pLtD7qtocQp/nczHw
+! Diff-Path: ../patches/122/122-s-1797123787-14400.patch
 ! Title: Fanboy's Annoyances
 ! Description: Removes in-page pop-ups and other annoyances. Includes Fanboy's Social Blocking & EasyList Cookie Lists.
-! Version: 2.1.69.34
-! TimeUpdated: 2026-12-12T00:57:36+00:00
+! Version: 2.1.69.36
+! TimeUpdated: 2026-12-13T01:01:57+00:00
 ! Expires: 10 days (update frequency)
 !
-! Checksum: IUjVk4ASPRbjcHm31n3HdA
-! OriginalVersion: 202612120035
+! Checksum: A+EsxZ8c4Dlls7cui//krA
+! OriginalVersion: 202612122235
 ! Title: Fanboy's Annoyance List
-! Last modified: 2026-12-12 00:35 UTC
+! Last modified: 2026-12-12 22:35 UTC
 ! Expires: 9 days (update frequency)
 ! Homepage: https://easylist.to/
 ! License: http://creativecommons.org/licenses/by/3.0/
@@ -38791,6 +38791,8 @@ mrbeastjobs.com,swapped.com,umbc.edu##[aria-label="Cookie preferences"]
 kalkulatory.marciniwuc.com##[aria-label="Cookies i prywatność"]
 docs.nats.io,ideal.house##[aria-label="Cookies"]
 khanacademy.org##[aria-label="Notification Banner"]
+brisbanetimes.com.au,smh.com.au,theage.com.au,watoday.com.au##[aria-label="Privacy policy update notice"]
+afr.com,nine.com.au##[aria-label="Privacy policy update"]
 goldenglobes.com,popsugar.com,punchdrink.com,thedodo.com,thrillist.com##[aria-label="Terms of Use/Your Privacy Rights"]
 stocktwits.com##[aria-label="We Care About Your Privacy"]
 itesco.sk,tesco.*##[aria-label="consent-banner"]
@@ -49718,6 +49720,7 @@ culture.ru##.styles_CookieNotify__p_Rn1
 coffeemania.ru##.styles__NotificationContainer-sc-1ivwl44-0
 auchan.ru##.styles_acceptCookieAlert__7Tijv
 lada.ru##.styles_container__1obM5
+56orb.ru,atas.info,bel.ru,gorod55.ru,inkazan.ru,karelinform.ru,kubanpress.ru,kursdela.biz,mkset.ru,muksun.fm,nashgorod.ru,newizv.ru,newkhakasiya.online,newsnn.ru,newstracker.ru,novostivolgograda.ru,prmira.ru,properm.ru,rosbalt.ru,rostovgazeta.ru,tagilcity.ru,transsibinfo.com,udm-info.ru,vostokmedia.com,zr.media##.styles_container__uVZ0U
 cloud.ru##.styles_cookiePolicy__VPjHs
 1c.ru##.styles_root__Jht0k
 cloud.ru##.styles_root__NF3YF
