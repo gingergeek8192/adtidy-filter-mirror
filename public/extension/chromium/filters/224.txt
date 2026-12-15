@@ -1,9 +1,9 @@
-! Checksum: iIuG30dOAh1M3ZX99YfZNA
-! Diff-Path: ../patches/224/224-s-1797239758-3600.patch
+! Checksum: VS8UN/pbRC/7HIt6oW8Htw
+! Diff-Path: ../patches/224/224-s-1797333056-3600.patch
 ! Title: AdGuard Chinese filter
 ! Description: EasyList China + AdGuard Chinese filter. Filter list that specifically removes ads on websites in Chinese language.
-! Version: 2.1.71.34
-! TimeUpdated: 2026-12-14T09:14:18+00:00
+! Version: 2.1.71.40
+! TimeUpdated: 2026-12-15T11:09:50+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -19,6 +19,8 @@
 ! Bad: /banner.jpg (should be in general_url.txt)
 ! Bad: ||adssubdomain.legitwebsite.com^ (should be in adservers_firstparty.txt)
 !
+||hkai.io^
+||iggdf88.com^
 ||ry6wy3dr62usd0fnicfk.com^
 ||hxgnwrwslhzgrmjsfvdevrjpn.com^
 ||artjnley.com^
@@ -1119,6 +1121,7 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > .r
 !
 ! NOTE: Specific rules
 !
+||hen0.com/js/commontj01.js
 china.co,xchina01.com##div[id^="core-zone-"]
 xchina01.com##body > div[class$="-root"]
 xchina01.com##body > div[class^="z-"]
@@ -5139,10 +5142,18 @@ newduba.cn###jq_youxi
 ||cnzz.trafficmanager.net^
 ||hash.trafficmanager.net^
 ||trafficmanager.net/o.js
+||xlppzplwridpru.com^
+||l7n5uc7at.com^
+||prescription64.com^
+||fyaxqe5gn.com^
+||w2byxi37n.com^
 ||dzpk40da28.com^
 ||40c0tbqi5f.com^
 ||06t61ogyqt.com^
 ||nduvmxrh.com^
+||6aerim5udv.com^
+||d7hjyj6s02.com^
+||6mfdtibxf1.com^
 ||xxrcueex1.com^
 ||e5er9tfyh.com^
 ||represent27.com^
@@ -10168,7 +10179,7 @@ $popup,third-party,domain=76fengyun.com|avsdown.com|downdv.com|downdvs.com|downh
 ||wy213.com^$popup,third-party
 ||xiyouence.com^$popup,third-party
 ||yy18.info^*thanks$popup
-$script,third-party,domain=52movieba.com|audio699.com|duboku.info|kan-tv.com|m.supfree.net|mvffm.net|xiaoheimi.cc|xiaoyakankan.com|xunleisou.forum|xunleisou.info|xunleisou.life
+$script,third-party,domain=52movieba.com|audio699.com|duboku.info|kan-tv.com|m.supfree.net|mvffm.net|xiaoheimi.cc|xiaoyakankan.com|xunleisou.pics
 $script,third-party,websocket,domain=52codes.net
 $script,xmlhttprequest,third-party,domain=freeokk.pro
 $third-party,websocket,xmlhttprequest,domain=qiyoudy2.com|qiyoudy4.com

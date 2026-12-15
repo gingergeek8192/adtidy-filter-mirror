@@ -1,9 +1,9 @@
-! Checksum: gx1l8AUNynxtQkLX9HWlIA
-! Diff-Path: ../patches/4/4-s-1797229345-3600.patch
+! Checksum: 4ifgP9Qq7RrwAZDucsp1ig
+! Diff-Path: ../patches/4/4-s-1797340370-3600.patch
 ! Title: AdGuard Social Media filter
 ! Description: Filter for social media widgets such as 'Like' and 'Share' buttons and more.
-! Version: 2.1.36.49
-! TimeUpdated: 2026-12-14T06:21:41+00:00
+! Version: 2.1.36.55
+! TimeUpdated: 2026-12-15T13:12:09+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -647,6 +647,11 @@ cogconnected.com,echofm.online,antirez.com,comicbook.com,alexp.pl,2ality.com,sma
 !
 ! NOTE: Specific rules
 !
+fujitv.co.jp#$#.sns_btn_area > a[class$="_btn"] { visibility: hidden !important; height: 0 !important; }
+comments.ua##.article-footer-meta__share
+zn.ua##.zn\:site-social-box
+automaton-media.com##div[data-type="accordion-component"]:has(.a2a_button_share)
+haaretz.com##.no-print > a#btn-facebook-article
 corp.timee.co.jp##.info__head__sns
 zeenewsmalayalam.com##.act-share-wrap
 wionews.com##div[class*="socialBlock"]
@@ -5178,7 +5183,7 @@ thewrap.com###share-icons-wrapper
 diapazon.kz##.publication__footer
 m.apkpure.*##.banner_share
 news.mit.edu##.news-article--share
-jiei.com,linforme.com,uber.com###article-share
+iclnoticias.com.br,jiei.com,linforme.com,uber.com###article-share
 mensxp.com###share-result
 geely.com##.c-news-detail__tool__share
 inews.co.uk##.inews__post-share
@@ -8938,7 +8943,7 @@ acm.org##.rlist > li[title="Share"]
 lifehacker.ru##div[class*="footer__share"]
 lifehacker.ru##.article-card-actions__share
 538.nl##div[data-testid="socialShare"]
-gadgetsnow.com,timesofindia.indiatimes.com##div[data-socialshare]
+gadgetsnow.com##div[data-socialshare]
 timesofindia.indiatimes.com##.ga-headlines + div[style^="top:"]
 indulgexpress.com##.facebook_timeline
 jn.pt##div[class^="mrec-"]
@@ -12020,7 +12025,7 @@ intouch.wunderweib.de##header.sticky > .brand + .metaNavi
 forum.miuiturkiye.net##.sidebar > .WidgetFramework_WidgetRenderer_ShareThisPage
 incrussia.ru##.incshare
 defacto.com.tr##.dfShare
-uscoutfor.com,mgviagrtoomuch.com,melidonium.com,mahsunsports51.xyz,filmyfocus.com,maketecheasier.com,thehealthsite.com,india.com,nnchaber.com,cricxtasy.com,sonichits.com,broadwayworld.com,m.brigitte.de,mahsunsports81.xyz,mahsunsports82.xyz,mahsunsports80.xyz,mahsunsports52.xyz,mahsunsports53.xyz,mahsunsports54.xyz,mahsunsports55.xyz,mahsunsports56.xyz,mahsunsports57.xyz,mahsunsports58.xyz,mahsunsports59.xyz,mahsunsports60.xyz,mahsunsports61.xyz,mahsunsports62.xyz,mahsunsports63.xyz,mahsunsports64.xyz##.social-icon
+uscoutfor.com,mgviagrtoomuch.com,melidonium.com,mahsunsports51.xyz,filmyfocus.com,maketecheasier.com,thehealthsite.com,india.com,nnchaber.com,cricxtasy.com,sonichits.com,broadwayworld.com,m.brigitte.de,mahsunsports81.xyz,mahsunsports82.xyz,mahsunsports80.xyz,mahsunsports52.xyz,mahsunsports53.xyz,mahsunsports54.xyz,mahsunsports55.xyz,mahsunsports56.xyz,mahsunsports57.xyz,mahsunsports58.xyz,mahsunsports59.xyz,mahsunsports60.xyz,mahsunsports61.xyz,mahsunsports62.xyz,mahsunsports63.xyz,mahsunsports64.xyz,mahsunsports65.xyz##.social-icon
 schweizer-illustrierte.ch##.floating_social
 pz-news.de###sebox_213_0
 blick.ch,blickamabend.ch##div[onclick^="shareWith"]
@@ -16246,8 +16251,8 @@ news.feedspot.com#$#.modal-backdrop { display: none !important; }
 strmfree.st,streamfree.top###mirror-modal-overlay
 7reels.cc#%#//scriptlet('trusted-click-element', '.inset-0.fixed > button > span.sr-only')
 ernax.pro##body > #root ~ div.fixed.inset-0
-mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz##.floating-x
-mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz##.floating-telegram
+mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz,mahsunsports65.xyz##.floating-x
+mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz,mahsunsports65.xyz##.floating-telegram
 chillflix.lol#%#//scriptlet('trusted-click-element', 'button', 'containsText:Not now')
 gdebenz.ru,gdebenz.org###share-ask
 farmaciasdesimilares.com##div[class*="wrapper_whatsapp"]
@@ -16760,6 +16765,9 @@ bomb01.com#$#.modal-open { overflow: visible!important; }
 ! Bad:  @@||example.org^$stealth (should be in AdGuard Base - allowlist_stealth.txt)
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249535
+fujitv.co.jp#@#a[href*="http://twitter.com/share"]
+fujitv.co.jp#@#a[href*="//www.facebook.com/share.php"]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/247311
 audacy.com#@#.share-facebook
 audacy.com#@#.share-twitter

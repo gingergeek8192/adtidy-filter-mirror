@@ -1,16 +1,16 @@
-! Checksum: XK9Xm7KKW1bDJ87tWYHscw
-! Diff-Path: ../patches/123/123-s-1797237844-14400.patch
+! Checksum: NclcofFn+CU3TRYpOowhEQ
+! Diff-Path: ../patches/123/123-s-1797338785-14400.patch
 ! Title: Fanboy's Social Blocking List
 ! Description: Hides and blocks social content, social widgets, social scripts and social icons. Already included in Fanboy's Annoyances list.
-! Version: 2.1.73.94
-! TimeUpdated: 2026-12-14T08:43:01+00:00
+! Version: 2.1.74.1
+! TimeUpdated: 2026-12-15T12:45:22+00:00
 ! Expires: 10 days (update frequency)
 !
-! OriginalVersion: 202612140839
+! OriginalVersion: 202612151233
 ! Title: Fanboy's Social Blocking List
-! Last modified: 14 Dec 2026 08:39 UTC
+! Last modified: 15 Dec 2026 12:33 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 375d9b745aab13f6a174b66c68aa28e01f1149d8
+! Commit: 5a18fd71e1266c14c696193f9fddefaee87a7836
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -296,7 +296,6 @@
 /shareit.js
 /shareon.iife.js
 /shareon.min.css
-/sharer.js
 /sharethis-buttons.js
 /sharethis.js
 /shareThisIcons.png
@@ -14144,7 +14143,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@||iconspedia.com/icon/$image,~third-party
 @@||inscience.news/svc/getscript.aspx$script,~third-party
 @@||instagram.com/p/$subdocument,third-party
-@@||jsdelivr.net/npm/sharer.js
 @@||kinogoo.cc/engine/classes/min/index.php$~third-party,xmlhttprequest
 @@||livesicilia.it/wp-content/plugins/digistream/digiplayer/js/videojs-share.min.js?$script,~third-party
 @@||login.kataweb.it^*/sprite-social.png
