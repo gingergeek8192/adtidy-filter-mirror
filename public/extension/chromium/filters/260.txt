@@ -1,9 +1,9 @@
-! Checksum: URVZXkqTE7pgLNFuoMQmew
-! Diff-Path: ../patches/260/260-s-1797309849-14400.patch
+! Checksum: cMsSzsNWNSGaNpDUlrvqyA
+! Diff-Path: ../patches/260/260-s-1797382172-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.3.95
-! TimeUpdated: 2026-12-15T04:43:49+00:00
+! Version: 2.0.3.98
+! TimeUpdated: 2026-12-16T00:49:13+00:00
 ! Expires: 10 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -895,6 +895,7 @@ design.dev##.sponsor-banner--coderabbit
 ! Block images that have "Created using AI tools" disclaimer
 ! * Filter has a slight delay before it takes affect
 ! * Requires Javascript to be enabled
+! * Needed for iOS Adguard, see https://github.com/AdguardTeam/AdguardForiOS/issues/2583
 www.deviantart.com#%#//scriptlet('ubo-json-prune', '@@entities.deviation.{-}.isAiGenerated.[=].true', 'currentPageData')
 www.deviantart.com#%#//scriptlet('ubo-json-prune', '$..deviations[?@.isAiGenerated==true]')
 ! -- https://www.deviantart.com/ (Homepage)
@@ -1420,7 +1421,7 @@ helpcenter.channable.com##header > .float-right:has(button[aria-label="Ask"])
 ||api.individual.githubcopilot.com/$xmlhttprequest,domain=github.com
 ! -- https://github.com/ (Any logged-in GitHub page)
 ! Header - "Chat with Copilot" icon next to search bar
-github.com##[data-testid="top-bar-actions"] > .hide-md:has([data-component="ActionMenu.Button"][class*=" CopilotMenu__"])
+github.com##[data-testid="top-bar-actions"] > [class^="NarrowLeadingSpace__"]:has(#copilot-chat-header-button)
 ! Header - Search bar - Copilot autocomplete suggestion
 github.com##[data-component="ActionList.Group"]:has([data-testid="quick-search-suggestion"][href="/copilot"])
 github.com##[data-component="ActionList.Divider"]:has(+ [data-component="ActionList.Group"] [data-testid="quick-search-suggestion"][href="/copilot"])
@@ -1798,10 +1799,6 @@ console.cloud.google.com##.pcc-zero-state-products > .ng-star-inserted:has(searc
 ! === Google Developer Documentation ===
 ! Remove AI sparkle from search icon
 developer.chrome.com,developers.google.com,docs.cloud.google.com,knowledge.workspace.google.com,web.dev#$#.devsite-search-ai-image path { d: path("M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z") !important }
-! -- https://developer.chrome.com/docs/devtools
-! Navbar categories
-developer.chrome.com##tab:has(> [track-name="ai assistance"])
-developer.chrome.com##tab:has(> [track-name="for agents"])
 ! -- https://developers.google.com/analytics/devguides/reporting/data/v1/quickstart
 ! Left sidebar > "Chat" (IE: Ask About this Page)
 developers.google.com##.devsite-concierge-ai-panel--menu-item
@@ -2044,7 +2041,7 @@ www.google.*##.ECfIkf
 www.google.*##.FyY3Xc.vxrFsc
 ! Remove AI hyperlinks from Google Doodle Logos
 ! https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/61
-! AdGuard compatible
+! AdGuard compatible. See https://github.com/AdguardTeam/AdguardForiOS/issues/2597 and https://github.com/AdguardTeam/FiltersRegistry/issues/1310
 www.google.*#%#//scriptlet('remove-attr', 'href', 'a[href*="&udm=50"]:has(#hplogo)')
 www.google.*#%#//scriptlet('remove-attr', 'href', '#hplogoo a[href*="&udm=50"]')
 www.google.*#%#//scriptlet('remove-attr', 'href', '#mlogo[href*="&udm=50"]')
@@ -2776,6 +2773,10 @@ www.magnific.com##[data-cy="tools-promo-banner-mcp-cta"]
 ! -- https://mailchimp.com/
 ! Ask Mailchimp Assistant
 mailchimp.com##.genAIAssistChatbotModule
+! === Mangools ===
+! -- https://mangools.com/blog/search-engines/
+! Summarize article
+mangools.com##.summary_wrapper
 ! === Manticore Search ===
 ! -- https://manticoresearch.com/
 ! Search - Ask
@@ -3006,6 +3007,7 @@ sharepoint.com#?#[data-automation-id="designIdeas"]:upward(1)
 ! -- https://support.microsoft.com/en-us
 ! "Try Copilot Chat" button in header
 ! * Button starts as "Buy Microsoft 365", but may change into Copilot button during page load.
+! * Adguard compatible. See https://github.com/AdguardTeam/AdguardForiOS/issues/2583
 support.microsoft.com#%#//scriptlet('ubo-json-prune', '$.ad[?@.overrideContentSelector=="#c-uhf-nav-cta"][?@.campaignId=="cmmd71pygu7"]')
 ! * Backup cosmetic filter
 support.microsoft.com###buyInstallButton[href^="https://m365.cloud.microsoft/chat"]
@@ -3598,6 +3600,7 @@ docs.redhat.com##.ask-red-hat-button-container
 ! -- https://www.reddit.com/
 ! Search bar - Revert to pre-ai version
 ! * Source: https://www.reddit.com/r/uBlockOrigin/comments/1vrytc2/comment/p4hb8ed/
+! Adguard compatible. See https://github.com/AdguardTeam/AdguardForiOS/issues/2597 and https://github.com/AdguardTeam/FiltersRegistry/issues/1310
 www.reddit.com#%#//scriptlet('remove-attr', 'expanded-composer-enabled', 'reddit-search-large[expanded-composer-enabled]')
 www.reddit.com#%#//scriptlet('remove-attr', 'expanded-composer-enabled', 'reddit-search-small[expanded-composer-enabled]')
 ! * Backup ask button for AdGuard without trusted filters
@@ -3638,6 +3641,7 @@ www.reddit.com#?#[data-testid="post-recovery-suggested-communities"] a:matches-a
 ! * Based on https://www.reddit.com/r/uBlockOrigin/comments/1vt6sgy/comment/p4rdpz2/
 www.reddit.com#$#[slot="comment"] p > a.border-dotted { border: none !important; color: inherit !important; cursor: auto !important; padding: 0 !important }
 www.reddit.com##[slot="comment"] p > a.border-dotted > span:has(> [icon-name="search-sparkle"])
+! Adguard compatible. See https://github.com/AdguardTeam/AdguardForiOS/issues/2597 and https://github.com/AdguardTeam/FiltersRegistry/issues/1310
 www.reddit.com#%#//scriptlet('remove-attr', 'href', '[slot="comment"] p > a.border-dotted')
 ! * backup for AdGuard w/o trusted filters and Adblock Plus
 www.reddit.com#$#[slot="comment"] p > a.border-dotted[href^="/answers/"] { pointer-events: none !important }
@@ -3645,6 +3649,7 @@ www.reddit.com#$#[slot="comment"] p > a.border-dotted[href^="/answers/"] { point
 ! Search-liked keywords in comments (new version, logged out)
 www.reddit.com#$#[view-events="post_detail/view/highlight"] a { border: none !important; color: inherit !important; cursor: auto !important; padding: 0 !important }
 www.reddit.com##[view-events="post_detail/view/highlight"] span:has(> [icon-name="search"])
+! Adguard compatible. See https://github.com/AdguardTeam/AdguardForiOS/issues/2597 and https://github.com/AdguardTeam/FiltersRegistry/issues/1310
 www.reddit.com#%#//scriptlet('remove-attr', 'href', '[view-events="post_detail/view/highlight"] a')
 ! Backup for AdGuard w/o trusted filters and Adblock Plus
 www.reddit.com#$#[view-events="post_detail/view/highlight"] a[href] { pointer-events: none !important }
@@ -4301,14 +4306,14 @@ usnews.com##.MuiBox-root:has(> [aria-label="Ask U.S. News AI"])
 ! Sites found via https://www.valnetinc.com/en/our-brands
 ! -- https://www.howtogeek.com/repurposed-old-router-saved-20-dollars/
 ! AI summary button in left sidebar
-androidpolice.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,fextralife.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,makeuseof.com,movieweb.com,pocket-lint.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com##.sensa-features
+androidpolice.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,fextralife.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,makeuseof.com,movieweb.com,pocket-lint.com,polygon.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com##.sensa-features
 ! AI summary button in header on small page sizes
 androidpolice.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,fextralife.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,makeuseof.com,movieweb.com,pocket-lint.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com##.action-bar-ai-feature
 ! === Vanta ===
 ! -- https://app.vanta.com/c/vantasandbox/
-! Vanta agent in header
-app.vanta.com##[data-testid="global-vanta-ai-button"]
-! Vanta agent in sidebar
+! Sitcky header - Vanta agent (Search bar & ask button)
+app.vanta.com##.va\:flex-row:has(> [data-testid="global-vanta-ai-button"])
+! Left sidebar - Vanta agent
 app.vanta.com###vanta-agent
 ! === Veed ===
 ! -- https://www.veed.io/convert/video-converter
@@ -4608,6 +4613,7 @@ www.yahoo.com##[data-uh-scout-ga4-opener]
 ! * Smaller window size
 www.yahoo.com##div.shrink-0:has(> div > div > [data-uh-scout-ga4-opener])
 ! Search bar - AI search suggestion
+! * Needed for iOS Adguard, see https://github.com/AdguardTeam/AdguardForiOS/issues/2583
 www.yahoo.com#%#//scriptlet('json-prune-fetch-response', '$.r[?@.m==89]')
 ! Floating chatbot in bottom-left corner
 www.yahoo.com##.ymp-uh-scout-widget-root
@@ -4617,25 +4623,36 @@ www.yahoo.com##.group:has([data-uh-scout-trigger="conbar"])
 ! Key takeaways
 www.yahoo.com##.relative.flex.flex-col.gap-1\.5.rounded-xl.bg-secondary.p-3.leading-5.mb-8:has(> [data-ylk*="ai-summary;"])
 ! -- https://search.yahoo.com/
-! Yahoo Scout popup promo
-search.yahoo.com##.scoutPromoPopup
-! "Try the new Yahoo Scout" below search bar
-search.yahoo.com##.scoutPromo
+! Search bar - Autocomplete suggestions for Scout
+search.yahoo.com#%#//scriptlet('ubo-json-edit-fetch-response', '$.r[?@.fd.pt=="1"]', 'propsToMatch', '/sugg/gossip/gossip-us-fastbreak')
+! Scout switcher below search
+search.yahoo.com##.sb-mode-below:has(> #sbModeToggle[aria-checked="false"])
+! "Try Scout" popover
+search.yahoo.com##.ask-ai-tip
+! Floating scout icon
+search.yahoo.com###scout-widget
 ! -- https://search.yahoo.com/search?p=Test
-! Scout button in search bar + separator
-search.yahoo.com##.pr-\[11\.5px\]:has(+ .sb-scout-wrap)
-search.yahoo.com##.sb-scout-wrap
-! "Yahoo Scout" in navbar
+! Search bar - Scout mode switcher
+search.yahoo.com##[role="switch"][aria-label="Ask Scout"][aria-checked="false"]
+! Navbar - Ask Scout
 search.yahoo.com##.scoutNav
-! "Yahoo Scout" in navbar (mobile)
-search.yahoo.com##.scout-tab
-! More > Shopping
-search.yahoo.com##.searchLeftTop li:has(> [href^="https://shopping.yahoo.com/search"])
-! "Explore AI results" in sidebar
-search.yahoo.com##.searchRightBottom:has(.AlsoTry_E):has([href^="https://scout.yahoo.com/chat"])
+! Side panel (infobox) - More on Yahoo Scout
+search.yahoo.com##.cardReg.searchRightTop .catKG a[href^="https://search.yahoo.com/scout/chat"]
+! Side panel - Explore AI results
+search.yahoo.com##.AlsoTry_E:has([href^="https://search.yahoo.com/scout/chat"])
+! Results - People also ask Yahoo Scout
+search.yahoo.com##.genaipaa
+! Results - Explore AI results
+search.yahoo.com##.AlsoTry:has([href^="https://search.yahoo.com/scout/chat"])
+! -- https://search.yahoo.com/search?p=What+is+a+blizzard
+! AI Summary
+search.yahoo.com##.genAiSum
 ! -- https://search.yahoo.com/search?p=Women%27s+College+World+Series
-! "Trending now" AI headline
-search.yahoo.com##.summary-container:has(> .ai-summary)
+! AI Takeaways
+! * Also blocked with network filter, but this catches the loading placeholder as well
+search.yahoo.com##.news-ai-overview-host
+! AI Takeaways + requests for AI summaries without a pre-calculated response
+||search.yahoo.com/ajaxAI^$domain=search.yahoo.com
 ! -- https://shopping.yahoo.com/
 ! Search bar (redirects to Scout AI)
 shopping.yahoo.com##form[role="search"]

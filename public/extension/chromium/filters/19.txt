@@ -1,9 +1,9 @@
-! Checksum: LHNYmIVpRafZyTf0XfggMA
-! Diff-Path: ../patches/19/19-s-1797340364-3600.patch
+! Checksum: kVXWj2ToDeQfyVGOqAbaDw
+! Diff-Path: ../patches/19/19-s-1797405021-3600.patch
 ! Title: AdGuard Popups filter
 ! Description: Blocks all kinds of pop-ups that are not necessary for websites' operation according to our Filter policy.
-! Version: 2.0.89.87
-! TimeUpdated: 2026-12-15T13:11:15+00:00
+! Version: 2.0.89.93
+! TimeUpdated: 2026-12-16T07:09:11+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -3220,7 +3220,7 @@ polzadom.ru#%#//scriptlet("abort-current-inline-script", "document.getElementByI
 ! #@#.full_AD
 echo-online.de,ka-news.de,insideevs.de,de.motor1.com,news.de,mainpost.de,aufderbuehne.de,trainingsworld.com,zaubertopf.de,maclife.de,kuechengoetter.de,survivethis.news,prad.de,infranken.de,nachrichten.at,moviejones.de,np-coburg.de,frankenpost.de,insuedthueringen.de,augsburger-allgemeine.de,4fansites.de,general-anzeiger-bonn.de,kurier.de,knuddels.de,fumsmagazin.de,reisefrage.net,motorradfrage.net,autofrage.net,sportlerfrage.net,gesundheitsfrage.net,finanzfrage.net,wer-weiss-was.de,spielfilm.de,jappy.com,serienjunkies.de,woxikon.de,wize.life,computerfrage.net,gutefrage.net,teckbote.de,ligainsider.de,woxikon.de,rp-online.de,frag-mutti.de,ksta.de,sol.de,noz.de,mopo.de,express.de,berliner-kurier.de,berliner-zeitung.de#@#.full_AD
 ! #@#.banner_ad_full
-kurier.de,frankenpost.de,echo-online.de#@#.banner_ad_full
+infranken.de,kurier.de,frankenpost.de,echo-online.de#@#.banner_ad_full
 ! #@#.full_ad
 ! #@#.banner_ad
 !#safari_cb_affinity
@@ -3499,8 +3499,11 @@ sport-express.ru,pikabu.ru##iframe[src^="https://autofill.yandex.ru/suggest?"]
 !
 ! SECTION: Popups - Regular rules
 !
+handelsblatt.com#$#.cdk-overlay-container { display: none !important; }
+handelsblatt.com#$#.cdk-global-scrollblock { position: static !important; }
 zxcstream.com#$#body > div[data-slot="dialog-portal"]:has(> div[class] a[href="https://discord.com/invite/bgVHdHgHCe"]) { display: none !important; }
 zxcstream.com#$#body { overflow: auto !important; }
+cinemaos.*#%#//scriptlet('set-local-storage-item', 'cinemaos:app-downloads-dismissed', '1')
 anker.com#$#body { overflow: auto !important; }
 anker.com#$##formPopBanner[class^="PopSales_popWrap"] { display: none !important; }
 reeflix.st#$#body > div.justify-center:has(> div[role="dialog"] > div[class] a[href="https://discord.gg/29H2dUCS8"]) { display: none !important; }
@@ -12150,6 +12153,7 @@ macwelt.de,pcwelt.de#%#//scriptlet("set-constant", "firebase.messaging", "noopFu
 !
 ! SECTION: Push notifications - Regular rules
 !
+verbraucherschutz.com###push-subscription-box
 ||nubiapage.com/push-sdk/
 shiftdelete.net##.sd-push
 moinvolkspark.de###mvPushPrompt
@@ -13249,6 +13253,12 @@ connect.de,lastwordonsports.com,barcelonasecreta.com,wiwo.de,rocket-boys.co.jp,a
 !
 ! SECTION: Subscriptions - Regular rules
 !
+jpsk.jp##.button.type7.small
+jpsk.jp##.preferences
+s.minkabu.jp###contents > div.flex:has(> a[href^="https://www.google.com/preferences/source?q="])
+roboin.io##main > article > section:has(span > button > img[src^="/_next/static/media/google-favorites"])
+roboin.io##main > article > section[class^="_"]:has(> div[class^="_"] > a[href="/rss.xml"])
+||embed.handelsblatt.com/api/embed?url=*3Fnewsletter
 chibanippo.co.jp###block-member-topheshichihatohitejiguding
 zn.ua##.zn\:site-promo
 minfin.com.ua##.google-pref-source-wrap
