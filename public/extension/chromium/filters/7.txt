@@ -1,9 +1,9 @@
-! Checksum: L3vjZ7tZ/Ol/gtbdEZNddA
-! Diff-Path: ../patches/7/7-s-1797401677-3600.patch
+! Checksum: Zsnz/QV+GYd2bAaqCb+Gmw
+! Diff-Path: ../patches/7/7-s-1797433830-3600.patch
 ! Title: AdGuard Japanese filter
 ! Description: Filter that enables ad blocking on websites in Japanese language.
-! Version: 2.0.79.33
-! TimeUpdated: 2026-12-16T06:14:09+00:00
+! Version: 2.0.79.37
+! TimeUpdated: 2026-12-16T15:09:42+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -26,6 +26,7 @@
 ! not for DNS
 ||ias.rakuten.co.jp^$third-party,domain=~rakuten-co.jp|~rakuten.ne.jp
 !
+||stralia.link^$third-party
 ||lnkx.one^
 ||da.flvcdn.net^
 ||promo-sp.com^
@@ -462,6 +463,8 @@
 ! https://github.com/AdguardTeam/AdguardFilters/issues/247367
 hitorikoubou.com,erotaredogaonly.xyz,hirotron.com,jyankuotakarakanteidan.blogspot.com,lyrics-jpop.net,marvelousact.hatenablog.jp,masa-web.jp,monte-carlo-lab.pages.dev,presscarry.com,travel-bookmark.net,momoiroadult.com#%#//scriptlet('set-constant', '__ninjaAdMaxAbdLoaded', 'true')
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249882
+boxcard.jp#%#//scriptlet('prevent-setTimeout', 'bx-probe')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/247280
 fujiyama.tv##.adblock-overlay
 fujiyama.tv#@#.ad-slot
@@ -2009,6 +2012,10 @@ gundamlog.com###more > iframe[src^="https://richlink.blogsys.jp"]
 !
 ! NOTE: Specific rules
 !
+goxfile.net##.ad-preview-overlay
+||goxfile.net/pc-runtime/*/insight/bnctag.js
+gamemakers.jp##a.banner[href^="https://hr.geeq.co.jp/"]
+gamemakers.jp##a.banner[href^="https://www.amazon.co.jp/"]
 roboin.io##article > article > h1 ~ div[class^="_"]:has(> div > ins.adsbygoogle)
 kotaro269.com###pc-footer-ad
 eiga.com,kochinews.co.jp,libre-co.com,livedoor.com,living.jp,mobagate.net,news.infoseek.co.jp##.ad-box
@@ -2132,7 +2139,7 @@ dengekionline.com##div[class^="InLead-"]
 ! aglint-enable no-invalid-modifiers
 ||socialxup.com^$removeheader=location
 socialxup.com#%#//scriptlet('prevent-refresh')
-socialxup.com#%#//scriptlet('remove-node-text', 'script', '/location\..+xdepot/')
+socialxup.com#%#//scriptlet('remove-node-text', 'script', '/location\..+xdepot.*/')
 socialxup.com#%#//scriptlet('prevent-window-open', '_blank')
 socialxup.com##p:has(a[href*="xdepot.link"])
 socialxup.com##[data-track] a
@@ -2163,7 +2170,7 @@ news.jp##.postFeed__item--ad
 news.jp##div[style^="min-width:"]:has(> .fundit-ad-placeholder)
 nijiurachan.net##aside[aria-label="DMM広告"]
 vid-snap-player.com#%#//scriptlet('prevent-window-open')
-syosetu.chat###ipob
+syosetu.pink###ipob
 umapch.blog.jp##.t_h ~ a[href^="https://link.amazon/"]
 umapch.blog.jp##.t_h ~ a[href^="https://link.amazon/"] + br
 umapch.blog.jp##.t_h ~ b > span[style="color: rgb(255, 0, 0);"]

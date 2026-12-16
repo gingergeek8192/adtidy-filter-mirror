@@ -1,9 +1,9 @@
-! Checksum: 9iCadPoG3mY1AGEZZ2S2Fg
-! Diff-Path: ../patches/1/1-s-1797405019-3600.patch
+! Checksum: dtxt9B4hrbJjmUSK78DNwg
+! Diff-Path: ../patches/1/1-s-1797444715-3600.patch
 ! Title: AdGuard Russian filter
 ! Description: Filter that enables ad blocking on websites in Russian language.
-! Version: 2.1.10.26
-! TimeUpdated: 2026-12-16T07:09:14+00:00
+! Version: 2.1.10.29
+! TimeUpdated: 2026-12-16T18:10:37+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -5007,7 +5007,8 @@ yandex.ru##.NewbuildingsPromo
 ! Yandex.Travel
 !
 ! Yandex.Translate
-translate.yandex.ru##.side-block > div[id]:not([class]):has(> div[class]:not([id]) button[aria-label="Скрыть рекламу"])
+translate.yandex.ru##.page-content-wrapper + div[class*="-block"]:has(> div[id] button[aria-label="Скрыть рекламу"])
+||yandex.ru/ads/system/context.js$domain=translate.yandex.ru
 translate.yandex.*###sidebar-direct
 translate.yandex.*###dstCarouselSection:has(> div > a[target="_blank"])
 !
@@ -6944,6 +6945,11 @@ sport-express.ru,gorod24.online,vedomosti.ru,kommersant.ru,rg.ru,glavbukh.ru,che
 !
 ! NOTE: Specific rules
 !
+cian.ru##div[data-name="Container"] > section:has(> div[data-name="AdBannerPlaceholder"])
+cian.ru##a[data-name="Recommendation"][href^="https://wcm.weborama-tech.ru/"]
+knigavuhe.org##.type_adf_native
+knigavuhe.org##.-adf_native
+knigavuhe.org##.subheader
 spb.gde.ru##.rsya-slot
 officelife.by##.page-container > div.row:has(> div.col-12 > div.feed-banner > div[id^="adfox_"])
 avito.ru##div[class^="ads-"]

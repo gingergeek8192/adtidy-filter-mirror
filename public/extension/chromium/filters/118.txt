@@ -1,16 +1,16 @@
-! Checksum: Nu2cdlLhgjvuaVj02QxA8g
-! Diff-Path: ../patches/118/118-s-1797395822-14400.patch
+! Checksum: kHfWiPDwb0e5JTM60EcspA
+! Diff-Path: ../patches/118/118-s-1797439028-14400.patch
 ! Title: EasyPrivacy
 ! Description: Privacy protection supplement for EasyList.
-! Version: 2.1.76.71
-! TimeUpdated: 2026-12-16T04:35:49+00:00
+! Version: 2.1.76.74
+! TimeUpdated: 2026-12-16T16:36:03+00:00
 ! Expires: 10 days (update frequency)
 !
-! OriginalVersion: 202612160423
+! OriginalVersion: 202612161631
 ! Title: EasyPrivacy
-! Last modified: 16 Dec 2026 04:23 UTC
+! Last modified: 16 Dec 2026 16:31 UTC
 ! Expires: 4 days (update frequency)
-! Commit: f5f37657f1624c12c6168ad25f6492b55286ceb0
+! Commit: 88901e8997be06f96c3c40ac148171668ff5f368
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -3534,6 +3534,7 @@ _WebVitalsReporter_
 /tracking/email.php
 /trcksp.
 /us.list-manage.com^*?e=*&c2id=$image
+/us.list-manage.com^*?i=$image
 /use1-track.atlassian.com/*
 /wf/open?upn=$image
 /wizrocketmail.net/r?$image
@@ -3650,6 +3651,7 @@ omni.soundestlink.com$image
 ||btloader.com^
 ||bx-cloud.com^
 ||bxtag.com^
+||bydata.com^
 ||bydst.com^
 ||bytes.media^
 ||c-stat.eu^
@@ -6491,6 +6493,7 @@ omni.soundestlink.com$image
 ||verticalscope.com^$third-party
 ||verticalsearchworks.com^$third-party
 ||vertster.com^$third-party
+||vettafi.com^$third-party
 ||video.oms.eu^$third-party
 ||videoamp.com^$third-party
 ||videos.oms.eu^$third-party
@@ -17459,6 +17462,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||rta2.metro.co.uk^
 ||rta2.newzit.com^
 ||rtds.progressive.com^
+||rudtrack.theepochtimes.com^
 ||rum.api.intuit.com^
 ||rum.battle.net^
 ||rum.cdnpure.com^
@@ -17720,6 +17724,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||stubhub.com/a/icph
 ||stytch.com/sdk/v1/events
 ||suaurl.com/adblock/js/smarttag.js
+||subsapi.epoch.cloud/db/senddata
 ||substrate.office.com/search/api/v1/events
 ||sudokupad.app/api/event
 ||sumsub.com/api/tunnel/
