@@ -1,16 +1,16 @@
-! Checksum: rZAEhIJeqC6+B9tQ/2ZsYw
-! Diff-Path: ../patches/123/123-s-1797439029-14400.patch
+! Checksum: Rp8TuKGKKTSPk09wlQR6zg
+! Diff-Path: ../patches/123/123-s-1797482261-14400.patch
 ! Title: Fanboy's Social Blocking List
 ! Description: Hides and blocks social content, social widgets, social scripts and social icons. Already included in Fanboy's Annoyances list.
-! Version: 2.1.74.8
-! TimeUpdated: 2026-12-16T16:36:16+00:00
+! Version: 2.1.74.11
+! TimeUpdated: 2026-12-17T04:36:35+00:00
 ! Expires: 10 days (update frequency)
 !
-! OriginalVersion: 202612161631
+! OriginalVersion: 202612170424
 ! Title: Fanboy's Social Blocking List
-! Last modified: 16 Dec 2026 16:31 UTC
+! Last modified: 17 Dec 2026 04:24 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 88901e8997be06f96c3c40ac148171668ff5f368
+! Commit: 00faf5b93c7bd9a08952d75729cacccc290dfffa
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -10628,6 +10628,7 @@ cbssports.com##.SocialIconsBar
 kosu.org,suntimes.com,tageblatt.de##.SocialLink
 complex.com##.SocialLinks__SocialButtonsContainer-sc-vif6xs-0
 itprotoday.com##.SocialShare
+sbs.com.au##.SocialShareSection-module__qe0nXW__shareSection
 timesnownews.com##.SocialShare_followrow__SHotd
 worldathletics.org##.SocialShare_root__3h83X
 sf.gazetteer.co,streetsblog.org##.SocialSharing_socialSharingItems__wdJu8

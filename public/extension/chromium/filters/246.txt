@@ -1,15 +1,15 @@
-! Checksum: m/KvqmbsFtOZjrI99lPQAg
-! Diff-Path: ../patches/246/246-s-1797439029-14400.patch
+! Checksum: 2CFw+0w+crc7Gu5eKmSyQQ
+! Diff-Path: ../patches/246/246-s-1797482262-14400.patch
 ! Title: EasyList Polish
 ! Description: Additional filter list for websites in Polish.
-! Version: 2.1.99.9
-! TimeUpdated: 2026-12-16T16:36:45+00:00
+! Version: 2.1.99.12
+! TimeUpdated: 2026-12-17T04:37:06+00:00
 ! Expires: 10 days (update frequency)
 !
-! Checksum: IuuYqLxonUp+yNJJlMYPIg
-! OriginalVersion: 202612161622
+! Checksum: nheyMaUc+7t6Mf//ys2oig
+! OriginalVersion: 202612170422
 ! Title: EasyList Polish
-! Last modified: 16 Dec 2026 16:22 UTC
+! Last modified: 17 Dec 2026 04:22 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -2056,6 +2056,7 @@ goryiludzie.pl##.rad
 futbolnews.pl,zzapolowy.com##.ranking
 money.pl##.ranks-reports
 tvpolice.com.pl##.rbox
+empik.com##.react-box-container:has(.productsList__product a[href*="sponsored=true"])
 poprostupycha.com.pl##.recipe-ads
 naszekielce.com##.region-banner
 axn.pl##.region-header-ad-space
@@ -2105,6 +2106,7 @@ hifi.pl##.rgt
 stoczniowcy.pl##.right
 gazetagazeta.com##.right > a > img
 kinomoc.com##.rkads
+radio.opole.pl##.rma
 realmadryt.pl##.rmpl-adsense-desktop
 tromil.pl##.rotator-ceneo
 bytomski.pl##.rotatorTop

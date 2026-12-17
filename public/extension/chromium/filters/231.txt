@@ -1,15 +1,15 @@
-! Checksum: EVJwTyWZ0NomL6GdZ5WUbQ
-! Diff-Path: ../patches/231/231-s-1797439029-14400.patch
+! Checksum: /dxqnBMc/lcNY68qGHeg9Q
+! Diff-Path: ../patches/231/231-s-1797482261-14400.patch
 ! Title: EasyList Spanish
 ! Description: Additional filter list for websites in Spanish.
-! Version: 2.2.3.3
-! TimeUpdated: 2026-12-16T16:36:34+00:00
+! Version: 2.2.3.6
+! TimeUpdated: 2026-12-17T04:36:55+00:00
 ! Expires: 10 days (update frequency)
 !
-! Checksum: /j07UcLKv+yfyEV1SsdSTw
-! OriginalVersion: 202612161622
+! Checksum: 1yygXLRUN60WGYWYT3HU9A
+! OriginalVersion: 202612170422
 ! Title: EasyList Spanish
-! Last modified: 16 Dec 2026 16:22 UTC
+! Last modified: 17 Dec 2026 04:22 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
