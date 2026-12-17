@@ -1,9 +1,9 @@
-! Checksum: Et9SNb6ISEkqpwWc5Vbg6Q
-! Diff-Path: ../patches/21/21-s-1797441019-3600.patch
+! Checksum: p7zo4ufFA2541JI1HkUQCQ
+! Diff-Path: ../patches/21/21-s-1797509453-3600.patch
 ! Title: AdGuard Other Annoyances filter
 ! Description: Blocks irritating elements that do not fall under popular categories of annoyances, such as website promotional offers and restrictions on copying and text selection.
-! Version: 2.0.51.36
-! TimeUpdated: 2026-12-16T17:08:34+00:00
+! Version: 2.0.51.39
+! TimeUpdated: 2026-12-17T12:09:46+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -3811,12 +3811,15 @@ www.kinopoisk.ru##footer > div:has(> div > div[data-testid="kp-ui.amediateka-foo
 !
 ! SECTION: Self-promo - Regular rules
 !
+zeit.de##.zoner-injection
+0115765.com###header + aside:has(> a[rel~="sponsored"])
 cian.ru##ul[class*="newbuilding-recommendations"] > li:has(> div > div[data-testid="NewbuildingBanner"])
 cian.ru##button[data-testid="PurchaseGiftRecommendation"]
 gamemakers.jp##a.banner:not([href^="https://hr.geeq.co.jp/"]):not([href^="https://www.amazon.co.jp/"])
 gamemakers.jp##.l-home-hero-markee
 gamemakers.jp##.l-home-article-banner
-pikabu.ru##.stories-feed__container > article:is([data-author-name="PikabuGames"], [data-author-name="Пикабу.Промокоды"])
+pikabu.ru###try-neuro
+pikabu.ru##.stories-feed__container > article:is([data-author-name="PikabuGames"], [data-author-name="Пикабу.Промокоды"], [data-author-name="PikabuNeuro"])
 pikabu.ru##.feed-games-carousel
 pikabu.ru##.stories-feed__container > div[data-v-app]
 github.com##div[data-ccr-holiday-offer-card]
@@ -4139,7 +4142,7 @@ timeextension.com##.text > p.disclaimer
 timeextension.com#?#.text > h2:contains(/^Evercade Nexus (Hardware|Accessories)/g)
 umingle.com###premiumThrottle
 proson.gr##.sponsor-teasers
-perplexity.ai#?#.pr-4 > div.gap-x-2 > button:has(> div.flex > svg > use:matches-attr(/xlink\:href/="/#pplx-icon-download/"))
+perplexity.ai#?#.pr-4 > div[class*="gap-x-"] button:has(> div.flex > svg > use:matches-attr(/xlink\:href/="/#pplx-icon-download/"))
 technopark.ru##.header-topper
 xtrend.nikkei.com##.paywall_speechBubble
 firstpost.com##.flntvdo

@@ -1,9 +1,9 @@
-! Checksum: Zsnz/QV+GYd2bAaqCb+Gmw
-! Diff-Path: ../patches/7/7-s-1797433830-3600.patch
+! Checksum: CfThGpeD+rBNYvHTlgioCQ
+! Diff-Path: ../patches/7/7-s-1797505747-3600.patch
 ! Title: AdGuard Japanese filter
 ! Description: Filter that enables ad blocking on websites in Japanese language.
-! Version: 2.0.79.37
-! TimeUpdated: 2026-12-16T15:09:42+00:00
+! Version: 2.0.79.40
+! TimeUpdated: 2026-12-17T11:08:35+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -1170,6 +1170,8 @@ kyukyoku-matome.com##.widget_pc_ad
 !-------JS----------
 !-------------------
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249763
+mivatter.com#%#//scriptlet('json-prune', 'ads', 'ads.[].imageUrl')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/223378
 daily.co.jp#%#//scriptlet('trusted-replace-argument', 'Document.prototype.getElementById', '0', 'dspc-bottomRecommend', 'dspc-inread')
 !+ NOT_PLATFORM(windows, mac, android, cli, ios, ext_safari)
@@ -2012,6 +2014,7 @@ gundamlog.com###more > iframe[src^="https://richlink.blogsys.jp"]
 !
 ! NOTE: Specific rules
 !
+bcnretail.com##.textBanner
 goxfile.net##.ad-preview-overlay
 ||goxfile.net/pc-runtime/*/insight/bnctag.js
 gamemakers.jp##a.banner[href^="https://hr.geeq.co.jp/"]
@@ -2143,7 +2146,7 @@ socialxup.com#%#//scriptlet('remove-node-text', 'script', '/location\..+xdepot.*
 socialxup.com#%#//scriptlet('prevent-window-open', '_blank')
 socialxup.com##p:has(a[href*="xdepot.link"])
 socialxup.com##[data-track] a
-socialxup.com##div[role="complementary"] > div > div > div:not(:has(> a))
+socialxup.com##div[role="complementary"] > div > div > div:not(:has(> a[data-track-context]))
 socialxup.com##a:has([data-track])
 socialxup.com##div[role="complementary"] > div > div > div:not([class="flex items-center gap-2.5 rounded-lg p-2 hover:bg-gray-50 transition-colors"])
 socialxup.com##a[data-track="popular_growth_click"]
