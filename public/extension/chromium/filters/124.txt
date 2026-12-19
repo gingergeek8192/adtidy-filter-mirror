@@ -1,15 +1,15 @@
-! Checksum: 8InV3hYrfGgOyE/EyqbDnw
-! Diff-Path: ../patches/124/124-s-1797641132-14400.patch
+! Checksum: 67o0m0S81jMCTf3HZBEEFg
+! Diff-Path: ../patches/124/124-s-1797669427-14400.patch
 ! Title: EasyList Portuguese
 ! Description: Additional filter list for websites in Spanish and Portuguese.
-! Version: 2.0.74.91
-! TimeUpdated: 2026-12-19T00:44:32+00:00
+! Version: 2.0.74.93
+! TimeUpdated: 2026-12-19T08:36:01+00:00
 ! Expires: 10 days (update frequency)
 !
-! Checksum: q/VvRgTo8fhqRq8v330MuA
-! OriginalVersion: 202612190032
+! Checksum: oerbhoUwWQWJu6ReOxNUlw
+! OriginalVersion: 202612190822
 ! Title: EasyList Portuguese
-! Last modified: 19 Dec 2026 00:32 UTC
+! Last modified: 19 Dec 2026 08:22 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
