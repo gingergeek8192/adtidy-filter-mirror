@@ -1,16 +1,16 @@
-! Checksum: JKIOHqH1Wa5/cbqLPNVL9A
-! Diff-Path: ../patches/118/118-s-1797827887-14400.patch
+! Checksum: fDPg4gTUU+qcHo8r8HrXEg
+! Diff-Path: ../patches/118/118-s-1797856809-14400.patch
 ! Title: EasyPrivacy
 ! Description: Privacy protection supplement for EasyList.
-! Version: 2.1.77.1
-! TimeUpdated: 2026-12-21T04:37:03+00:00
+! Version: 2.1.77.3
+! TimeUpdated: 2026-12-21T12:39:10+00:00
 ! Expires: 10 days (update frequency)
 !
-! OriginalVersion: 202612210427
+! OriginalVersion: 202612211227
 ! Title: EasyPrivacy
-! Last modified: 21 Dec 2026 04:27 UTC
+! Last modified: 21 Dec 2026 12:27 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 7b829de1cc81e6d06c0fd379b3af4536d2848386
+! Commit: 32cd53358518733ae996e63acc4699f652b54851
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -17706,6 +17706,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||stats.justpaste.it^
 ||stats.lrb.co.uk^
 ||stats.mempool.space^
+||stats.myibtimes.com^
 ||stats.newsweek.com^
 ||stats.qwant.com^
 ||stats.sandberg.world^
