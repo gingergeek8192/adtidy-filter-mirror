@@ -1,16 +1,16 @@
-! Checksum: FbGCx7bZJgPrFlIUBhLyMg
-! Diff-Path: ../patches/123/123-s-1797885450-14400.patch
+! Checksum: kYbDAlguWreqR5RvaXZC9w
+! Diff-Path: ../patches/123/123-s-1797928618-14400.patch
 ! Title: Fanboy's Social Blocking List
 ! Description: Hides and blocks social content, social widgets, social scripts and social icons. Already included in Fanboy's Annoyances list.
-! Version: 2.1.74.39
-! TimeUpdated: 2026-12-21T20:36:34+00:00
+! Version: 2.1.74.42
+! TimeUpdated: 2026-12-22T08:36:13+00:00
 ! Expires: 10 days (update frequency)
 !
-! OriginalVersion: 202612212022
+! OriginalVersion: 202612220802
 ! Title: Fanboy's Social Blocking List
-! Last modified: 21 Dec 2026 20:22 UTC
+! Last modified: 22 Dec 2026 08:02 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 094860569f3e5db5c324cac5be85767a9a7f7765
+! Commit: 5a194c3b915375e88c08b925b4c8ea69d4d67d9f
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -10910,6 +10910,8 @@ chesskid.com##.ck-share-buttons
 barco.com##.cmp-social-follow
 businesstoday.in##.cmp_shr_btn
 edugeek.net##.cms_widget_content.widget_content > [align="center"]
+cryptonomist.ch##.cn-fav
+cryptonomist.ch##.cn-share
 townflex.com##.code-block
 mustsharenews.com##.code-block-18
 thenationalpulse.com##.code-block-3
