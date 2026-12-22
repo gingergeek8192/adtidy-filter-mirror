@@ -1,15 +1,15 @@
-! Checksum: JQYyfNfEWYC0OOBa2JpE1Q
-! Diff-Path: ../patches/207/207-s-1797856810-14400.patch
+! Checksum: dXUj4ZFLy1iMxOBrIJ26HA
+! Diff-Path: ../patches/207/207-s-1797885450-14400.patch
 ! Title: Adblock Warning Removal List
 ! Description: Removes anti-adblock warnings and other obtrusive messages.
-! Version: 2.2.3.32
-! TimeUpdated: 2026-12-21T12:39:24+00:00
+! Version: 2.2.3.34
+! TimeUpdated: 2026-12-21T20:36:38+00:00
 ! Expires: 10 days (update frequency)
 !
-! Checksum: KLoVeuHz0AXhF8gVlF4VJg
-! OriginalVersion: 202612211232
+! Checksum: a4ajQxLYhzwNOgPfsGwyRg
+! OriginalVersion: 202612212022
 ! Title: Adblock Warning Removal List
-! Last modified: 21 Dec 2026 12:32 UTC
+! Last modified: 21 Dec 2026 20:22 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/easylist/antiadblockfilters
 ! Licence: https://easylist.to/pages/licence.html
