@@ -1,9 +1,9 @@
-! Checksum: g0G/Dw65cKy3r2oAPkFN0A
-! Diff-Path: ../patches/9/9-s-1797937749-3600.patch
+! Checksum: stYEsfvIZL7Tsy5sLXWfvQ
+! Diff-Path: ../patches/9/9-s-1797963061-3600.patch
 ! Title: AdGuard Spanish/Portuguese filter
 ! Description: Filter list that specifically removes ads on websites in Spanish, Portuguese, and Brazilian Portuguese languages.
-! Version: 2.0.36.85
-! TimeUpdated: 2026-12-22T11:08:35+00:00
+! Version: 2.0.36.87
+! TimeUpdated: 2026-12-22T18:10:41+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -201,6 +201,8 @@
 !
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250416
+burbuja.info#%#//scriptlet('abort-current-inline-script', 'document.querySelectorAll', '.join')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250389
 enlacito.com#%#//scriptlet('prevent-innerHTML', 'body', 'window.fxres()')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250048
@@ -2245,6 +2247,11 @@ mmorpgbr.com.br,mundoisosgratis.com,actualidadiphone.com,lucrandoideias.com,proa
 !
 ! NOTE: Specific rules
 !
+burbuja.info##.samCodeUnit
+burbuja.info##div[data-fuse="burbuja_vrec"]
+gazetadopovo.com.br##.nTukxG_wrapper
+gazetadopovo.com.br##.nRrXaq_footer
+gazetadopovo.com.br##section.RiqLUa_wrapper > div.HEIjAG_container:has(> div.OUTBRAIN)
 wolftorrent.com##.wolf-placement
 cinemitas.org#%#//scriptlet('remove-attr', 'target|rel', '#clickfakeplayer')
 cinemitas.org###playcontainer > p:has(> a[href*="registration"][target="_blank"])

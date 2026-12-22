@@ -1,9 +1,9 @@
-! Checksum: 2a/7VvhbvYhL+KZM7jHU8A
-! Diff-Path: ../patches/27/27-s-1797358422-3600.patch
+! Checksum: /W8nw4hk1mVVJvu+L5pK4A
+! Diff-Path: ../patches/27/27-s-1797963059-3600.patch
 ! Title: AdGuard Polish filter
 ! Description: Official Polish filters for AdBlock, uBlock Origin & AdGuard + AdGuard Polish filter. Filter list that specifically removes ads on websites in the Polish language.
-! Version: 2.0.1.29
-! TimeUpdated: 2026-12-15T18:12:31+00:00
+! Version: 2.0.1.32
+! TimeUpdated: 2026-12-22T18:09:56+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -96,6 +96,8 @@ tygodnikziemiopolskiej.info#%#//scriptlet('google-ima3')
 !
 ! NOTE: Specific rules
 !
+telepolis.pl##.content-array > .video-player:has(> .player--placeholder-optad)
+telepolis.pl##.content-array > div[class^="content-array__"]:has(> div[class^="content-array__"][class*="-header"] + div[class^="content-array__"][class*="-cards"] > a[href^="/go"][target="_blank"])
 nowawarszawa.pl##a[data-td-block-uid]:has(> div > img)
 nowawarszawa.pl##div[class^="baner-"]
 generatorliczb.pl##main > div.my-10.md\:my-12
@@ -9515,7 +9517,7 @@ zyleta.info##a[href="http://ultrastreet.pl/"]
 zyrardowskie.pl##.stream-title
 zywiec.super-nowa.pl##.baner-lunch
 zywiecinfo.pl###blockadblock
-zywiecinfo.pl##.col-md-12
+zywiecinfo.pl##.centered.billboard.container
 zywiecinfo.pl##.promoted
 zywiecinfo.pl##[href*="/component/banners/click/"]
 ~www.cba.pl,cba.pl##img[src="https://www.cba.pl/cba1.jpg"]
