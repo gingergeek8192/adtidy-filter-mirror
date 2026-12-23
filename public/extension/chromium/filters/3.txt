@@ -1,9 +1,9 @@
-! Checksum: +KL5bfIWTEpjDFoeRrrg/A
-! Diff-Path: ../patches/3/3-s-1798028016-3600.patch
+! Checksum: qk1YWNbH4TFgX3WEmjGZ7A
+! Diff-Path: ../patches/3/3-s-1798052898-3600.patch
 ! Title: AdGuard Tracking Protection filter
 ! Description: The most comprehensive list of various online counters and web analytics tools. Use this filter if you do not want your actions on the Internet to be tracked.
-! Version: 2.1.18.60
-! TimeUpdated: 2026-12-23T12:12:47+00:00
+! Version: 2.1.18.65
+! TimeUpdated: 2026-12-23T19:07:41+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2180,6 +2180,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 ||fbthirdpartypixel.com^$third-party
 ||tracking.parte.com^$third-party
 ||permutive.app^$third-party
+||prmutv.co^$third-party
 ||f.sen.seg.br^$third-party
 ||stat-feedot.ru^$third-party
 ||analytics.kkb.com.tr^$third-party
@@ -118622,6 +118623,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||px.washingtonpost.com^
 ||rt.hwupgrade.it^
 ||matomo.5element.by^
 ||snap.licdn.com^
@@ -535247,6 +535249,13 @@ mexc.com#%#//scriptlet('set-local-storage-item', '_yjsu_yjad', '$remove$')
 ||google-analytics.com^$object,redirect=noopjs
 ||googletagmanager.com/gtag/$third-party,object,redirect=noopjs
 !
+! Preventing port scanning
+! TODO: remove aglint directives when https://github.com/AdguardTeam/VscodeAdblockSyntax/issues/160 will be resolved
+! aglint-disable no-invalid-modifiers
+$domain=gettr.com|raycast.com,permissions=loopback-network=()
+$domain=gettr.com|raycast.com,permissions=local-network=()
+! aglint-enable no-invalid-modifiers
+!
 ! https://github.com/AdguardTeam/AdguardFilters/issues/234682#issuecomment-4887914109
 naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.device_sr', '3840x2160', '$.evts[*].nlog_id', 'args', '', 'jsonpath')
 naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '3840x2160', '$.evts[*].nlog_id', 'args', '', 'jsonpath')
@@ -535256,6 +535265,9 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ||ibaotv.com/xhs/c.js^
 ||cdn.diginetica.net/fingerprint/
+||api.alphasquare.co.kr/alphaquest/v1/alphaquests/visits|
+||api.alphasquare.co.kr/insight/v1/posts/increase-view-count|
+||api.alphasquare.co.kr/unleash/proxy/client/metrics|
 ||incogni.com/fpomup/
 ||wikily.gg/*/api/event
 ||hisarhospital.com/fdyr/
@@ -549484,6 +549496,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||autoeffort.com^
 ||automaticside.com^
 ||automaticturkey.com^
+||autoooze.com^
 ||autoowns.com^
 ||availablerest.com^
 ||avalonalbum.com^
@@ -550268,6 +550281,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||feralfop.com^
 ||fewjuice.com^
 ||fewkittens.com^
+||fictioncoop.com^
 ||fieldconfig.com^
 ||figsprotein.com^
 ||figurehunter.net^
@@ -550331,6 +550345,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||flutteringfireman.com^
 ||fluxdecor.com^
 ||flyflightstar.com^
+||flyrighttees.com^
 ||flystranger.com^
 ||flysupercars.com^
 ||flyyoung.net^
@@ -550351,6 +550366,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||forgetfulflowers.com^
 ||forgetfulsnail.com^
 ||fortbeach.com^
+||forthsocial.com^
 ||fortunatemark.com^
 ||fortyninemaps.com^
 ||forwardslashetc.com^
@@ -550372,6 +550388,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||friedone.com^
 ||friendlycrayon.com^
 ||friendlyfold.com^
+||friendlylook.com^
 ||frogator.com^
 ||fronttoad.com^
 ||frozekitchen.com^
@@ -550401,6 +550418,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||gamerone.net^
 ||gammamaximum.com^
 ||gardenovens.com^
+||garterbox.com^
 ||gaslessgrapes.com^
 ||gaudyairplane.com^
 ||gearbubbles.com^
@@ -550435,6 +550453,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||glisteningguide.com^
 ||glisteningsign.com^
 ||glitteringbrook.com^
+||globalgloss.com^
 ||globalorders.net^
 ||globeaqua.com^
 ||gloomyseason.com^
@@ -552253,6 +552272,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||wordchip.com^
 ||wordsthatfit.com^
 ||workhorsefunds.com^
+||workingeagle.com^
 ||workoperation.com^
 ||workplacelight.com^
 ||workwithdrones.com^
