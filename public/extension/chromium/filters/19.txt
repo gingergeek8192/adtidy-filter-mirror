@@ -1,9 +1,9 @@
-! Checksum: vIWwf9vCyXbbh43Rf56MxA
-! Diff-Path: ../patches/19/19-s-1797952259-3600.patch
+! Checksum: GXCxB5Un0QHc7DQ1j5Jy/g
+! Diff-Path: ../patches/19/19-s-1798028014-3600.patch
 ! Title: AdGuard Popups filter
 ! Description: Blocks all kinds of pop-ups that are not necessary for websites' operation according to our Filter policy.
-! Version: 2.0.90.33
-! TimeUpdated: 2026-12-22T15:09:35+00:00
+! Version: 2.0.90.36
+! TimeUpdated: 2026-12-23T12:11:59+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -3510,6 +3510,8 @@ sport-express.ru,pikabu.ru##iframe[src^="https://autofill.yandex.ru/suggest?"]
 !
 ! SECTION: Popups - Regular rules
 !
+alodokter.com##link-button-corona-mobile
+alodokter.com##link-button-corona
 g5.com##.takeover
 kamigame.jp###daily_gacha_banner
 ok.ru##.auth_login_banner_auth-login-banner
@@ -13268,6 +13270,9 @@ connect.de,lastwordonsports.com,barcelonasecreta.com,wiwo.de,rocket-boys.co.jp,a
 !
 ! SECTION: Subscriptions - Regular rules
 !
+lalibre.be##.ap-GoogleLinks
+lalibre.be##.ap-GoogleLinks-button
+whats-on-netflix.com##.won-email-signup-inline
 wordpress.com###actionbar
 gazetadopovo.com.br##.Yc0YwW_newsOnSmartphoneContainer
 gazetadopovo.com.br##.Q-kb7W_buttonWhatsAppNews

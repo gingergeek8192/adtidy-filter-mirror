@@ -1,9 +1,9 @@
-! Checksum: XYy+F1GlRIi6xUxl5272dg
-! Diff-Path: ../patches/21/21-s-1797955901-3600.patch
+! Checksum: Pb7T7YMqGc6H2aCps3D/ig
+! Diff-Path: ../patches/21/21-s-1798028015-3600.patch
 ! Title: AdGuard Other Annoyances filter
 ! Description: Blocks irritating elements that do not fall under popular categories of annoyances, such as website promotional offers and restrictions on copying and text selection.
-! Version: 2.0.51.56
-! TimeUpdated: 2026-12-22T16:10:14+00:00
+! Version: 2.0.51.59
+! TimeUpdated: 2026-12-23T12:12:07+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -43,6 +43,8 @@ instagram.com##._aagw:empty
 !
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250379
+inaba-foods.jp##.c-product-banner__float
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250283
 thedailystar.net##.related-card-news
 ! kino.de - popup when staying on the site a while
@@ -3813,6 +3815,7 @@ www.kinopoisk.ru##footer > div:has(> div > div[data-testid="kp-ui.amediateka-foo
 !
 ! SECTION: Self-promo - Regular rules
 !
+duck.ai##main[style^="--dc-layout-reserved-height: 0px;"] > section > div[class]:has(> div[aria-live="polite"]) > div[class][style="--duckai-scrollbar-gutter-width: 0px;"]
 greatandhra.com##div[aria-label="Homepage promo"]
 wikily.gg##.wiki-ad-frame
 hirify.me##[class*="plus-banner"]
@@ -3827,10 +3830,6 @@ zeit.de##.zoner-injection
 cian.ru##ul[class*="newbuilding-recommendations"] > li:has(> div > div[data-testid="NewbuildingBanner"])
 cian.ru##button[data-testid="PurchaseGiftRecommendation"]
 gamemakers.jp##.l-home-article-banner
-pikabu.ru###try-neuro
-pikabu.ru##.stories-feed__container > article:is([data-author-name="PikabuGames"], [data-author-name="Пикабу.Промокоды"], [data-author-name="PikabuNeuro"])
-pikabu.ru##.feed-games-carousel
-pikabu.ru##.stories-feed__container > div[data-v-app]
 github.com##div[data-testid="ccr-holiday-offer"]
 github.com##div[data-ccr-holiday-offer-card]
 zn.ua##.zn\:site-archive:has(> div.zn\:site-archive-buttons > a[href="/fond"])
@@ -8018,6 +8017,12 @@ ozon.ru##div[style*="_counter_embed_desktop_lastDayBackground_"]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/214641
 ! https://github.com/AdguardTeam/AdguardFilters/issues/187875#issuecomment-3243213902
 twitch.tv##.channel-info-content div[class^="Layout-sc-"][style^="background-image: url(\"https://static-cdn.jtvnw.net/subs-image-assets/banner/subtember2025/banner-"]
+! pikabu.ru
+pikabu.ru##.sidebar__inner > div.sidebar-block:has(> div.sidebar-block__content > article.sidebar-game)
+pikabu.ru###try-neuro
+pikabu.ru##.stories-feed__container > article:is([data-author-name="PikabuGames"], [data-author-name="Пикабу.Промокоды"], [data-author-name="PikabuNeuro"])
+pikabu.ru##.feed-games-carousel
+pikabu.ru##.stories-feed__container > div[data-v-app]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/209935#issuecomment-3156737102
 ! metaratings
 metaratings.ru,metaratings.by,metarating.com.ua,meta-ratings.kz##div[class*="SportHome_bonusesCarousel__"]
@@ -9922,9 +9927,9 @@ finance.yahoo.com#$#.read-more-wrapper { display: block !important; }
 ! support website ticket view (e. g. streamfab) - scrolling not working - not caused by filters
 web-service.aiportrait.online#$#html { overflow: auto !important; }
 web-service.aiportrait.online#$#body { overflow: auto !important; }
-! https://github.com/AdguardTeam/AdguardFilters/issues/213540
-asd.ink,asd.pics,asd.homes#$##clickme + a#btn[style*="display: none;"] { display: table !important; }
-asd.ink,asd.pics,asd.homes#$##clickme:has(+ a#btn[style*="display: none;"]) { display: none !important; }
+! https://github.com/AdguardTeam/AdguardFilters/issues/250223
+myseed.sbs,asd.ink,asd.pics,asd.homes#$##clickme + a#btn[style*="display: none;"] { display: table !important; }
+myseed.sbs,asd.ink,asd.pics,asd.homes#$##clickme:has(+ a#btn[style*="display: none;"]) { display: none !important; }
 ! https://github.com/AdguardTeam/AdguardFilters/issues/210222
 odiadance.com#$##btn6 { display: block !important; }
 ! https://github.com/AdguardTeam/AdguardFilters/issues/209271
