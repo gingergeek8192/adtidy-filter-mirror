@@ -1,9 +1,9 @@
-! Checksum: mtdbmYbOjtw9SZ8qPALdWg
-! Diff-Path: ../patches/3/3-s-1797977364-3600.patch
+! Checksum: Gjjc+PjjEEWdJMQTYo7zZQ
+! Diff-Path: ../patches/3/3-s-1797995466-3600.patch
 ! Title: AdGuard Tracking Protection filter
 ! Description: The most comprehensive list of various online counters and web analytics tools. Use this filter if you do not want your actions on the Internet to be tracked.
-! Version: 2.1.18.55
-! TimeUpdated: 2026-12-22T22:08:48+00:00
+! Version: 2.1.18.57
+! TimeUpdated: 2026-12-23T03:10:26+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -541461,6 +541461,8 @@ dreamprogs.net##td[width="88"][height="31"]
 ||google.com/log?$redirect=nooptext
 ||yandex.ru/clck/click|
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250393 - HTTP 500 code by AdGuard CoreLib causes redirection issues
+!
 ! https://github.com/AdguardTeam/AdguardFilters/issues/246720
 ||zeelool.com/*-metrics/
 zeelool.com#%#//scriptlet('prevent-xhr', 'metrics/collect')
@@ -549833,6 +549835,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||codingunlocked.com^
 ||coffeefire.net^
 ||coffeesidehustle.com^
+||cohesivemind.com^
 ||coldbalance.com^
 ||coldcallpro.com^
 ||coldcrucible.com^
@@ -550065,6 +550068,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||dodgebugs.com^
 ||doeeyeddear.com^
 ||dogcollarfavourbluff.com^
+||doghunter.net^
 ||dollarbouquet.com^
 ||dollardelta.com^
 ||dollarpuzzle.com^
