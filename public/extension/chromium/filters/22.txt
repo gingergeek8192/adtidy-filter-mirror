@@ -1,9 +1,9 @@
-! Checksum: TlsTdIEE5AFYjTXcSqdikA
-! Diff-Path: ../patches/22/22-s-1798052897-3600.patch
+! Checksum: sorpsAuKG3MvpNFBnpIVNA
+! Diff-Path: ../patches/22/22-s-1798125004-3600.patch
 ! Title: AdGuard Widgets filter
 ! Description: Blocks annoying third-party widgets: online assistants, live support chats, etc.
-! Version: 2.0.15.99
-! TimeUpdated: 2026-12-23T19:07:14+00:00
+! Version: 2.0.16.1
+! TimeUpdated: 2026-12-24T15:08:48+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2087,6 +2087,7 @@ daddyhd.com##.sidebar__inner
 ||static.zdassets.com/web_widget/messenger/$domain=op.gg|p2pb2b.com|revouninstaller.com|sofiberi.pl
 litres.ru###call_support
 !
+||cdn.askruna.ai^$domain=xpertbeauty.ro
 ||intaker.azureedge.net/widget/chat.min.js
 ||srv.divee.ai^$domain=cars.tvbs.com.tw
 cars.tvbs.com.tw###divee-widget-container
@@ -2663,6 +2664,7 @@ subbota.ua##aside.sidebar > div[id^="custom_html-"]
 !   NOTE: Donation widgets
 !   Really annoying only
 !
+sigame.vladimirkhil.com##.donateLink
 news.denfaminicogamer.jp###articleBody > blockquote:has(> div.contentbtn-box > a[href^="https://paypal.me/"])
 git.gtahub.st###gt-announce:has(a[href="https://gtahub.st/donate"])
 dailykos.com##.dk-join-donate-cta

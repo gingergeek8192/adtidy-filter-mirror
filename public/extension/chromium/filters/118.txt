@@ -1,16 +1,16 @@
-! Checksum: AHIXU78cBb6MO3x9OIJT9Q
-! Diff-Path: ../patches/118/118-s-1798087029-14400.patch
+! Checksum: Ga/oVi2f2as/U4aneLTOxA
+! Diff-Path: ../patches/118/118-s-1798130241-14400.patch
 ! Title: EasyPrivacy
 ! Description: Privacy protection supplement for EasyList.
-! Version: 2.1.77.19
-! TimeUpdated: 2026-12-24T04:35:57+00:00
+! Version: 2.1.77.22
+! TimeUpdated: 2026-12-24T16:36:09+00:00
 ! Expires: 10 days (update frequency)
 !
-! OriginalVersion: 202612240419
+! OriginalVersion: 202612241624
 ! Title: EasyPrivacy
-! Last modified: 24 Dec 2026 04:19 UTC
+! Last modified: 24 Dec 2026 16:24 UTC
 ! Expires: 4 days (update frequency)
-! Commit: d9a7f00a05ff4a6bee15c461692747002e516d13
+! Commit: c38280325b97a6126432900fc7c9657aae2076b2
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -8345,6 +8345,7 @@ omni.soundestlink.com$image
 ||manateemotors.com^
 ||mangamad.com^
 ||manilazoo.com^
+||mansempire.com^
 ||manydiamonds.com^
 ||manyfishes.com^
 ||mapbasin.com^
@@ -8505,6 +8506,7 @@ omni.soundestlink.com$image
 ||newscompiler.com^
 ||newsuccesssecret.com^
 ||newsvehicles.com^
+||nextfemale.com^
 ||nextsmarty.com^
 ||nexttopchef.com^
 ||nicefollows.com^
@@ -8727,6 +8729,7 @@ omni.soundestlink.com$image
 ||popmixradio.com^
 ||popplantation.com^
 ||porksoda.com^
+||poshtubs.com^
 ||possibleboats.com^
 ||possiblepencil.com^
 ||potatoinvention.com^
@@ -9173,6 +9176,7 @@ omni.soundestlink.com$image
 ||smoggysongs.com^
 ||smoggystation.com^
 ||smoketester.com^
+||snackmittens.com^
 ||snacksalive.com^
 ||snacktoken.com^
 ||snakenecklace.com^
@@ -9674,6 +9678,7 @@ omni.soundestlink.com$image
 ||vocalsure.com^
 ||voicepins.com^
 ||voicewinds.com^
+||voidcolor.com^
 ||voidgoo.com^
 ||volatileprofit.com^
 ||volatilevessel.com^
