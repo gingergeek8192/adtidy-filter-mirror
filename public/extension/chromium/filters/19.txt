@@ -1,9 +1,9 @@
-! Checksum: JQa82IywS1O/qlIR2yEbng
-! Diff-Path: ../patches/19/19-s-1798153830-3600.patch
+! Checksum: MFufRQivDhOoBeeONMiY3Q
+! Diff-Path: ../patches/19/19-s-1798215044-3600.patch
 ! Title: AdGuard Popups filter
 ! Description: Blocks all kinds of pop-ups that are not necessary for websites' operation according to our Filter policy.
-! Version: 2.0.90.47
-! TimeUpdated: 2026-12-24T23:08:55+00:00
+! Version: 2.0.90.51
+! TimeUpdated: 2026-12-25T16:09:06+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -3510,6 +3510,8 @@ sport-express.ru,pikabu.ru##iframe[src^="https://autofill.yandex.ru/suggest?"]
 !
 ! SECTION: Popups - Regular rules
 !
+ifcmarkets.com##.nt-banner-popup
+cyclingflash.com,wielerflits.be,wielerflits.nl##div[aria-label="Speel mee en claim gratis Wielerflits Magazine!"]
 classicrank.com##aside.djnote
 shifter.io###shifter-bench-root
 kudyletyt.com##.promo-scrim
@@ -13118,6 +13120,7 @@ aol.com#$#.banner-active { margin-top: 0 !important; }
 ! Genegic rules
 ! SECTION: Subscriptions - Generic
 !
+##a[href^="https://www.google.com/preferences/favorites?"]
 ##a[href^="https://profile.google.com/cp/"]
 ##.mntl-follow-google-profile
 ##a[href^="https://news.google.com/publications/"]
@@ -13278,6 +13281,10 @@ gamerant.com,cbr.com,soranews24.com##a[href^="https://www.google.com/preferences
 !
 ! SECTION: Subscriptions - Regular rules
 !
+sammobile.com##div[class^="google-favorites-pill"]
+[$path=/checkout]buy.tinypass.com#%#//scriptlet('trusted-click-element', '#piano-overlay-wk-sub-offer > div.cnn-overlay__content > button.cnn-overlay__no-thanks')
+selectcarleasing.co.uk##.g-sign-up-bar
+film4k.net##aside[aria-label="Tham gia cộng đồng Film4k"]
 lenouveleconomiste.fr##div[aria-label="Offre d'abonnement"]
 ouest-france.fr##.su-newsletter-subscription
 lalibre.be##.ap-GoogleLinks
@@ -13350,7 +13357,6 @@ coastandfell.co.uk###gatsby-focus-wrapper > div.fixed.bottom-4:has(> div.relativ
 coastandfell.co.uk##main > section.bg-cf-green-dark:has(> div[class] form[name="newsletter"])
 news.tv-asahi.co.jp##.btn-google-preferred-sources
 nsp.ru##.social-buttons-footer
-gigazine.net,gamespark.jp,autoblog.com,quifinanza.it,jiji.com##a[href^="https://www.google.com/preferences/favorites?"]
 stadt-bremerhaven.de##.caschy-hinweis
 britannica.com##.js-preferred-source-button
 forbesjapan.com##.preferred-sources-cta
