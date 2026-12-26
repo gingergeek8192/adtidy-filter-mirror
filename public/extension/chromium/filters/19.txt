@@ -1,9 +1,9 @@
-! Checksum: MFufRQivDhOoBeeONMiY3Q
-! Diff-Path: ../patches/19/19-s-1798215044-3600.patch
+! Checksum: 4iYliZN3CEpqzfV2io5l+A
+! Diff-Path: ../patches/19/19-s-1798232981-3600.patch
 ! Title: AdGuard Popups filter
 ! Description: Blocks all kinds of pop-ups that are not necessary for websites' operation according to our Filter policy.
-! Version: 2.0.90.51
-! TimeUpdated: 2026-12-25T16:09:06+00:00
+! Version: 2.0.90.54
+! TimeUpdated: 2026-12-25T21:08:05+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -599,6 +599,7 @@ armidaleexpress.com.au,bendigoadvertiser.com.au,canberratimes.com.au,centralwest
 ! The rules for content blockers only:
 ! LINK: AnnoyancesFilter/Popups/sections/antiadblock.txt#content_blockers
 !
+rutube.ru#?#div[id="wdp-system-notifications-toaster"] > div > div[class*="__wdp_notification_"]:has(> div[role="alert"] > div > strong:contains(Блокировщик рекламы))
 livacha.com##div[data-chat] > div.start-0:has(> div.border > div[id^="adv-"])
 ||gethomebank.org/inc/js-adblocker-old.js
 lequipe.fr#@#.ad-unit:not(.textads)
@@ -3510,6 +3511,7 @@ sport-express.ru,pikabu.ru##iframe[src^="https://autofill.yandex.ru/suggest?"]
 !
 ! SECTION: Popups - Regular rules
 !
+lequipe.fr###modal-root
 ifcmarkets.com##.nt-banner-popup
 cyclingflash.com,wielerflits.be,wielerflits.nl##div[aria-label="Speel mee en claim gratis Wielerflits Magazine!"]
 classicrank.com##aside.djnote
@@ -13281,6 +13283,7 @@ gamerant.com,cbr.com,soranews24.com##a[href^="https://www.google.com/preferences
 !
 ! SECTION: Subscriptions - Regular rules
 !
+autoevolution.com##.gprefsrc
 sammobile.com##div[class^="google-favorites-pill"]
 [$path=/checkout]buy.tinypass.com#%#//scriptlet('trusted-click-element', '#piano-overlay-wk-sub-offer > div.cnn-overlay__content > button.cnn-overlay__no-thanks')
 selectcarleasing.co.uk##.g-sign-up-bar
@@ -14886,7 +14889,7 @@ haber.sol.org.tr##.tex2jax_process > p:has(> a[href="https://www.whatsapp.com/ch
 tokyo-sports.co.jp##.g-header-news
 devonlive.com,dailyrecord.co.uk##section[class^="GooglePreferredSource_"]
 donpatriot.news##.wp-block-group > div.wp-block-group:has(> div.wp-block-columns a[href^="https://news.google.com/publications/"])
-gazetadopovo.com.br,objectiv.tv,discovermagazine.com,unian.ua##a[href^="https://profile.google.com/"]
+autoevolution.com,gazetadopovo.com.br,objectiv.tv,discovermagazine.com,unian.ua##a[href^="https://profile.google.com/"]
 24tv.ua##.google-discover-widget
 rbc.ua##.read-in-socials
 rbc.ua##.mark-as-preferred
@@ -16624,9 +16627,9 @@ rawstory.com#$#.preloaded_lightbox { display: none !important; }
 rawstory.com#$#.fb_lightbox-overlay { display: none !important; }
 rawstory.com#$?#.fb_lightbox-lock { overflow: auto !important; }
 rawstory.com#$?#.fb_lightbox-lock body { overflow: auto !important; overflow-y: auto !important; }
-techdergi.net,autoevolution.com,bianet.org#$#.swg-dialog { display: none !important; }
-techdergi.net,autoevolution.com,bianet.org#$#swg-popup-background { display: none !important; }
-techdergi.net,autoevolution.com,bianet.org#$?#.swg-disable-scroll { overflow: auto !important; }
+autoevolution.com,techdergi.net,autoevolution.com,bianet.org#$#.swg-dialog { display: none !important; }
+autoevolution.com,techdergi.net,autoevolution.com,bianet.org#$#swg-popup-background { display: none !important; }
+autoevolution.com,techdergi.net,autoevolution.com,bianet.org#$?#.swg-disable-scroll { overflow: auto !important; }
 radio1.ru##.main_dzen
 fastcompany.com##.bottomBannerContainer
 hvost.news##a[href^="/bitrix/rk.php?id="]
