@@ -1,9 +1,9 @@
-! Checksum: xi6Je4/AbnvXjkiymmJMGg
-! Diff-Path: ../patches/7/7-s-1798215050-3600.patch
+! Checksum: nRdH0cAVBxUQMKVtAvMxtg
+! Diff-Path: ../patches/7/7-s-1798287135-3600.patch
 ! Title: AdGuard Japanese filter
 ! Description: Filter that enables ad blocking on websites in Japanese language.
-! Version: 2.0.79.64
-! TimeUpdated: 2026-12-25T16:10:08+00:00
+! Version: 2.0.79.67
+! TimeUpdated: 2026-12-26T12:11:39+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -1988,7 +1988,7 @@ statresearch.jp,hospita.jp,chirashi-guide.com,banner-hiroba.com,starblog.jp,uma-
 ! ##.banner
 ninomiyasports.com,gossip-i.com,nicola.jp,city.saku.nagano.jp,pachinkovillage.com,movie.golfdigest.co.jp,oggi.jp,money.smt.docomo.ne.jp,supari.jp,adaman-ero.com,city.muroran.lg.jp,storie.jp,city.yokkaichi.lg.jp,kabuyoho.jp,ichi-up.net,hayamimi-hobby.com,getchu.com,kitimama-matome.net,terakoya.asahi.com,newswitch.jp,demonition.com,fantage.co.jp,classmethod.jp,city.unnan.shimane.jp,pref.shiga.lg.jp,asajikan.jp,tanoshiiosake.jp,library.mitaka.tokyo.jp,climbing-net.com,tripnote.jp,allreviews.jp,smart-flash.jp,pakutaso.com,qoly.jp,ascii2d.net,hoikuen-ranking.com,wiki.seesaa.jp##.banner
 ! ##.ads
-dengekionline.com,rkd3.dev,my-favorite-giants.net,weddingcard.jp,kanjitisiki.com,onasoku.net,webllica.com,health.eonet.jp,uwakich.com,bipblog.com,exile-fam.jp,ladytopi.jp,nijimen.kusuguru.co.jp,psychologicaltest.jp,sub.worldtimes.co.jp,manabi365.com,puzzcore.com,smhn.info,charat.me,no-genkin.com,alphapolis.co.jp,calorie.slism.jp,adultblogranking.com,hayamimi-gunpla.com,blog.wanichan.net,gamepedia.jp,on-ze.com,ecodb.net,febri.jp,postmap.org,efight.jp,cour89.com,city.kushiro.lg.jp,city.chitose.lg.jp,city.furano.hokkaido.jp,huyosoku.com,owata.chann.net,tanu-soku.com,ladytopi.jp,troutangler-s.com,pctrouble.net,adultgle.com,matomame.jp,pokemon-gsc.g-takumi.com,blog.with2.net,color-sample.com,8mato.jp,iromame-beans.jp,jocee.jp,gamebiz.jp,s8a.jp,gori.me,moraerumall.com,0taku.livedoor.biz,ginnga.blog.jp,tools4music.info,gaccom.jp,tagindex.com,flyteam.jp,keyakizaka46matomerabo.com,ryusoku.com,chixi.jp,chugoku-np.co.jp,2nn.jp##.ads
+dengekionline.com,rkd3.dev,my-favorite-giants.net,weddingcard.jp,kanjitisiki.com,onasoku.net,webllica.com,uwakich.com,bipblog.com,exile-fam.jp,ladytopi.jp,nijimen.kusuguru.co.jp,psychologicaltest.jp,sub.worldtimes.co.jp,manabi365.com,puzzcore.com,smhn.info,charat.me,no-genkin.com,alphapolis.co.jp,calorie.slism.jp,adultblogranking.com,hayamimi-gunpla.com,blog.wanichan.net,gamepedia.jp,on-ze.com,ecodb.net,febri.jp,postmap.org,efight.jp,cour89.com,city.kushiro.lg.jp,city.chitose.lg.jp,city.furano.hokkaido.jp,huyosoku.com,owata.chann.net,tanu-soku.com,ladytopi.jp,troutangler-s.com,pctrouble.net,adultgle.com,matomame.jp,pokemon-gsc.g-takumi.com,blog.with2.net,color-sample.com,8mato.jp,iromame-beans.jp,jocee.jp,gamebiz.jp,s8a.jp,gori.me,moraerumall.com,0taku.livedoor.biz,ginnga.blog.jp,tools4music.info,gaccom.jp,tagindex.com,flyteam.jp,keyakizaka46matomerabo.com,ryusoku.com,chixi.jp,chugoku-np.co.jp,2nn.jp##.ads
 ! ##.add
 bmanner.com,dokoiku.club,tsuhon.jp,tomoyuki65.com,crazy-irrumatio.net,spread-sports.jp,takahirosuzuki.com,mangagift.com,nijiero-ch.com,point-game.jp,ykigchi.com,scawaiiweb.com,mikobito.com,chimolog.co,pokeca-new-card.com,useful-notes.com,otakukosodate.work,kensho-zukan.com,oyakudachi2525.com,mazisuka.com,uruoistyle.com,moto-neta.com,bunkai.biz,yuraika.com,mupon.net,amehappi.com,bge.jp,bonsai.shikoku-np.co.jp,dietmiler.com,dohack.jp,gameo.jp,higeojisan-lab.com,manga-comic-netabare.com,mangafull.jp,multilingualtraveler.com,niko25niko.xyz,pear-farmers.life,shiba-teire.com,vtub0.com,yukiq.com##.add
 ! ##.ad
@@ -2010,8 +2010,11 @@ gundamlog.com###more > iframe[src^="https://richlink.blogsys.jp"]
 !
 ! NOTE: Specific rules
 !
+||nasubi-no-oniwa.com/daitai/ads.js
+||nasubi-no-oniwa.com/daitai/ad-config.js
+hapitas.jp##.sidebar_app_pr
+hapitas.jp##div[class$="ssp_pr_section"]
 nlab.itmedia.co.jp##.cx_pp_events_tools_image_amazon
-itmedia.co.jp##.cmsAmazonWrap
 ||digimart.net/app/public/js/widgets.js$domain=snrec.jp
 ||goldennews.blog.jp/js/article_top_
 goldennews.blog.jp##div[class$="sale-wrapper"]
@@ -7885,6 +7888,8 @@ tbsradio.jp##.articles-single__aside__ad__border
 tbsradio.jp##.index-ad-manager__list
 tbsradio.jp##.single-program__ad-manager-list
 baila.hpplus.jp##.c-article-ad
+minkabu.jp###ad8000
+minkabu.jp##.md_box > div.ad
 cc.minkabu.jp##div[data-controller="modal"] > div.text-center > a.text-neutral-500.cursor-pointer.text-sm.md\:text-base[data-modal-target="openBtn"]
 itf.minkabu.jp##.max-w-itf-pc-main > div.justify-around.min-w-182.min-h-12\.5.mt-14
 itf.minkabu.jp##.ad_hide
@@ -9014,6 +9019,7 @@ ferret-plus.com##div[class*="-ad-banner"]
 itmedia.co.jp#?#.format--crosshead:contains(/^そのほかAmazonで人気の/)
 itmedia.co.jp#?#.format--crosshead:contains(/^そのほかAmazonで人気の/) ~ div.cmsAmazonWrap
 itmedia.co.jp#?#.format--crosshead:contains(/^そのほかAmazonで人気の/) ~ div.cmsAmazonWrap + div.cmsButtonLink
+itmedia.co.jp###ITADS
 itmedia.co.jp###TopBoxITS
 itmedia.co.jp###SideLinkITS
 itmedia.co.jp###GeneralAD
@@ -9783,7 +9789,6 @@ tim.hi-ho.ne.jp##td[height="400"][align="center"]
 tim.hi-ho.ne.jp##td[height="640"][align="center"]
 tim.hi-ho.ne.jp##td[width="735"]
 tim.hi-ho.ne.jp##td[width="75"][height="35"][align="right"]
-ourage.jp##.sidebar__yahoo
 jp.wsj.com##.css-1pi8iav-Box.elbe0ef0
 jp.wsj.com##div[style="height: 700px;"]
 mylifenews.net##.side_squer
@@ -13127,7 +13132,7 @@ hs-exp.jp##ins.adsbygoogle
 nikke-jp.com#@#.ad_content
 point-g.rakuten.co.jp#@#.searchAd
 netmile.co.jp#@#.ad-txt
-@@||a8.net/svt/bgt$image,domain=chance.com|chobirich.com|dietnavi.com|ecnavi.jp|gamefactory.jp|gendama.jp|hiroba.dpoint.docomo.ne.jp|lifemedia.jp|moppy.jp|netmile.co.jp|point-g.rakuten.co.jp|point.i2i.jp|pointi.jp|pointtown.com|ponta.t-mall.tsite.jp|warau.jp|yomipo.yomiuri.co.jp
+@@||a8.net/svt/bgt$image,domain=chance.com|chobirich.com|dietnavi.com|ecnavi.jp|gamefactory.jp|gendama.jp|hapitas.jp|hiroba.dpoint.docomo.ne.jp|lifemedia.jp|moppy.jp|netmile.co.jp|point-g.rakuten.co.jp|point.i2i.jp|pointi.jp|pointtown.com|ponta.t-mall.tsite.jp|warau.jp|yomipo.yomiuri.co.jp
 @@||accesstrade.net^$image,domain=chance.com|chobirich.com|dietnavi.com|ecnavi.jp|gendama.jp|gpoint.co.jp|hapitas.jp|hiroba.dpoint.docomo.ne.jp|lifemedia.jp|moppy.jp|point.i2i.jp|pointi.jp|pointtown.com|ponta.gamefactory.jp|t-mall.cmnw.jp|t-mall.tsite.jp|warau.jp|yomipo.yomiuri.co.jp
 @@||ad-track.jp^$image,domain=chobirich.com|dietnavi.com|gendama.jp|moppy.jp|pointi.jp|t-mall.cmnw.jp|t-mall.tsite.jp|warau.jp
 @@||advack.net/p/?ad=$image,domain=warau.jp
@@ -13137,7 +13142,7 @@ netmile.co.jp#@#.ad-txt
 @@||aff.valuecommerce.ne.jp/ad/displayBanner/$image,domain=gendama.jp
 @@||affiliate-b.com/upload_image/$domain=ponta.gamefactory.jp|warau.jp
 @@||afi-b.com/upload_image/$domain=chobirich.com|dietnavi.com|gendama.jp|lifemedia.jp|moppy.jp|point.i2i.jp|pointi.jp|warau.jp
-@@||afl.rakuten.co.jp^$image,domain=chobirich.com|gendama.jp|lifemedia.jp|moppy.jp|netmile.co.jp|pointtown.com|warau.jp
+@@||afl.rakuten.co.jp^$image,domain=chobirich.com|gendama.jp|hapitas.jp|lifemedia.jp|moppy.jp|netmile.co.jp|pointtown.com|warau.jp
 @@||amazonaws.com/adv-img.zucks.jp/$image,domain=ecnavi.jp
 @@||amazonaws.com/affiliate-img.docomo.ne.jp/banner/$image,domain=chobirich.com|moppy.jp|point.i2i.jp
 @@||amazonaws.com/img.point.i2i.jp/banner/*/300x250_$image,domain=point.i2i.jp
@@ -13155,7 +13160,7 @@ netmile.co.jp#@#.ad-txt
 @@||gpoint.co.jp/images/*_300x250.$~third-party
 @@||j-a-net.jp^$image,domain=chance.com|chobirich.com|ecnavi.jp|gendama.jp|gpoint.co.jp|hapitas.jp|lifemedia.jp|moppy.jp|netmile.co.jp|point.i2i.jp|pointi.jp|pointtown.com|ponta.gamefactory.jp|t-mall.cmnw.jp|t-mall.tsite.jp|warau.jp|yomipo.yomiuri.co.jp
 @@||jal.co.jp/affiliate/$image,domain=warau.jp
-@@||linksynergy.com/fs$image,domain=chance.com|warau.jp
+@@||linksynergy.com/fs$image,domain=chance.com|hapitas.jp|warau.jp
 @@||moppy.jp/pub/global/pc/banner/gacha/468x60.jpg$~third-party
 @@||pia.jp/uploads5/files/*/300_250.$image,domain=moppy.jp
 @@||point-g.rakuten.co.jp/pg_assets/item/contets/*/300_250_$~third-party
