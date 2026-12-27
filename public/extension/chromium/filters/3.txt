@@ -1,9 +1,9 @@
-! Checksum: /M8ixi6Uxays70KP41+egw
-! Diff-Path: ../patches/3/3-s-1798319322-3600.patch
+! Checksum: DSNnjoYMpja3E98rIn4Ekg
+! Diff-Path: ../patches/3/3-s-1798348255-3600.patch
 ! Title: AdGuard Tracking Protection filter
 ! Description: The most comprehensive list of various online counters and web analytics tools. Use this filter if you do not want your actions on the Internet to be tracked.
-! Version: 2.1.18.94
-! TimeUpdated: 2026-12-26T21:08:05+00:00
+! Version: 2.1.18.98
+! TimeUpdated: 2026-12-27T05:09:59+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -549295,6 +549295,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||dotshellmain.com^
 ||doubtdrawer.com^
 ||dq95d35.com^
+||draftsbox.com^
 ||dragcal.com^
 ||dragonbats.com^
 ||dragonlace.net^
@@ -549967,6 +549968,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||leapquick.com^
 ||leftliquid.com^
 ||lemonsandjoy.com^
+||lessongoods.com^
 ||lessonsnetwork.com^
 ||letsruminate.com^
 ||libraryfacts.com^
@@ -550785,6 +550787,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||sendingpanel.com^
 ||sendingspire.com^
 ||seniordynamic.com^
+||senscal.com^
 ||sentinelp.com^
 ||sentrymagic.com^
 ||separatesort.com^
@@ -550996,6 +550999,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||springsnails.com^
 ||sproutingbag.com^
 ||sprysummit.com^
+||spudgap.com^
 ||spuriousair.com^
 ||spurioussquirrel.com^
 ||spuriousstranger.com^
@@ -551079,6 +551083,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||strokesystem.com^
 ||strongercity.com^
 ||studioalkaline.com^
+||studioportray.com^
 ||studycooking.com^
 ||stupendoussleet.com^
 ||stupendoussnow.com^

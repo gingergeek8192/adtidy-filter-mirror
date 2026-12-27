@@ -1,15 +1,15 @@
-! Checksum: g7/GT6SokJG4KQNl4K/MAA
-! Diff-Path: ../patches/109/109-s-1798317427-14400.patch
+! Checksum: JyjxR//FToQkDxV8seckxw
+! Diff-Path: ../patches/109/109-s-1798346282-14400.patch
 ! Title: EasyList Italy
 ! Description: Additional filter list for websites in Italian.
-! Version: 2.2.3.64
-! TimeUpdated: 2026-12-26T20:35:44+00:00
+! Version: 2.2.3.66
+! TimeUpdated: 2026-12-27T04:36:30+00:00
 ! Expires: 10 days (update frequency)
 !
-! Checksum: fQWDJCHn9YbUAM09YAir9A
-! OriginalVersion: 202612262022
+! Checksum: 17FRA7L+WLqG4ZrUGLXSpA
+! OriginalVersion: 202612270422
 ! Title: EasyList Italy
-! Last modified: 26 Dec 2026 20:22 UTC
+! Last modified: 27 Dec 2026 04:22 UTC
 ! Expires: 1 days (frequenza di aggiornamento)
 ! Homepage: https://easylist.to/
 ! Licenza: https://easylist.to/pages/licence.html
