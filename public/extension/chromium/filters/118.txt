@@ -1,16 +1,16 @@
-! Checksum: Uj6Ylpms3Q7praxEwpBD6Q
-! Diff-Path: ../patches/118/118-s-1798433003-14400.patch
+! Checksum: 9UeX7GfhHRAUImGQHepU4w
+! Diff-Path: ../patches/118/118-s-1798490236-14400.patch
 ! Title: EasyPrivacy
 ! Description: Privacy protection supplement for EasyList.
-! Version: 2.1.77.43
-! TimeUpdated: 2026-12-28T04:41:25+00:00
+! Version: 2.1.77.47
+! TimeUpdated: 2026-12-28T20:36:05+00:00
 ! Expires: 10 days (update frequency)
 !
-! OriginalVersion: 202612280431
+! OriginalVersion: 202612282032
 ! Title: EasyPrivacy
-! Last modified: 28 Dec 2026 04:31 UTC
+! Last modified: 28 Dec 2026 20:32 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 3fd3bb5526a52e9cf351c51999511d8549f2ebf7
+! Commit: 6fef6a2c3fda9cddd4b587757dfd532f0c9cae58
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -7256,6 +7256,8 @@ omni.soundestlink.com$image
 ||captivatingpanorama.com^
 ||captivatingperformance.com^
 ||carbongarden.net^
+||carcheetah.com^
+||carconqueror.com^
 ||cardcoyote.com^
 ||cardmanor.com^
 ||cardmethod.com^
@@ -7948,6 +7950,7 @@ omni.soundestlink.com$image
 ||geckohost.net^
 ||geekactive.com^
 ||geekbackyard.com^
+||geekexcess.com^
 ||gemlithium.com^
 ||gemorganic.com^
 ||generalprose.com^
@@ -8332,6 +8335,7 @@ omni.soundestlink.com$image
 ||longingtrees.com^
 ||longloops.com^
 ||looprecycled.com^
+||loopsknitting.com^
 ||loosecase.com^
 ||looseloaf.com^
 ||looseunits.com^
@@ -8662,6 +8666,7 @@ omni.soundestlink.com$image
 ||owlthegoodies.com^
 ||owltin.com^
 ||oxygenfuse.com^
+||packetgarden.com^
 ||paidjourneys.com^
 ||pailcrime.com^
 ||pailpatch.com^
@@ -8751,6 +8756,7 @@ omni.soundestlink.com$image
 ||pluckypocket.com^
 ||pluckyzone.com^
 ||pluggedlabs.com^
+||pluginsforyou.com^
 ||pluxpdzouwubj.space^
 ||pocketfaucet.com^
 ||podname.com^
@@ -8803,6 +8809,7 @@ omni.soundestlink.com$image
 ||pricklypollution.com^
 ||prideproms.com^
 ||princessbeak.com^
+||printasylum.com^
 ||pristinecanyon.com^
 ||pristinegale.com^
 ||privyrecords.com^
@@ -8843,6 +8850,7 @@ omni.soundestlink.com$image
 ||puppetcorp.com^
 ||puppiesart.com^
 ||purebloom.net^
+||puritytowers.com^
 ||purposepipe.com^
 ||pursuitwomen.com^
 ||q20jqurls0y7gk8.info^
@@ -9176,6 +9184,7 @@ omni.soundestlink.com$image
 ||siliconslow.com^
 ||siliconuser.com^
 ||silkyslumber.com^
+||sillyconfusion.com^
 ||sillyscrew.com^
 ||simplenaming.com^
 ||simplesafari.com^
@@ -9452,6 +9461,7 @@ omni.soundestlink.com$image
 ||supportwaves.com^
 ||surfacesmedia.com^
 ||surfform.com^
+||surfingfor.com^
 ||surftogether.net^
 ||sushivolant.com^
 ||sustaindenim.com^
@@ -15473,6 +15483,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||t.seesaa.net^
 ||tag.cribnotes.jp^
 ||tag.eisa.mercari.com^
+||tag.flvcdn.net/ltag.js
 ||tag.flvcdn.net/lytag.js
 ||targeting.focas.jp^
 ||tetori-colorme.com/share/js/tracking.js

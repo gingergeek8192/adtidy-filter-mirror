@@ -1,15 +1,15 @@
-! Checksum: xxhiocW5EN+ZvkV4BJO5KQ
-! Diff-Path: ../patches/231/231-s-1798433010-14400.patch
+! Checksum: sMxetYyft9uT7mzdTOfK6w
+! Diff-Path: ../patches/231/231-s-1798490237-14400.patch
 ! Title: EasyList Spanish
 ! Description: Additional filter list for websites in Spanish.
-! Version: 2.2.3.72
-! TimeUpdated: 2026-12-28T04:42:01+00:00
+! Version: 2.2.3.76
+! TimeUpdated: 2026-12-28T20:36:36+00:00
 ! Expires: 10 days (update frequency)
 !
-! Checksum: 18Mv4Ssc7A760CH+N+75qA
-! OriginalVersion: 202612280432
+! Checksum: 1tOSxSl38xl7vAesC4eZUw
+! OriginalVersion: 202612282022
 ! Title: EasyList Spanish
-! Last modified: 28 Dec 2026 04:32 UTC
+! Last modified: 28 Dec 2026 20:22 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -316,7 +316,6 @@ hitfm.es#@#.publi
 !
 ||0-02.net^
 ||adzonestatic.com^
-||embi-media.com^
 ||getadjacent.com^
 ||ic7.co^
 ||palibzh.tech^
@@ -326,6 +325,7 @@ hitfm.es#@#.publi
 !
 ||brand.ad^$third-party
 ||butlercdn.com^$third-party
+||embi-media.com^$third-party
 ||equamarketing.com^$third-party
 ||evolutionadv.it^$third-party
 ||googledfp.com^$third-party

@@ -1,9 +1,9 @@
-! Checksum: fJeHwVqq+BA48DZyQOoLpA
-! Diff-Path: ../patches/260/260-s-1798403804-14400.patch
+! Checksum: 1OQYR6iwLHIfchMkEAaQNg
+! Diff-Path: ../patches/260/260-s-1798490238-14400.patch
 ! Title: Stevo's AI Blocklist
 ! Description: A filter list that hides website features which use generative AI and AI-generated content.
-! Version: 2.0.4.25
-! TimeUpdated: 2026-12-27T20:36:29+00:00
+! Version: 2.0.4.28
+! TimeUpdated: 2026-12-28T20:36:55+00:00
 ! Expires: 10 days (update frequency)
 !
 ! Title: Stevo's AI Blocklist
@@ -2033,6 +2033,11 @@ meet.google.com#?#div[jsshadow][jscontroller="dGzwdb"]:contains(Express yourself
 ! -- https://one.google.com/
 ! "Google AI" in left sidebar
 one.google.com##.aTVMOe.RLyrIe.KGSMie
+! === Google Scripts ===
+! -- https://script.google.com/
+! Top bar Gemini icon
+! * Only appears on accounts with Google One/AI subscription
+script.google.com##.Plmfoe
 ! === Google Search ===
 ! * The format of AI elements in searches often vary. Can be influenced by changing search terms, switching between desktop and mobile, toggling features in Google Labs, etc.
 ! * Use wildcards for region-specific sites
@@ -4040,6 +4045,10 @@ www.target.com##.sc-35985976-1
 www.target.com#?#[data-test="questionUserNickname"]:contains(AI Shopping Assistant):upward([data-test="question"])
 ! Review summary
 www.target.com##div:has(> [data-test="review-summary-title"])
+! === Taste of Home ===
+! -- https://www.tasteofhome.com/
+! Header - AI "Recipe Search" Button
+www.tasteofhome.com##.tmbi-ai-search
 ! === TechBloat ===
 ! -- https://www.techbloat.com/youtube-adds-ai-upscaled-super-resolution-for-low-quality-videos.html
 ! Modal popup button
@@ -4842,6 +4851,8 @@ m.youtube.com#%#//scriptlet('ubo-json-edit', '$..[?@.horizontalCardListRenderer.
 ! TODO: Remove segments on playback bar
 ! * Player - Chapter tooltips when hovering progress bar
 www.youtube.com##.watch-root-element:has([target-id="engagement-panel-macro-markers-auto-chapters"]) .ytp-tooltip-progress-bar-pill-title
+! * Player - Fix SponsorBlock re-adding the chapter tooltips
+www.youtube.com##.watch-root-element:has([target-id="engagement-panel-macro-markers-auto-chapters"]) .ytp-tooltip-title.sponsorCategoryTooltip
 ! * Player - Chapter near video time
 www.youtube.com##.watch-root-element:has([target-id="engagement-panel-macro-markers-auto-chapters"]) .ytp-chapter-container
 ! * Description - Chapter cards

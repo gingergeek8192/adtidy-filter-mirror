@@ -1,9 +1,9 @@
-! Checksum: SiOet1dbSWSrVClq+g9yQg
-! Diff-Path: ../patches/21/21-s-1798438599-3600.patch
+! Checksum: FKOXnoimBZY8joL6bfiAxQ
+! Diff-Path: ../patches/21/21-s-1798488554-3600.patch
 ! Title: AdGuard Other Annoyances filter
 ! Description: Blocks irritating elements that do not fall under popular categories of annoyances, such as website promotional offers and restrictions on copying and text selection.
-! Version: 2.0.51.70
-! TimeUpdated: 2026-12-28T06:15:47+00:00
+! Version: 2.0.51.75
+! TimeUpdated: 2026-12-28T20:08:19+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -3820,6 +3820,11 @@ www.kinopoisk.ru##footer > div:has(> div > div[data-testid="kp-ui.amediateka-foo
 !
 ! SECTION: Self-promo - Regular rules
 !
+gazeta.press##.b_header-promo_banner
+pochta.ru###tracking_right_history
+pochta.ru###traking-page
+heraldo.es##.c-article__board-free
+chess.com###main-banner
 prosettings.net##div.pro-feature-fallback > a[href^="https://www.patreon.com/"]
 techbook.de#%#//scriptlet('trusted-suppress-native-method', 'localStorage.setItem', '"web_app_settings"|/pnao/', 'abort')
 avito.ru##div[data-marker^="sx-banners/"]
@@ -5577,7 +5582,7 @@ mathebibel.de##footer > div.mt-8:has(a[href^="https://transactions.sendowl.com/s
 subtitlecat.com##.t-banner-inner
 ilmessaggero.it###mp_strip_sticky
 ilmessaggero.it##.strip-autopromo
-elperiodico.com##iframe[id^="offer_"]
+elespanol.com,elperiodico.com##iframe[id^="offer_"]
 template.net###pricing-banner
 template.net###business-pricing-banner
 template.net###banner-container
@@ -11242,8 +11247,6 @@ download.modsofapk.com#%#//scriptlet("adjust-setInterval", "counter--", "", "0.0
 techbigs.com#%#//scriptlet("adjust-setInterval", "download-count-down", "", "0.02")
 ! https://github.com/AdguardTeam/AdguardFilters/issues/77714
 apkdone.com#%#//scriptlet("adjust-setTimeout", "countdown", "1400", "0.02")
-! https://github.com/AdguardTeam/AdguardFilters/issues/77364
-online-fix.me#%#//scriptlet('adjust-setTimeout', 'timer', '1000', '0.02')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/76969
 exe.io#%#!function(){if(window.location.href.includes("api")&&window.location.href.includes("&url=")){var b=location.href.split("&url=")[1];a:{try{var a=new URL(b)}catch(c){a=!1;break a}a="http:"===a.protocol||"https:"===a.protocol}if(a)try{window.location=b}catch(c){}}}();
 ! https://github.com/AdguardTeam/AdguardFilters/issues/77099
