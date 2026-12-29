@@ -1,9 +1,9 @@
-! Checksum: 6c6z7UZX0dFVAXRkBbKXng
-! Diff-Path: ../patches/13/13-s-1798517960-3600.patch
+! Checksum: QthaOXfExej03Abg2ArvoA
+! Diff-Path: ../patches/13/13-s-1798549852-3600.patch
 ! Title: AdGuard Turkish filter
 ! Description: Filter list that specifically removes ads on websites in Turkish language.
-! Version: 2.0.71.3
-! TimeUpdated: 2026-12-29T04:17:23+00:00
+! Version: 2.0.71.6
+! TimeUpdated: 2026-12-29T13:08:57+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -20,6 +20,7 @@
 ! Bad: ||adssubdomain.legitwebsite.com^ (should be in adservers_firstparty.txt)
 !
 !
+||js.theads.io^
 ||stads.cfd^
 ||nawobsophta.cyou^
 ||algarotfixated.com^
@@ -682,6 +683,7 @@ r10.net#%#//scriptlet('abort-on-property-write', 'rInt')
 ! Bad: example.org##.adv (should be in specific.txt)
 !
 ! ArdaSpor TV ardaspor*.top + mirrors
+##div[class="tema4-liste-reklam"]
 ##div[class$="-reklam-satir"]
 ! Streaming sites with casino ads
 ##.header-nav > a[href="/"] ~ a[href][target="_blank"]
@@ -1914,8 +1916,6 @@ webtekno.com##a[href^="https://s.mdznconnect.com/"]
 corumtime.com###siteSag > div[style^="width:"]:not([class])
 ||betewintv*.com/view/theme/safir/img/betetwinpageskin.jpg
 betewintv13.com,utanmazkizlar.com,azginkizlar.com##a[href^="https://cutt.ly/"]
-betnistvizle.com##div[style="text-align: center; margin: 0 auto;"] > a[target="_blank"] > img
-betnistvizle.com###score-board
 denizlihaber.com##a[target="_blank"] > img[class="w-full h-auto"]
 tureng.com##.tureng-searchresults-col-left > div[style]:not([class]):not([id]):has(> .TNG_VIDEO)
 platinonline.com##div.ad-container
@@ -5757,7 +5757,7 @@ dizilab9.*,dizilab8.*###sticky
 kibrissondakika.com##.rek1
 kibrissondakika.com##img[style="width:460px; height:90px"]
 kibrissondakika.com##img[width="460"][height="80"]
-betnistvizle.com,technopat.net,izle7.com,gamer.com.tr,haber7.com##.pageskin
+technopat.net,izle7.com,gamer.com.tr,haber7.com##.pageskin
 kibrissondakika.com##.dikreklamsag
 kibrissondakika.com##div[class^="ortrek"]
 ||kibrissondakika.com/wp-content/uploads/*banner
@@ -6178,6 +6178,13 @@ lovefilmizle.net,elzemfilm.org,dizicaps.*,erotikfilmtube.com,sexfilmleriizle.com
 ! except some sites that use non-template domain names of mirror sites
 !
 !
+! Frequently changed domains: betnistvizle*.com
+! Source: betnistvizle14.com
+[$domain=/betnistvizle\d+\.com$/]##div[style="text-align: center; margin: 0 auto;"] > a[target="_blank"] > img
+[$domain=/betnistvizle\d+\.com$/]###score-board
+[$domain=/betnistvizle\d+\.com$/]##.popup-overlay
+[$domain=/betnistvizle\d+\.com$/]##.pageskin
+!
 ! Frequently changed domains: *macvartv.live
 ! Source: 39macvartv.live
 macvartv.live/yayinbasliyor.png
@@ -6190,8 +6197,8 @@ macvartv.live/banner
 !
 ! Frequently changed domains: macizle*.com
 ! Source: macizle1.com
-||macizle*.com/uploads/1792408626_30490276835e43b5d732.png
 ||macizle*.com/uploads/1780998716_1141d42cc53bd7f19bdb.png
+[$domain=/macizle\d+\.com$/]#$#body { background-image: none !important; }
 [$domain=/macizle\d+\.com$/]##.site-banner
 [$domain=/macizle\d+\.com$/]##.announcement-bar
 !

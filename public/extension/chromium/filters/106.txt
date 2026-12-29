@@ -1,15 +1,15 @@
-! Checksum: AR4OovPFaYN8JLDzhI9fEA
-! Diff-Path: ../patches/106/106-s-1798519676-14400.patch
+! Checksum: ntgtRagJIDTVVvxXY6RY6Q
+! Diff-Path: ../patches/106/106-s-1798562223-14400.patch
 ! Title: EasyList Dutch
 ! Description: Additional filter list for websites in Dutch. Already included in AdGuard Dutch filter.
-! Version: 2.2.3.76
-! TimeUpdated: 2026-12-29T04:46:33+00:00
+! Version: 2.2.3.79
+! TimeUpdated: 2026-12-29T16:35:46+00:00
 ! Expires: 10 days (update frequency)
 !
-! Checksum: vCarV00rzU/gY8dKKJWoxg
-! OriginalVersion: 202612290432
+! Checksum: G6PI6OGCZkaVGZCqu5dyQQ
+! OriginalVersion: 202612291621
 ! Title: EasyList Dutch
-! Last modified: 29 Dec 2026 04:32 UTC
+! Last modified: 29 Dec 2026 16:21 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 !

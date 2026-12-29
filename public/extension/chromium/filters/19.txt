@@ -1,9 +1,9 @@
-! Checksum: 6mpRHjc+47zywWOdiRyajw
-! Diff-Path: ../patches/19/19-s-1798521268-3600.patch
+! Checksum: ybFfGJy2o4p8Jk6EBXqXAw
+! Diff-Path: ../patches/19/19-s-1798571280-3600.patch
 ! Title: AdGuard Popups filter
 ! Description: Blocks all kinds of pop-ups that are not necessary for websites' operation according to our Filter policy.
-! Version: 2.0.90.63
-! TimeUpdated: 2026-12-29T05:13:00+00:00
+! Version: 2.0.90.74
+! TimeUpdated: 2026-12-29T19:06:57+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -99,7 +99,7 @@ mail.yandex.*#%#//scriptlet('abort-on-property-read', 'Ya.adfoxCode')
 !
 ! Yandex.Search
 ! Main page under the search bar
-ya.ru##.search3__wrapper ~ div[class^="body__"]:has(> div > div > div > a[target="_blank"])
+ya.ru,yandex.*##.search3__wrapper ~ div[class^="body__"]:has(> div > div > div > a[target="_blank"])
 ya.ru##.search3__wrapper ~ div[class^="body__"]:has(> div > div > div > a[aria-labelledby="ad-mark__mark"])
 ya.ru##main[class="body__wrapper"] form ~ div[style^="--height-ratio:"]
 yandex.*##main[class="body__wrapper"] form ~ div > div[style^="--height-ratio:"]
@@ -599,6 +599,7 @@ armidaleexpress.com.au,bendigoadvertiser.com.au,canberratimes.com.au,centralwest
 ! The rules for content blockers only:
 ! LINK: AnnoyancesFilter/Popups/sections/antiadblock.txt#content_blockers
 !
+112meldkamer.nl##div[aria-labelledby="adblocker-modal-title"]
 inkonthemap.org##section[aria-labelledby="rd-retry-title"]
 rutube.ru#?#div[id="wdp-system-notifications-toaster"] > div > div[class*="__wdp_notification_"]:has(> div[role="alert"] > div > strong:contains(Блокировщик рекламы))
 livacha.com##div[data-chat] > div.start-0:has(> div.border > div[id^="adv-"])
@@ -3507,6 +3508,8 @@ sport-express.ru,pikabu.ru##iframe[src^="https://autofill.yandex.ru/suggest?"]
 !
 ! SECTION: Popups - Regular rules
 !
+harvestcorporation.jp##div[id^="mattrz-cx-campaign-element-campaign-"]
+animecorner.me##.ac-announcement
 pochta.ru###page-tracking a[href="https://www.pochta.ru/api/auth/login"]:has(> button)
 chess.com#%#//scriptlet('trusted-click-element', '#trial-offer-modal .modal-trial-animated-content-closeButton')
 lequipe.fr###modal-root
@@ -13281,6 +13284,13 @@ gamerant.com,cbr.com,soranews24.com##a[href^="https://www.google.com/preferences
 !
 ! SECTION: Subscriptions - Regular rules
 !
+sparhandy.de,deinhandy.de##.MuiContainer-disableGutters:has(> div:only-child > div:only-child > article:only-child > .card-type-bannerCompact:only-child > a[href^="https://api.whatsapp.com"])
+macrobusiness.com.au##button[aria-label*="preferred source on Google"]
+dartsnieuws.com##div.fixed.inset-0:has(button[data-modal-toggle="authentication-modal"][aria-label="Sluiten"])
+game8.co##a[href^="https://www.youtube.com/@game8reviews"]
+baden-wuerttemberg.de##.newsletter-breaker
+digitalcameraworld.com###membership-signup-popup-2
+dualshockers.com##.ds-article-hero-review-alt__google-menu
 ilezametr.pl##.widget_block > div > div.izm-nlc
 ilezametr.pl##div.elementor > div.izm-nlb-wrap
 elespanol.com##.tools__follow-google
@@ -13469,7 +13479,7 @@ businesstech.co.za##.mt-3 > div.pb-3:has(> div.newsletter-subscribe)
 newsweek.com##.WUV-FW_paywallDrawer
 publicmobile.ca##div[data-testid="_global_email_submission_form_builder_banner"]
 economist.com##footer ~ div dual-offer-banner
-hollywoodreporter.com,wwd.com,variety.com##.o-google-preferred-button
+deadline.com,hollywoodreporter.com,wwd.com,variety.com##.o-google-preferred-button
 zeebiz.com##.googlePreferred-mid
 zeenewspunjabi.com,zeenewsodia.com,zeenewskannada.com,zeenewstelugu.com,zee24kalak.in,zeenewstamil.com,zee24ghanta.com,zeenews.com,zee24taas.com##div[class^="GoogleCTAnew-module"]
 marathijagran.com##div[class^="notification_subscribeFrame"]
@@ -14212,7 +14222,7 @@ jcp.or.jp###header_banner
 manofmany.com##.mom-hidden-auth:has(> div[class] form > input[name="email"])
 manofmany.com##div.grid > div.mom-border:has(> div[class] > div.grid > a[href^="https://profile.google.com/cp/"])
 tob.news##.spc-social-follow-inline
-engadget.com,thetakeout.com,jalopnik.com,thelist.com,mashed.com,slashgear.com##.add-on-google-widget
+slashfilm.com,engadget.com,thetakeout.com,jalopnik.com,thelist.com,mashed.com,slashgear.com##.add-on-google-widget
 insider-gaming.com##.entry-content > figure.wp-block-embed ~ p:has(> a[href^="https://insider-gaming.com/subscribe"])
 marca.com##a[href^="https://www.google.es/preferences/source?q="]
 deview.co.jp##.to-lineguide-link
@@ -15658,7 +15668,7 @@ efsyn.gr##body > div[id^="popup-"]:has(iframe[src^="https://link.argoncrm.com/wi
 prmira.ru##.tg-banner_mobile
 prmira.ru##.matter-after > .typo-class
 prmira.ru##.matter-after > div:not([class]):not([role]):has(> div[class^="Subscribe_subscribe"])
-pasqualepillitteri.it,reich-der-spiele.de##aside[aria-label="Newsletter"]
+howpremium.com,pasqualepillitteri.it,reich-der-spiele.de##aside[aria-label="Newsletter"]
 thefoodieaffair.com##.optin-fd
 themediterraneandish.com##.block-newsletter-share
 feedmephoebe.com##.ck-yellow
@@ -20624,7 +20634,7 @@ elespectador.com##.Button_googleAlert
 elespectador.com##.BannerNewsletter
 semana.com##.footer-google-news
 jooble.org##div[data-test-name="_subscriptionWidget"]
-creativespirits.info###exit-intent
+datenrettungsspezialist.de,creativespirits.info###exit-intent
 sloanreview.mit.edu##.welcome-box
 ukrinform.*##.projectsBlock
 lotto.it#$#.newletterModal { display: none !important; }
@@ -24235,7 +24245,7 @@ telecomasia.net,meta.reviews##.subscription
 ! Google Revenue Manager
 ||news.google.com/swg/js/v1/publisher.js$domain=paulickreport.com|slupca.pl
 ||news.google.com/swg/js/v1/swg.js$domain=cmjornal.pt|tesla-mag.com
-||news.google.com/swg/js/v1/swg-basic.js$domain=ilenta.com|studentwalker.com|turkiyegazetesi.com.tr|tv3.lt|roboin.io|iha.com.tr|premierguitar.com|tecnoandroid.it|abcgazetesi.com.tr|insidenova.com|fpsjp.net|pixelnerd.pl|benguturk.com|leparisien.fr|knowtechie.com|meyka.com|xenospectrum.com|hon.jp|hentaicop.com|tittiby.jp|kanal6haber.com|bianet.org|ain.ua|sinetopya.com|root-nation.com|inmediahk.net|zabrze24.info|xda-developers.com
+||news.google.com/swg/js/v1/swg-basic.js$domain=ilenta.com|studentwalker.com|turkiyegazetesi.com.tr|tv3.lt|roboin.io|iha.com.tr|premierguitar.com|tecnoandroid.it|abcgazetesi.com.tr|insidenova.com|fpsjp.net|pixelnerd.pl|benguturk.com|leparisien.fr|knowtechie.com|meyka.com|xenospectrum.com|hon.jp|hentaicop.com|tittiby.jp|kanal6haber.com|bianet.org|ain.ua|sinetopya.com|root-nation.com|inmediahk.net|zabrze24.info|xda-developers.com|8bitdigi.com
 !
 ! Progorod
 pgn21.ru,usolie.info,newtambov.ru,gorodkirov.ru,navigator-kirov.ru,pg11.ru,pg12.ru,pg13.ru,pg21.ru,prochepetsk.ru,prodzer.ru,progorod33.ru,progorod43.ru,progorod58.ru,progorod59.ru,progorod62.ru,progorod76.ru,progorodnn.ru,progorodnsk.ru,progorodsamara.ru,progoroduhta.ru##div[class^="social-list-subscribe_"]

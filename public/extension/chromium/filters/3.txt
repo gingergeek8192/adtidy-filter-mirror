@@ -1,9 +1,9 @@
-! Checksum: KO3mQWpkJENtY4lUtP14aQ
-! Diff-Path: ../patches/3/3-s-1798514043-3600.patch
+! Checksum: JufSFDCwTFgHj90VFlEOow
+! Diff-Path: ../patches/3/3-s-1798571281-3600.patch
 ! Title: AdGuard Tracking Protection filter
 ! Description: The most comprehensive list of various online counters and web analytics tools. Use this filter if you do not want your actions on the Internet to be tracked.
-! Version: 2.1.19.21
-! TimeUpdated: 2026-12-29T03:13:24+00:00
+! Version: 2.1.19.29
+! TimeUpdated: 2026-12-29T19:07:30+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -562,6 +562,9 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||analytics2.truyen-hentai.com^
+||track.bidgx.com^
+||srv.bidgx.com^
 ||px.brandsystem.group^
 ||npmcache.com^
 ||tracker-ec-force.com^
@@ -119636,6 +119639,13 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||trk2.peatix.com^
+||gif.mb.softbank.jp^
+||kuronekoyamato.webcas.net^
+||ml7.baitoru.com^
+||auth.rainbet.com^
+||auth.rbg.gg^
+||metrics.rbg.gg^
 ||realcontent.fprime.at^
 ||evt.uchi.ru^
 ||m-tag.tver.jp^
@@ -171477,6 +171487,10 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||capi.connatix.com/metrics/$important
+||ins.connatix.com/*/insights$important
+||lightning-recommend.io/api/*/tracking/
+hands.net###recommendarea-cate
 ||pixhost.cc/*/|$script
 ||fincutmen.com/monitoring|
 ||trueprivacy.io/cdn-cgi/trace
@@ -179989,6 +180003,8 @@ dlsdk.appsflyer.com^
 !
 ! NOTE: Regular rules
 !
+||event.ssp.taxssp.com^
+||tra-*.free-reels.com^
 ||m-tag.tver.jp^
 ||hermes-api.learnings.ai^
 ||log.elementagames.com^
@@ -181274,6 +181290,8 @@ d4?appid*type*
 !@@||mc.yandex.ru/metrika/watch.js$domain=
 !
 !
+! https://colorful.futabanet.jp/list/suiri/regist unable to register
+@@||googletagmanager.com/gtm.js$domain=colorful.futabanet.jp
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250787
 @@||googletagmanager.com/gtm.js$domain=heraldo.es
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250758
@@ -185997,10 +186015,12 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||carbongarden.net^
 ||carcheetah.com^
 ||carconqueror.com^
+||cardcolleague.com^
 ||cardcoyote.com^
 ||cardmanor.com^
 ||cardmethod.com^
 ||cardproducer.com^
+||cardscouting.com^
 ||carefuldolls.com^
 ||cargrasp.com^
 ||caringcast.com^
@@ -186071,6 +186091,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||cinemafair.com^
 ||circascope.com^
 ||circlelevel.com^
+||cispromos.com^
 ||citizensactive.com^
 ||citydeal.net^
 ||clammychicken.com^
@@ -187150,6 +187171,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||masseurexpress.com^
 ||massivemark.com^
 ||masterenter.com^
+||matelike.com^
 ||materialisticmoon.com^
 ||materialmilk.com^
 ||materialparcel.com^
@@ -187471,6 +187493,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||piquantvortex.com^
 ||piratekarma.com^
 ||pitmanmusic.com^
+||pitykitty.com^
 ||pivotfresh.com^
 ||pixeledhub.com^
 ||pixelmoonstudio.com^
@@ -187713,6 +187736,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||retrievemint.com^
 ||retrocrypt.com^
 ||retrorays.com^
+||retrorecap.com^
 ||reversetickets.com^
 ||reviewacousticguitar.com^
 ||revivalvoice.com^
@@ -187900,6 +187924,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||shirtsidewalk.com^
 ||shiveringspot.com^
 ||shiverscissors.com^
+||shoalgames.com^
 ||shockinggrass.com^
 ||shockingship.com^
 ||shoeboxclubhouse.com^
@@ -187913,6 +187938,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||sicksmash.com^
 ||siderain.com^
 ||sidetrades.com^
+||sierraflow.net^
 ||sierrakermit.com^
 ||sigmawizard.com^
 ||signalartists.com^
@@ -188337,6 +188363,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||toolcapital.com^
 ||toolforthought.com^
 ||topcrazypress.com^
+||topfishingadvice.com^
 ||topicalcartel.com^
 ||topicjungle.com^
 ||topicspin.com^
