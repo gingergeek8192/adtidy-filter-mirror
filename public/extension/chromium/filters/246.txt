@@ -1,15 +1,15 @@
-! Checksum: h8Ei4LIvTb/N366AxZB4bw
-! Diff-Path: ../patches/246/246-s-1798562224-14400.patch
+! Checksum: 6ZJ6q8tp7phfFnWeFFZwjA
+! Diff-Path: ../patches/246/246-s-1798605461-14400.patch
 ! Title: EasyList Polish
 ! Description: Additional filter list for websites in Polish.
-! Version: 2.1.99.87
-! TimeUpdated: 2026-12-29T16:36:35+00:00
+! Version: 2.1.99.90
+! TimeUpdated: 2026-12-30T04:37:10+00:00
 ! Expires: 10 days (update frequency)
 !
-! Checksum: +WLaR6Xgt/zvOf7JKFDQVQ
-! OriginalVersion: 202612291621
+! Checksum: zDC5f87ERikKI/iHZIYGGA
+! OriginalVersion: 202612300421
 ! Title: EasyList Polish
-! Last modified: 29 Dec 2026 16:21 UTC
+! Last modified: 30 Dec 2026 04:21 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html

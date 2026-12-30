@@ -1,9 +1,9 @@
-! Checksum: ybFfGJy2o4p8Jk6EBXqXAw
-! Diff-Path: ../patches/19/19-s-1798571280-3600.patch
+! Checksum: uZhWZLGTmmjPhIie+Z5Z9w
+! Diff-Path: ../patches/19/19-s-1798607408-3600.patch
 ! Title: AdGuard Popups filter
 ! Description: Blocks all kinds of pop-ups that are not necessary for websites' operation according to our Filter policy.
-! Version: 2.0.90.74
-! TimeUpdated: 2026-12-29T19:06:57+00:00
+! Version: 2.0.90.76
+! TimeUpdated: 2026-12-30T05:09:02+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -3508,8 +3508,10 @@ sport-express.ru,pikabu.ru##iframe[src^="https://autofill.yandex.ru/suggest?"]
 !
 ! SECTION: Popups - Regular rules
 !
+gadgetsnow.indiatimes.com###app > div[class]:has(> a[data-clink])
 harvestcorporation.jp##div[id^="mattrz-cx-campaign-element-campaign-"]
 animecorner.me##.ac-announcement
+nara-speller.co.kr#%#//scriptlet('trusted-set-local-storage-item', 'speller-dialog-notice-20261224', '9999999999999')
 pochta.ru###page-tracking a[href="https://www.pochta.ru/api/auth/login"]:has(> button)
 chess.com#%#//scriptlet('trusted-click-element', '#trial-offer-modal .modal-trial-animated-content-closeButton')
 lequipe.fr###modal-root
@@ -13284,6 +13286,7 @@ gamerant.com,cbr.com,soranews24.com##a[href^="https://www.google.com/preferences
 !
 ! SECTION: Subscriptions - Regular rules
 !
+gadgetsnow.indiatimes.com##a[href="https://gadgetsnow.indiatimes.com/preferences.cms"]
 sparhandy.de,deinhandy.de##.MuiContainer-disableGutters:has(> div:only-child > div:only-child > article:only-child > .card-type-bannerCompact:only-child > a[href^="https://api.whatsapp.com"])
 macrobusiness.com.au##button[aria-label*="preferred source on Google"]
 dartsnieuws.com##div.fixed.inset-0:has(button[data-modal-toggle="authentication-modal"][aria-label="Sluiten"])
@@ -13302,6 +13305,7 @@ betweencarpools.com##.cp-popup-container[data-styleslug^="left-slide-in-"]
 betweencarpools.com##.mid-banner-signup
 betweencarpools.com##.sign-up-column
 betweencarpools.com###bcp-pop
+autoevolution.com###gprefsrc
 autoevolution.com##.gprefsrc
 sammobile.com##div[class^="google-favorites-pill"]
 [$path=/checkout]buy.tinypass.com#%#//scriptlet('trusted-click-element', '#piano-overlay-wk-sub-offer > div.cnn-overlay__content > button.cnn-overlay__no-thanks')
@@ -20493,7 +20497,7 @@ kartell.com#$#body { overflow: auto !important; }
 fruitfulenglish.com##.fixedFooter
 fruitfulenglish.com##.header_bunner
 mozo.com.au#%#//scriptlet('set-cookie', 'newsletter_popup_closed', 'true')
-digitaltrends.com,mozo.com.au##.b-newsletter-signup
+wweek.com,digitaltrends.com,mozo.com.au##.b-newsletter-signup
 smolnarod.ru###header_telegram
 cnet.com##div[section="homepage-email-promo"]
 handelshof.de#?#body > div.fancybox-container:has(> div.fancybox-inner > div.fancybox-stage div.newsletter-modal)
