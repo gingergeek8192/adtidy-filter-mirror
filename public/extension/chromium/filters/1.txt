@@ -1,9 +1,9 @@
-! Checksum: 5PZAGU2IzcEXkf1oek77MQ
-! Diff-Path: ../patches/1/1-s-1798607406-3600.patch
+! Checksum: lAJaj88SjmSTk29zA0ckRQ
+! Diff-Path: ../patches/1/1-s-1798639801-3600.patch
 ! Title: AdGuard Russian filter
 ! Description: Filter that enables ad blocking on websites in Russian language.
-! Version: 2.1.10.56
-! TimeUpdated: 2026-12-30T05:09:06+00:00
+! Version: 2.1.10.58
+! TimeUpdated: 2026-12-30T14:08:54+00:00
 ! Expires: 10 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -396,6 +396,7 @@ http://*.ru/leftunit.pl?
 /kadam.base.min.js?
 !
 /adfox/*/event?$xmlhttprequest
+/adfox/*/getCode?p1=$xmlhttprequest
 /adfox/*/getCode/?$xmlhttprequest
 /wp-content/plugins/kinobalancer/assets/front/*/otvetai*.mp4^$media
 /endpoints/materials/otvetai/*
@@ -4878,6 +4879,7 @@ ya.ru,yandex.*##.serp-list > div.incut
 ya.ru,yandex.*##.DirectInline
 !
 ! Yandex.Maps
+[$path=/maps]yandex.*##.card-placeholder-view
 [$path=/maps]yandex.*##div[class^="masstransit-"][class*="-panel-view_"] ~ div[style^="padding: 16px 0px;"][style*="position: relative;"]
 yandex.*##.map-controls__additional-button > a[style*="--promo-button-"]
 [$path=/maps]yandex.*##.search-business-snippet-view__content > div.search-business-snippet-view__badge:has(span[data-nosnippet="true"] > span[class$="_advert-text"])
@@ -6569,6 +6571,7 @@ tribuna.com##div[class*="common_layout__right_column"]:has(> div[class^="Banner-
 tribuna.com##div[class^="Banner-module_"]
 tribuna.com##div[class^="_ideal-media_"]
 itc.ua##.post-txt > div.hidden-sm
+||ya.ru./*/getCode/?p1=
 ||ya.ru./ads/adfox/
 ||ya.ru./adfox/
 ||ya.ru/adfox/
