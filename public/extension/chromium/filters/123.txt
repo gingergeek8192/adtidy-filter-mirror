@@ -1,16 +1,16 @@
-! Checksum: bchV37OTlWTnw5Ff90T1TQ
-! Diff-Path: ../patches/123/123-s-1798691818-14400.patch
+! Checksum: 2lHw21lJHiJr1l/SLQ4RuQ
+! Diff-Path: ../patches/123/123-s-1798735005-14400.patch
 ! Title: Fanboy's Social Blocking List
 ! Description: Hides and blocks social content, social widgets, social scripts and social icons. Already included in Fanboy's Annoyances list.
-! Version: 2.1.74.95
-! TimeUpdated: 2026-12-31T04:36:02+00:00
+! Version: 2.1.74.98
+! TimeUpdated: 2026-12-31T16:35:54+00:00
 ! Expires: 10 days (update frequency)
 !
-! OriginalVersion: 202612310420
+! OriginalVersion: 202612311622
 ! Title: Fanboy's Social Blocking List
-! Last modified: 31 Dec 2026 04:20 UTC
+! Last modified: 31 Dec 2026 16:22 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 5aac857a21c6367d1bf04234bc2ec10aed107e60
+! Commit: 086660148fd918253683a4d2a537356976a5d198
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
