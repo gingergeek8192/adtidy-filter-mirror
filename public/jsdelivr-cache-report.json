@@ -1,5 +1,5 @@
 {
-	"updatedAt": "2026-12-31T20:10:17.890Z",
+	"updatedAt": "2027-01-01T07:29:39.803Z",
 	"total": 89,
 	"ok": 89,
 	"failed": 0,
@@ -457,8 +457,8 @@
 				"FY": true
 			},
 			"ok": true,
-			"warmOk": false,
-			"detail": "checksum:mismatch"
+			"warmOk": true,
+			"detail": "checksum:match"
 		},
 		{
 			"url": "https://cdn.jsdelivr.net/gh/gingergeek8192/adtidy-filter-mirror@main/public/extension/chromium/filters/208.txt",
@@ -889,8 +889,8 @@
 				"FY": true
 			},
 			"ok": true,
-			"warmOk": false,
-			"detail": "checksum:mismatch"
+			"warmOk": true,
+			"detail": "checksum:match"
 		},
 		{
 			"url": "https://cdn.jsdelivr.net/gh/gingergeek8192/adtidy-filter-mirror@main/public/extension/chromium/filters/256.txt",
