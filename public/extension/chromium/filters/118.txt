@@ -1,16 +1,16 @@
-! Checksum: xTjpTeVSMUqM5TANDAoj2Q
-! Diff-Path: ../patches/118/118-s-1798821370-14400.patch
+! Checksum: Myj6dV6gUv9wqh+GnY1BMA
+! Diff-Path: ../patches/118/118-s-1798864643-14400.patch
 ! Title: EasyPrivacy
 ! Description: Privacy protection supplement for EasyList.
-! Version: 2.1.77.70
-! TimeUpdated: 2027-01-01T16:35:18+00:00
+! Version: 2.1.77.73
+! TimeUpdated: 2027-01-02T04:36:00+00:00
 ! Expires: 10 days (update frequency)
 !
-! OriginalVersion: 202701011627
+! OriginalVersion: 202701020431
 ! Title: EasyPrivacy
-! Last modified: 01 Jan 2027 16:27 UTC
+! Last modified: 02 Jan 2027 04:31 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 934d3524b71c1420310002117337c6ea3d98e55f
+! Commit: f05c4a61c40d90dc07c5ce1791c14badcb92f608
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -7372,6 +7372,7 @@ omni.soundestlink.com$image
 ||clovehall.com^
 ||cloverkeys.com^
 ||clumsycar.com^
+||clustershy.com^
 ||clutchcourses.com^
 ||coachingalerts.com^
 ||coachingprep.com^
@@ -7772,6 +7773,7 @@ omni.soundestlink.com$image
 ||fabulousbooking.com^
 ||facilitatebreakfast.com^
 ||fadedsnow.com^
+||faileveryday.com^
 ||fairfeeling.com^
 ||fairiesbranch.com^
 ||fairygaze.com^
@@ -7863,6 +7865,7 @@ omni.soundestlink.com$image
 ||flameuncle.com^
 ||flashtexting.com^
 ||flatpebble.com^
+||flauntsocial.com^
 ||fleathecat.com^
 ||flightark.com^
 ||flimsycircle.com^
@@ -7974,6 +7977,7 @@ omni.soundestlink.com$image
 ||gaslessgrapes.com^
 ||gaudyairplane.com^
 ||gearbubbles.com^
+||gearhero.net^
 ||geckohost.net^
 ||geekactive.com^
 ||geekbackyard.com^
@@ -8966,6 +8970,7 @@ omni.soundestlink.com$image
 ||recipediner.com^
 ||recipepile.net^
 ||recipepin.com^
+||recklesscoffee.com^
 ||reconditeprison.com^
 ||reconditerespect.com^
 ||recyclehits.com^
@@ -9273,6 +9278,7 @@ omni.soundestlink.com$image
 ||smallershops.com^
 ||smartbuildnow.com^
 ||smartlifecafe.com^
+||smashingants.com^
 ||smashquartz.com^
 ||smashshoe.com^
 ||smashsurprise.com^
@@ -9447,6 +9453,7 @@ omni.soundestlink.com$image
 ||stockerator.com^
 ||stockingsleet.com^
 ||stockingsneeze.com^
+||stockspairs.com^
 ||stocktheme.com^
 ||stomachscience.com^
 ||stonepole.com^
@@ -13149,6 +13156,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||paypalobjects.com^*/pixel.gif
 ||pbd.yahoo.com/data/analytics
 ||pbjs-stream.bydata.com^
+||pbjs.mobkoi.com/pixeliframe?
 ||pbs.yahoo.com/setuid
 ||pc161021.com/scripts/noui/eventlogger.js
 ||pc161021.com/scripts/noui/StatProvider.js
@@ -13288,6 +13296,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||prod.empathy.co/public/visit
 ||prod.ew.srp.navigacloud.com^
 ||prod.fennec.atp.fox^
+||prod.pyxis.atp.fox^
 ||prod.tahoe-analytics.publishers.advertising.a2z.com^
 ||propps.com/v1/referrer/
 ||propsid.b-cdn.net^
@@ -13742,6 +13751,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||storage.syncmedia.io/libs/sm_capture_
 ||stormgate.production.raptive.com^
 ||stream-log.dditscdn.com^
+||stream.sociofyme.com^
 ||streamads.com/view?
 ||streamate.icfcdn.com/dist/getPerformanceMetrics.$script
 ||streamoptim.com/log.js
@@ -14488,6 +14498,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||d2oh4tlt9mrke9.cloudfront.net^
 ||d2pozfvrp52dk4.cloudfront.net^
 ||d2pt12ct4kmq21.cloudfront.net^
+||d2q7q67367cbre.cloudfront.net^
 ||d2r1yp2w7bby2u.cloudfront.net^
 ||d2rnkf2kqy5m6h.cloudfront.net^
 ||d2t77mnxyo7adj.cloudfront.net^
@@ -17163,6 +17174,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||lg.com/m5vgrhz/
 ||lg.com/t54xgrj/
 ||lgforbes.akamaized.net/rtblog.php?
+||libertycity.net/js/2fa/fp.min.js
 ||libhunt.com/api/ahoy/event
 ||librato-collector.genius.com^
 ||lightstep.medium.systems^*/reports
@@ -55774,6 +55786,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 ||sncf-connect.com/bff/api/v1/t/events
 ||sofoot.com/home/stats
 ||space-blogs.net/include/counter/
+||sst.gocar.be^
 ||sstm.sport2000.fr^
 ||sta.wawacity.
 ||sta.zone-telechargement.
