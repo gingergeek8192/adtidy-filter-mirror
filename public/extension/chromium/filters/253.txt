@@ -1,15 +1,15 @@
-! Checksum: tLInpvdSrupOQEFPdSB+Ng
-! Diff-Path: ../patches/253/253-s-1798864645-14400.patch
+! Checksum: ZtFDF6D8bK1FmcB4wDWvCA
+! Diff-Path: ../patches/253/253-s-1798907800-14400.patch
 ! Title: IndianList
 ! Description: Additional filter list for websites in Hindi, Tamil and other Dravidian and Indic languages.
-! Version: 2.0.97.33
-! TimeUpdated: 2027-01-02T04:36:53+00:00
+! Version: 2.0.97.36
+! TimeUpdated: 2027-01-02T16:36:21+00:00
 ! Expires: 10 days (update frequency)
 !
-! Checksum: /gcFLQDh+ZeLnSuRZm9LyA
-! OriginalVersion: 202701020422
+! Checksum: epi0YnPnrnbuxPBy+1I6cQ
+! OriginalVersion: 202701021622
 ! Title: IndianList
-! Last modified: 02 Jan 2027 04:22 UTC
+! Last modified: 02 Jan 2027 16:22 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
