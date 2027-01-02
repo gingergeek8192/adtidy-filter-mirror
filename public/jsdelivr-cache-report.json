@@ -1,7 +1,7 @@
 {
-	"updatedAt": "2027-01-02T06:57:33.058Z",
-	"total": 89,
-	"ok": 89,
+	"updatedAt": "2027-01-02T18:40:36.184Z",
+	"total": 88,
+	"ok": 88,
 	"failed": 0,
 	"results": [
 		{
@@ -259,18 +259,6 @@
 		{
 			"url": "https://cdn.jsdelivr.net/gh/gingergeek8192/adtidy-filter-mirror@main/public/extension/chromium/filters/121.txt",
 			"purgeUrl": "https://purge.jsdelivr.net/gh/gingergeek8192/adtidy-filter-mirror@main/public/extension/chromium/filters/121.txt",
-			"throttled": false,
-			"providers": {
-				"CF": true,
-				"FY": true
-			},
-			"ok": true,
-			"warmOk": true,
-			"detail": "checksum:match"
-		},
-		{
-			"url": "https://cdn.jsdelivr.net/gh/gingergeek8192/adtidy-filter-mirror@main/public/extension/chromium/filters/122.txt",
-			"purgeUrl": "https://purge.jsdelivr.net/gh/gingergeek8192/adtidy-filter-mirror@main/public/extension/chromium/filters/122.txt",
 			"throttled": false,
 			"providers": {
 				"CF": true,
